@@ -90,6 +90,8 @@ p{margin:0}
 .z{animation:drift 4s ease-in-out infinite}
 .z2{animation-delay:-1.3s}.z3{animation-delay:-2.6s}
 @keyframes glow{50%{opacity:.75}}
+.charge{transform-box:fill-box;transform-origin:bottom;animation:charge 4s ease-in-out infinite alternate}
+@keyframes charge{0%{transform:scaleY(.15)}70%,100%{transform:scaleY(1)}}
 @keyframes drift{0%{opacity:0;transform:translate(0,6px)}50%{opacity:1}100%{opacity:0;transform:translate(8px,-10px)}}
 
 /* About */
@@ -153,6 +155,27 @@ footer a{color:var(--neon)}
     <div class="grid">
 
       <!-- NEW PAGE CARD: copy this <a class="card"> block, change href, art, tag, title and text. Newest first. -->
+      <a class="card" href="/recovery/">
+        <div class="card-art" aria-hidden="true">
+          <svg viewBox="0 0 200 120">
+            <defs><clipPath id="batt"><rect x="78" y="30" width="44" height="70" rx="6"/></clipPath></defs>
+            <path class="beat-line" d="M10 40 H52 L60 26 L68 54 L76 40" fill="none" stroke="#B9D6C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="90" y="16" width="20" height="10" rx="3" fill="#3CF55A"/>
+            <rect x="72" y="24" width="56" height="82" rx="10" fill="#3CF55A"/>
+            <rect x="78" y="30" width="44" height="70" rx="6" fill="#0B241D"/>
+            <g clip-path="url(#batt)"><rect class="charge" x="78" y="30" width="44" height="70" fill="#3CF55A" opacity=".85"/></g>
+            <path d="M104 42 L88 70 H98 L94 90 L112 60 H101 Z" fill="#F4FFF5"/>
+            <circle cx="160" cy="30" r="2" fill="#F4FFF5"/><circle cx="172" cy="92" r="2" fill="#F4FFF5"/><circle cx="30" cy="96" r="1.5" fill="#B9D6C4"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="tag">Recovery</span>
+          <h3>You don't get stronger in training. You get stronger in recovery.</h3>
+          <p>Recovery after matches and hard sessions, refuelling, injuries, ice baths and foam rolling. What studies on athletes found.</p>
+          <span class="more">Read the page</span>
+        </div>
+      </a>
+
       <a class="card" href="/sleep/">
         <div class="card-art" aria-hidden="true">
           <svg viewBox="0 0 200 120">
