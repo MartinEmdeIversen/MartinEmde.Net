@@ -60,7 +60,13 @@ header.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 .parts a:last-child .num{background:var(--green)}
 .parts span:last-child{font-weight:600;font-size:15px;line-height:1.3}
 
-.story{padding-bottom:72px}
+.story{padding-bottom:40px}
+.keybox{padding-bottom:72px}
+.keybox .box{background:#13322B;color:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.keybox h2{font-size:clamp(24px,3vw,32px);font-weight:900;color:#9BE8B8}
+.keybox ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:18px}
+.keybox ol b{color:#9BE8B8}
+.takeaway{border-radius:16px;padding:18px 22px;font-size:18px}
 .story-box{background:#fff;border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:20px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center}
 .story-box .who{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
 .story-box div{flex:1 1 300px;display:flex;flex-direction:column;gap:8px}
@@ -174,7 +180,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
   <div class="hero-text">
     <div class="badge">By Martin Emde · 6 min read</div>
     <h1>Recovery is where<br><span>you grow.</span></h1>
-    <p class="lead"><strong>You don't get stronger when you train. You get stronger when you rest after.</strong> Sore for days? Always tired? Always injured? I read the studies on athletes. Here's what they found, in plain words.</p>
+    <p class="lead"><strong>You don't get stronger when you train. You get stronger when you rest after.</strong> Sore for days? Always tired? Always injured? I read the studies on athletes. Here's what helped, what didn't, and what I'd do, in plain words.</p>
     <div class="btns">
       <a class="btn dark" href="#part1">Start the story</a>
       <a class="btn light" href="https://ig.me/m/martin.emde">Talk to me about your recovery</a>
@@ -207,10 +213,10 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
 </section>
 
 <nav class="parts wrap" aria-label="The story">
-  <a href="#part1"><span class="num">1</span><span>It takes days</span></a>
+  <a href="#part1"><span class="num">1</span><span>Give it 3 days</span></a>
   <a href="#part2"><span class="num">2</span><span>Eat soon after</span></a>
-  <a href="#part3"><span class="num">3</span><span>Too little food</span></a>
-  <a href="#part4"><span class="num">4</span><span>3 myths</span></a>
+  <a href="#part3"><span class="num">3</span><span>Eat enough</span></a>
+  <a href="#part4"><span class="num">4</span><span>What helps, what doesn't</span></a>
   <a href="#part5"><span class="num">5</span><span>What I'd do</span></a>
 </nav>
 
@@ -225,9 +231,22 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
   </div>
 </section>
 
+<section class="keybox wrap" aria-label="Key takeaways">
+  <div class="box">
+    <h2>Key takeaways</h2>
+    <ol>
+      <li><b>Give it 3 days.</b> After a hard match, the body took 3 to 6 days to get back to normal.</li>
+      <li><b>Eat soon after training.</b> Muscles refilled about 3 times faster when athletes ate right away.</li>
+      <li><b>Eat enough on big weeks.</b> Runners who ate too little had about 4 to 5 times more bone injuries.</li>
+      <li><b>Foam roll, skip the daily ice bath.</b> Foam rolling helped in a small study. Ice baths after every gym session held back muscle growth.</li>
+      <li><b>Measure, don't guess.</b> A blood test told the story better than a food diary.</li>
+    </ol>
+  </div>
+</section>
+
 <section id="part1" class="part tint">
   <div class="part-inner">
-    <div class="part-head"><span class="big">1</span><div><div class="kicker">Part 1</div><h2>Recovery takes days, not hours</h2></div></div>
+    <div class="part-head"><span class="big">1</span><div><div class="kicker">Part 1</div><h2>Give your body 3 days</h2></div></div>
     <div class="study">
       <div class="study-text">
         <div class="where">University of Athens · 2023</div>
@@ -237,6 +256,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
           <div class="row"><b>What they found</b><span>Their jump was back after 3 days. Their sprint and sore legs took 4 to 5 days. And the blood test still showed signs of muscle damage after 6 days.</span></div>
           <div class="row keep"><b>Keep in mind</b><span>Only 34 players, one sport, only women. But it shows that feeling fine and being ready aren't always the same.</span></div>
         </div>
+        <div class="takeaway" style="background:#E3F4EA;border-left:6px solid #1F7A50"><b style="color:#1F7A50">In short:</b> After a match or a really hard session, plan 2 to 3 easier days before you go hard again.</div>
       </div>
       <div class="chart">
         <div class="title">Days until back to normal after one match</div>
@@ -282,6 +302,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
           <div class="row"><b>What they found</b><span>When they drank right away, their muscles filled up about 3 times faster. When they waited, they stayed slower, even after they finally had the drink.</span></div>
           <div class="row keep"><b>Keep in mind</b><span>Only 12 men, and an old study. It matters most if you train again tomorrow.</span></div>
         </div>
+        <div class="takeaway" style="background:#E3F4EA;border-left:6px solid #1F7A50"><b style="color:#1F7A50">In short:</b> Have carbs and some protein soon after training. Don't wait hours.</div>
       </div>
       <div class="chart">
         <div class="title">How fast the muscles refilled with fuel (first 2 hours)</div>
@@ -305,6 +326,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
           <div class="row"><b>What they found</b><span>Their body used the protein while they slept. Their muscles rebuilt about 22% more during the night.</span></div>
           <div class="row keep"><b>Keep in mind</b><span>Only 16 men and one night. It shows what happens overnight, not what happens over months.</span></div>
         </div>
+        <div class="takeaway" style="background:#E3F4EA;border-left:6px solid #1F7A50"><b style="color:#1F7A50">In short:</b> Trained in the evening? A protein snack before bed is worth trying.</div>
       </div>
       <div class="chart">
         <div class="title">How much the muscles rebuilt overnight</div>
@@ -328,7 +350,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
 
 <section id="part3" class="part warm">
   <div class="part-inner">
-    <div class="part-head"><span class="big">3</span><div><div class="kicker">Part 3</div><h2>Too little food, more injuries</h2></div></div>
+    <div class="part-head"><span class="big">3</span><div><div class="kicker">Part 3</div><h2>Eat enough on big training weeks</h2></div></div>
     <div class="study">
       <div class="study-text">
         <div class="where">Australian Institute of Sport · 2018</div>
@@ -338,6 +360,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
           <div class="row"><b>What they found</b><span>About 4 in 10 had blood tests showing their body didn't get enough fuel. Those runners had about 4 to 5 times more bone injuries. And the best part: the blood tests told the story better than the food diaries did.</span></div>
           <div class="row keep"><b>Keep in mind</b><span>It shows a link, not proof that one caused the other. Small groups (35 women, 24 men), all runners.</span></div>
         </div>
+        <div class="takeaway" style="background:#FDE7DA;border-left:6px solid #C2571B"><b style="color:#C2571B">In short:</b> More training means more food, not less. Always tired and hurt? Check your fuel, and test it instead of guessing.</div>
       </div>
       <div class="chart">
         <div class="title">Bone injuries</div>
@@ -361,7 +384,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
 
 <section id="part4" class="part">
   <div class="part-inner">
-    <div class="part-head"><span class="big">4</span><div><div class="kicker">Part 4</div><h2>Myth check: 3 things everyone does</h2></div></div>
+    <div class="part-head"><span class="big">4</span><div><div class="kicker">Part 4</div><h2>What helps, and what to skip</h2></div></div>
     <div class="myths">
 
       <article class="myth">
@@ -424,6 +447,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
       </article>
 
     </div>
+    <div class="takeaway" style="background:#E3F4EA;border-left:6px solid #1F7A50"><b style="color:#1F7A50">In short:</b> Foam rolling is worth a try. Save ice baths for when you need to be ready fast, not after every gym session. And more vitamins isn't always better.</div>
   </div>
 </section>
 
