@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Know Your Number First | Martin Emde</title>
+<link rel="icon" href="/martin.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#0B241D;--dark2:#13322B;--neon:#3CF55A;--pale:#DDFBE1;--bg:#FAFBF7;--ink:#0B241D;--soft:#3A574D;--muted:#5C736C;--orange:#C2571B;--line:#E3E8E4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:999px;background:var(--neon);color:var(--dark);font-family:Archivo,sans-serif;font-weight:800;font-size:1.05rem;text-decoration:none}
+.btn:hover{transform:translateY(-2px)}
+
+.hero{background:var(--dark);color:#F4FFF5;padding:28px 0 72px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}
+.logo{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:.04em;text-decoration:none}
+.logo span{color:var(--neon)}
+.private{font-size:13px;font-weight:600;color:#B9D6C4;border:1px solid #2B5446;border-radius:999px;padding:4px 12px}
+.hero-grid{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.hero-text{flex:999 1 460px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.eyebrow{color:var(--neon);font-weight:600}
+.hero h1{font-size:clamp(46px,8vw,92px);font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--neon)}
+.hero .lead{font-size:20px;color:#B9D6C4;max-width:36ch}
+.hero-art{flex:1 1 300px;display:flex;justify-content:center}
+.hero-art svg{width:min(80vw,340px);height:auto}
+
+section.block{padding:80px 0}
+section.alt{background:var(--pale)}
+.kicker{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1F7A50;margin-bottom:10px}
+.block h2{font-size:clamp(32px,5vw,56px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;margin-bottom:28px}
+.intro{font-size:19px;color:var(--soft);max-width:62ch;margin-bottom:36px}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.step{background:#fff;border:2px solid var(--dark);border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.step .n{width:52px;height:52px;border-radius:50%;background:var(--dark);color:var(--neon);display:flex;align-items:center;justify-content:center;font-family:Archivo,sans-serif;font-weight:900;font-size:22px}
+.step h3{font-size:24px;font-weight:800}
+.step p{color:var(--soft)}
+.step svg{width:100%;height:110px}
+
+.study{display:flex;flex-wrap:wrap;gap:28px;align-items:stretch;margin-bottom:28px}
+.study-text{flex:999 1 420px;background:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.study-text .where{font-size:13px;font-weight:600;color:#1F7A50}
+.study-text h3{font-size:24px;font-weight:800}
+.row{display:flex;gap:14px}
+.row b{flex:none;width:120px;color:#1F7A50}
+.row.keep b,.row.keep span{color:var(--muted)}
+.big{flex:1 1 260px;background:var(--dark);color:#F4FFF5;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.big .num{font-family:Archivo,sans-serif;font-weight:900;font-size:64px;line-height:1;color:var(--neon)}
+.big p{color:#B9D6C4}
+.honest{background:#fff;border-left:6px solid var(--orange);border-radius:18px;padding:22px 26px;font-size:18px}
+.honest b{color:var(--orange)}
+
+.final{background:var(--dark);color:#F4FFF5;padding:80px 0}
+.final .wrap{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.final h2{font-size:clamp(36px,7vw,72px);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;max-width:14ch}
+.final h2 em{font-style:normal;color:var(--neon)}
+.final p{color:#B9D6C4;font-size:18px;max-width:52ch}
+.final small{color:#B9D6C4;font-size:14px}
+footer{background:var(--dark);color:#8FB3A0;border-top:1px solid #1E4136;padding:28px 0;font-size:14px}
+footer ul{margin:8px 0 0;padding-left:18px}
+footer a{color:var(--neon)}
+
+@keyframes drop{0%{transform:translateY(-18px);opacity:0}30%{opacity:1}70%{transform:translateY(0);opacity:1}100%{opacity:0}}
+@keyframes fill{from{transform:scaleY(.1)}to{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.drop{animation:drop 2.6s ease-in infinite}
+.fill{transform-box:fill-box;transform-origin:bottom;animation:fill 3s ease-in-out infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+@media(max-width:640px){.wrap{padding:0 16px}section.block,.final{padding:60px 0}.row{flex-direction:column;gap:2px}.row b{width:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><a class="logo" href="/">MARTIN <span>EMDE</span></a><span class="private">Private link · just for you</span></div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">You sent me OPTIMIZE. Here's your next step.</p>
+        <h1>Know your <em>number first.</em></h1>
+        <p class="lead">You read about the 6 days. Now the question is: what does <em>your</em> blood say? Here's how I'd find out with you, step by step.</p>
+        <div><a class="btn" href="#steps">Show me the steps</a></div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 300 300" role="img" aria-label="Illustration of a blood drop falling onto a test card">
+          <circle class="spin" cx="150" cy="150" r="138" fill="none" stroke="#3CF55A" stroke-width="3" stroke-dasharray="6 12" opacity=".5"/>
+          <rect x="70" y="150" width="160" height="96" rx="14" fill="#F4FFF5"/>
+          <circle cx="110" cy="198" r="18" fill="none" stroke="#B9D6C4" stroke-width="3"/>
+          <circle cx="150" cy="198" r="18" fill="none" stroke="#B9D6C4" stroke-width="3"/>
+          <circle cx="190" cy="198" r="18" fill="#C2571B" opacity=".9"/>
+          <rect x="84" y="226" width="80" height="8" rx="4" fill="#B9D6C4"/>
+          <path class="drop" d="M150 54 C 150 54 126 88 126 104 a24 24 0 0 0 48 0 C 174 88 150 54 150 54 Z" fill="#C2571B"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="block" id="steps">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2>Three steps. No guessing.</h2>
+    <p class="intro">This is what I do myself, and what I'd do with you. Simple, at home, and based on your own numbers.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <svg viewBox="0 0 260 110" aria-hidden="true"><rect x="60" y="30" width="140" height="70" rx="12" fill="#DDFBE1"/><circle cx="100" cy="65" r="14" fill="#C2571B"/><circle cx="140" cy="65" r="14" fill="none" stroke="#0B241D" stroke-width="3"/><circle cx="180" cy="65" r="14" fill="none" stroke="#0B241D" stroke-width="3"/><path class="drop" d="M100 4 c0 0 -10 14 -10 20 a10 10 0 0 0 20 0 c0 -6 -10 -20 -10 -20z" fill="#C2571B"/></svg>
+        <h3>Test at home</h3>
+        <p>A dry blood spot test. A few drops from your finger on a card, sent to a lab. No needle in the arm, no doctor's visit. It measures the balance of fats in your blood, including your omega-3 level.</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <svg viewBox="0 0 260 110" aria-hidden="true"><line x1="40" y1="96" x2="220" y2="96" stroke="#0B241D" stroke-width="3"/><rect class="fill" x="70" y="40" width="40" height="56" rx="6" fill="#C2571B"/><rect class="fill" x="150" y="16" width="40" height="80" rx="6" fill="#3CF55A" style="animation-delay:.6s"/><text x="90" y="34" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="14" fill="#0B241D">You</text><text x="170" y="10" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="14" fill="#0B241D">Target</text></svg>
+        <h3>See where you are</h3>
+        <p>We go through your result together. Is your omega-3 level where it should be? If it's low, we look at your food and talk about adding more omega-3 to your diet.</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <svg viewBox="0 0 260 110" aria-hidden="true"><path d="M130 20 a40 40 0 1 1 -38 28" fill="none" stroke="#0B241D" stroke-width="6" stroke-linecap="round"/><path d="M84 36 l8 14 l14 -8" fill="none" stroke="#0B241D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="68" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="18" fill="#1F7A50">retest</text></svg>
+        <h3>Test again</h3>
+        <p>After a few months, you test again. Same test, same way. Then you can see with your own eyes if something changed. That's the whole idea: measure, don't guess.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="kicker">Why omega-3?</div>
+    <h2>What the studies on athletes found</h2>
+    <p class="intro">Omega-3 is a type of fat your body can't make itself. It has to come from food. Here are two studies on athletes, and what they can and can't tell us.</p>
+
+    <div class="study">
+      <div class="study-text">
+        <div class="where">Munich, Germany · 2014</div>
+        <h3>Do elite athletes get enough omega-3?</h3>
+        <div class="row"><b>What they did</b><span>Measured the omega-3 level in the blood of 106 elite winter endurance athletes from the German national teams.</span></div>
+        <div class="row"><b>What they found</b><span>Only 1 of the 106 athletes was in the recommended range (8 to 11%). All the others were below.</span></div>
+        <div class="row keep"><b>Keep in mind</b><span>A small pilot study. It measured levels, not recovery or performance.</span></div>
+      </div>
+      <div class="big"><span class="num">1/106</span><p>elite athletes were in the recommended omega-3 range</p></div>
+    </div>
+
+    <div class="study">
+      <div class="study-text">
+        <div class="where">University of Stirling, Scotland · 2018</div>
+        <h3>What happened when soccer players added omega-3?</h3>
+        <div class="row"><b>What they did</b><span>30 competitive soccer players drank a recovery drink twice a day for 6 weeks: protein with omega-3, protein only, or carbs only. Then they did a hard leg session.</span></div>
+        <div class="row"><b>What they found</b><span>The omega-3 group had less than half the muscle soreness of the protein-only group over the next 3 days. The muscle damage sign CK was about 60% lower than in the carbs-only group.</span></div>
+        <div class="row keep"><b>Keep in mind</b><span>Only 10 players per group. There was no difference in strength or soccer performance.</span></div>
+      </div>
+      <div class="big"><span class="num">&lt; ½</span><p>the muscle soreness with omega-3 added, compared with protein only</p></div>
+    </div>
+
+    <div class="honest"><b>Honest note:</b> I can't promise you'll recover faster. Studies are small and every body is different. What I can promise is that you'll know your own number, instead of guessing.</div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Ready to know <em>your number?</em></h2>
+    <p>Just reply to my message on Instagram, or send me a new one. I'll answer your questions and tell you how to get the test. No pressure.</p>
+    <a class="btn" href="https://ig.me/m/martin.emde">Message me on Instagram</a>
+    <small>Full transparency: I'm an independent partner with a nutrition company. I'll always tell you that upfront.</small>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Sources</div>
+    <ul>
+      <li><a href="https://doi.org/10.1123/ijsnem.2014-0041">von Schacky et al. (2014). Low omega-3 index in 106 German elite winter endurance athletes: a pilot study. Int J Sport Nutr Exerc Metab.</a></li>
+      <li><a href="https://doi.org/10.1123/ijsnem.2017-0161">Philpott et al. (2018). Adding fish oil to whey protein, leucine and carbohydrate over a six-week supplementation period attenuates muscle soreness following eccentric exercise in competitive soccer players. Int J Sport Nutr Exerc Metab.</a></li>
+    </ul>
+    <p style="margin-top:10px">Information only, not medical advice. If you take medication or have a health condition, talk to your doctor before changing your diet.</p>
+  </div>
+</footer>
+
+</body>
+</html>
