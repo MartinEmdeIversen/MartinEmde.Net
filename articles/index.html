@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --dark:#0B241D; --dark-2:#123B2F; --neon:#3CF55A; --pale:#DDFBE1; --bg:#FAFBF7;
+  --dark:#0B241D; --dark-2:#123B2F; --neon:#3CF55A; --pale:#F3EEE3; --bg:#FBF9F4; --cta:#FF8A3D; --cta-hover:#FF9D5C;
   --ink:#0B241D; --ink-soft:#3A574D; --on-dark:#F4FFF5; --on-dark-soft:#B9D6C4;
   --display:"Archivo","Helvetica Neue",Arial,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -26,8 +26,8 @@ img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
 h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance}
 p{margin:0}
-.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:56px;padding:0 1.9rem;border-radius:999px;background:var(--neon);color:var(--dark);font-family:var(--display);font-weight:800;font-size:1.1rem;text-decoration:none;transition:transform .15s ease}
-.btn:hover{transform:translateY(-2px)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:56px;padding:0 1.9rem;border-radius:999px;background:var(--cta);color:var(--dark);font-family:var(--display);font-weight:800;font-size:1.1rem;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px);background:var(--cta-hover)}
 .btn:focus-visible{outline:3px solid var(--on-dark);outline-offset:4px}
 
 /* Top bar */
