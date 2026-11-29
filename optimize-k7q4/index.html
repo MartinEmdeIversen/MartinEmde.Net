@@ -87,8 +87,10 @@ section.alt{background:var(--pale)}
 .card b{color:inherit}
 .card.dark b{color:#fff}
 .bignum{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(84px,12vw,140px);line-height:.85;color:var(--neon)}
-.downs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.downs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.downs .down:nth-child(5){grid-column:1/-1}
 .down{background:#13322B;border-radius:18px;padding:16px;display:flex;align-items:center;gap:12px}
+@media(max-width:640px){.down{padding:12px;gap:8px}.down b{font-size:15px}.down span{font-size:12px;line-height:1.3}}
 .down .ar{font-family:Archivo,sans-serif;font-weight:900;font-size:30px;color:var(--neon);line-height:1}
 .down b{display:block;font-family:Archivo,sans-serif;font-size:17px}
 .down span{font-size:13px;color:#9DB8AA}
@@ -299,7 +301,8 @@ footer a{color:var(--neon)}
             <div class="down"><span class="ar">↓</span><div><b>CK</b><span>muscle damage sign</span></div></div>
             <div class="down"><span class="ar">↓</span><div><b>Myoglobin</b><span>muscle damage sign</span></div></div>
             <div class="down"><span class="ar">↓</span><div><b>IL-6</b><span>inflammation sign</span></div></div>
-            <div class="down"><span class="ar">↓</span><div><b>TNF-α · PGE2</b><span>inflammation signs</span></div></div>
+            <div class="down"><span class="ar">↓</span><div><b>TNF-α</b><span>inflammation sign</span></div></div>
+            <div class="down"><span class="ar">↓</span><div><b>PGE2</b><span>inflammation sign</span></div></div>
           </div>
         </div>
         <div class="viz" style="flex:0 1 220px;text-align:center"><div class="bignum">5</div><p>blood markers that rose less</p></div>
