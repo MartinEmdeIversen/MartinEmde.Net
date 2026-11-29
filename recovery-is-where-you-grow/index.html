@@ -67,6 +67,14 @@ header.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 .keybox ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:18px}
 .keybox ol b{color:#9BE8B8}
 .takeaway{border-radius:16px;padding:18px 22px;font-size:18px}
+.loop{display:flex;flex-wrap:wrap;gap:18px;align-items:center;background:#13322B;color:#fff;border-radius:20px;padding:22px 26px;font-size:18px}
+.loop-num{font-family:Archivo,sans-serif;font-weight:900;font-size:44px;line-height:1;color:#FFB37A}
+.loop div:last-child{flex:1 1 260px}
+.loop b{color:#9BE8B8}.loop a{color:#FFB37A;font-weight:700}
+.mid-cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:#FFF6EC;border:2px dashed #C2571B;border-radius:24px;padding:28px 32px}
+.mid-cta h3{font-size:clamp(22px,2.6vw,30px);font-weight:900}
+.mid-cta p{color:#3E5A52;margin-top:6px}
+.mid-cta .btn{background:#C2571B;color:#fff}
 .story-box{background:#fff;border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:20px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center}
 .story-box .who{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
 .story-box div{flex:1 1 300px;display:flex;flex-direction:column;gap:8px}
@@ -180,7 +188,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
   <div class="hero-text">
     <div class="badge">By Martin Emde · 6 min read</div>
     <h1>Recovery is where<br><span>you grow.</span></h1>
-    <p class="lead"><strong>You don't get stronger when you train. You get stronger when you rest after.</strong> Sore for days? Always tired? Always injured? I read the studies on athletes. Here's what helped, what didn't, and what I'd do, in plain words.</p>
+    <p class="lead"><strong>You don't get stronger when you train. You get stronger when you rest after.</strong> Sore for days? Always tired? Always injured? One study found a muscle damage sign in the blood was still up <strong>6 days</strong> after a single match. Can you bring that down? I read the studies on athletes. Here's what helped, what didn't, and where I'd start.</p>
     <div class="btns">
       <a class="btn dark" href="#part1">Start the story</a>
       <a class="btn light" href="https://ig.me/m/martin.emde">Talk to me about your recovery</a>
@@ -207,7 +215,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
         <g class="sway"><path d="M62 430 V 392" stroke="#13322B" stroke-width="4" stroke-linecap="round"/><path d="M62 404 C 44 398 40 384 44 372 C 58 378 64 390 62 404 Z" fill="#1F7A50"/><path d="M62 396 C 80 390 84 376 80 364 C 66 370 60 382 62 396 Z" fill="#2F9E6B"/></g>
       </svg>
     </div>
-    <div class="stat one float"><b>3 days</b><span>before players could jump as high again after one match</span></div>
+    <div class="stat one float"><b>6 days</b><span>a muscle damage sign was still up in the blood after one match</span></div>
     <div class="stat two float" style="animation-delay:1.5s"><b>3× faster</b><span>muscles refilled when athletes ate right after training</span></div>
   </div>
 </section>
@@ -235,7 +243,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
   <div class="box">
     <h2>Key takeaways</h2>
     <ol>
-      <li><b>Give it 3 days.</b> After a hard match, the body took 3 to 6 days to get back to normal.</li>
+      <li><b>Give it 3 days.</b> After one match, jump was back in 3 days. A muscle damage sign in the blood took 6+ days.</li>
       <li><b>Eat soon after training.</b> Muscles refilled about 3 times faster when athletes ate right away.</li>
       <li><b>Eat enough on big weeks.</b> Runners who ate too little had about 4 to 5 times more bone injuries.</li>
       <li><b>Foam roll, skip the daily ice bath.</b> Foam rolling helped in a small study. Ice baths after every gym session held back muscle growth.</li>
@@ -257,6 +265,10 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
           <div class="row keep"><b>Keep in mind</b><span>Only 34 players, one sport, only women. But it shows that feeling fine and being ready aren't always the same.</span></div>
         </div>
         <div class="takeaway" style="background:#E3F4EA;border-left:6px solid #1F7A50"><b style="color:#1F7A50">In short:</b> After a match or a really hard session, plan 2 to 3 easier days before you go hard again.</div>
+        <div class="loop">
+          <div class="loop-num">6 days</div>
+          <div><b>So can you bring those 6 days down?</b> That's exactly what I wanted to know. The next parts give you a few clues from the studies. But the real answer starts with knowing what <em>your</em> blood says today. <a href="https://ig.me/m/martin.emde">Send me the word OPTIMIZE</a> and I'll tell you how I'd look at it.</div>
+        </div>
       </div>
       <div class="chart">
         <div class="title">Days until back to normal after one match</div>
@@ -451,6 +463,16 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
   </div>
 </section>
 
+<section class="wrap" style="padding-top:8px;padding-bottom:72px">
+  <div class="mid-cta">
+    <div>
+      <h3>What's your number?</h3>
+      <p>These numbers are group averages. Your body might be faster or slower. A blood test shows where <em>you</em> start, so you can see if a change actually works. Send me OPTIMIZE and I'll explain how.</p>
+    </div>
+    <a class="btn" href="https://ig.me/m/martin.emde">Message me OPTIMIZE</a>
+  </div>
+</section>
+
 <section id="part5" class="part tint">
   <div class="part-inner">
     <div class="part-head"><span class="big" style="background:#1F7A50">5</span><div><div class="kicker">Part 5</div><h2>What I'd do, step by step</h2></div></div>
@@ -458,7 +480,7 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
       <div class="step"><div class="n" style="color:#1F7A50">01</div><h3>Give it 3 days</h3><p>After a match or a really hard session, take it easier for a few days. Feeling fine isn't the same as being ready.</p></div>
       <div class="step"><div class="n" style="color:#C2571B">02</div><h3>Eat soon after</h3><p>Have some carbs and protein soon after training. Trained late? Have some protein before bed.</p></div>
       <div class="step"><div class="n" style="color:#7A5300">03</div><h3>Eat more on big weeks</h3><p>More training means more food, not less. Always tired and hurt? It could be a fuel problem.</p></div>
-      <div class="step last"><div class="n" style="color:#9BE8B8">04</div><h3>Measure, don't guess</h3><p>I used to guess with coffee and vitamins. A blood test shows what's really going on in your body. Then you know what to change.</p></div>
+      <div class="step last"><div class="n" style="color:#9BE8B8">04</div><h3>Measure, don't guess</h3><p>Test where you start. Change one thing. Test again. That's how you find out what shortens <em>your</em> recovery, instead of guessing like I did with coffee and vitamins.</p></div>
     </div>
   </div>
 </section>
@@ -479,14 +501,14 @@ footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
       </svg>
     </div>
     <div class="txt">
-      <h2>Want to talk about your recovery?</h2>
+      <h2>Want to bring your 6 days down?</h2>
       <p>I'm Martin. I know what it's like to be tired and hurt and not know why. I work with test-based sports nutrition. No magic fixes. Just an honest chat about what you can measure.</p>
       <div class="offer">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9BE8B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>
-        <span>Send me a message and I'll send you my free recovery checklist for athletes.</span>
+        <span>Send me the word <b>OPTIMIZE</b> on Instagram. I'll tell you what I'd look at in your blood test, and send you my free recovery checklist for athletes.</span>
       </div>
       <div class="btns" style="align-items:center">
-        <a class="btn white" href="https://ig.me/m/martin.emde">Message me on Instagram</a>
+        <a class="btn white" href="https://ig.me/m/martin.emde">Send me OPTIMIZE</a>
         <span style="font-size:15px;color:#D5E6DD">@martin.emde</span>
       </div>
       <small>Full transparency: I'm an independent partner with a nutrition company. I'll always tell you that upfront.</small>
