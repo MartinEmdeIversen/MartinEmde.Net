@@ -33,7 +33,11 @@ a{color:inherit}
 .hero h1 em{font-style:normal;color:var(--neon)}
 .hero .lead{font-size:20px;color:#B9D6C4;max-width:36ch}
 .hero-art{flex:1 1 300px;display:flex;justify-content:center}
-.hero-art svg{width:min(80vw,340px);height:auto}
+.portrait-box{position:relative;width:min(72vw,340px)}
+.portrait{display:block;width:100%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;position:relative;z-index:1}
+.ring{position:absolute;inset:-12px;border-radius:50%;border:3px dashed var(--neon);opacity:.55;animation:spin 40s linear infinite}
+.chip{position:absolute;z-index:2;left:-8%;bottom:6%;background:var(--neon);color:var(--dark);border-radius:16px;padding:.6rem .9rem;font-size:.85rem;font-weight:600;line-height:1.25;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.chip b{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:1.15rem}
 
 section.block{padding:80px 0}
 section.alt{background:var(--pale)}
@@ -94,15 +98,11 @@ footer a{color:var(--neon)}
         <div><a class="btn" href="#steps">Show me the steps</a></div>
       </div>
       <div class="hero-art">
-        <svg viewBox="0 0 300 300" role="img" aria-label="Illustration of a blood drop falling onto a test card">
-          <circle class="spin" cx="150" cy="150" r="138" fill="none" stroke="#3CF55A" stroke-width="3" stroke-dasharray="6 12" opacity=".5"/>
-          <rect x="70" y="150" width="160" height="96" rx="14" fill="#F4FFF5"/>
-          <circle cx="110" cy="198" r="18" fill="none" stroke="#B9D6C4" stroke-width="3"/>
-          <circle cx="150" cy="198" r="18" fill="none" stroke="#B9D6C4" stroke-width="3"/>
-          <circle cx="190" cy="198" r="18" fill="#C2571B" opacity=".9"/>
-          <rect x="84" y="226" width="80" height="8" rx="4" fill="#B9D6C4"/>
-          <path class="drop" d="M150 54 C 150 54 126 88 126 104 a24 24 0 0 0 48 0 C 174 88 150 54 150 54 Z" fill="#C2571B"/>
-        </svg>
+        <div class="portrait-box">
+          <div class="ring" aria-hidden="true"></div>
+          <img class="portrait" src="/martin.jpg" alt="Martin Emde smiling" width="500" height="500">
+          <div class="chip" aria-hidden="true"><b>Hi, I'm Martin</b>Let's look at your numbers</div>
+        </div>
       </div>
     </div>
   </div>
