@@ -62,6 +62,15 @@ section.alt{background:var(--pale)}
 .big{flex:1 1 260px;background:var(--dark);color:#F4FFF5;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .big .num{font-family:Archivo,sans-serif;font-weight:900;font-size:64px;line-height:1;color:var(--neon)}
 .big p{color:#B9D6C4}
+.feature{display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:var(--dark);color:#F4FFF5;border-radius:28px;padding:36px;margin-bottom:28px}
+.f-num{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(110px,16vw,180px);line-height:.85;color:var(--neon)}
+.f-text{flex:1 1 380px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.f-text .where{font-size:13px;font-weight:600;color:var(--neon)}
+.f-text h3{font-size:clamp(24px,3vw,34px);font-weight:900}
+.f-text p{color:#D5E6DD;font-size:17px}
+.f-text b{color:#fff}
+.f-text .keep{color:#9DB8AA;font-size:15px}
+.f-text .keep b{color:#B9D6C4}
 .honest{background:#fff;border-left:6px solid var(--orange);border-radius:18px;padding:22px 26px;font-size:18px}
 .honest b{color:var(--orange)}
 
@@ -141,7 +150,18 @@ footer a{color:var(--neon)}
   <div class="wrap">
     <div class="kicker">Why omega-3?</div>
     <h2>What the studies on athletes found</h2>
-    <p class="intro">Omega-3 is a type of fat your body can't make itself. It has to come from food. Here are two studies on athletes, and what they can and can't tell us.</p>
+    <p class="intro">Omega-3 is a type of fat your body can't make itself. It has to come from food. Here's what the research on omega-3 in sport found, and what it can and can't tell us.</p>
+
+    <div class="feature">
+      <div class="f-num">41</div>
+      <div class="f-text">
+        <div class="where">Review of 41 trials · FASEB Journal · 2026</div>
+        <h3>Remember the 6 days? That was CK.</h3>
+        <p>CK is the muscle damage sign that was still up 6 days after the match. Researchers pooled <b>41 randomised trials</b> on omega-3 in sport. With omega-3, CK came out <b>lower</b>. So did muscle soreness and two inflammation signs (IL-6 and TNF-α). The effect was moderate.</p>
+        <p>It worked best with <b>at least 2 grams a day for at least 6 weeks</b>, and more in recreational athletes than in elite athletes.</p>
+        <p class="keep"><b>Keep in mind:</b> I've only been able to read the summary, so I don't know how many of the 41 trials measured CK. And lower CK isn't proof you're ready to perform. In the soccer study below, CK was lower, but strength was the same.</p>
+      </div>
+    </div>
 
     <div class="study">
       <div class="study-text">
@@ -165,7 +185,7 @@ footer a{color:var(--neon)}
       <div class="big"><span class="num">&lt; ½</span><p>the muscle soreness with omega-3 added, compared with protein only</p></div>
     </div>
 
-    <div class="honest"><b>Honest note:</b> I can't promise you'll recover faster. Studies are small and every body is different. What I can promise is that you'll know your own number, instead of guessing.</div>
+    <div class="honest"><b>Honest note:</b> Lower CK and less soreness are good signs. But I can't promise you'll be back on the pitch faster. Every body is different. What I can promise is that you'll know your own number, instead of guessing.</div>
   </div>
 </section>
 
@@ -183,6 +203,7 @@ footer a{color:var(--neon)}
   <div class="wrap">
     <div>Sources</div>
     <ul>
+      <li><a href="https://doi.org/10.1096/fj.202504783R">Li & Zhang (2026). Effects of omega-3 supplementation on inflammation and recovery in sports: a meta-analysis. FASEB J.</a></li>
       <li><a href="https://doi.org/10.1123/ijsnem.2014-0041">von Schacky et al. (2014). Low omega-3 index in 106 German elite winter endurance athletes: a pilot study. Int J Sport Nutr Exerc Metab.</a></li>
       <li><a href="https://doi.org/10.1123/ijsnem.2017-0161">Philpott et al. (2018). Adding fish oil to whey protein, leucine and carbohydrate over a six-week supplementation period attenuates muscle soreness following eccentric exercise in competitive soccer players. Int J Sport Nutr Exerc Metab.</a></li>
     </ul>
