@@ -23,9 +23,10 @@ a{color:inherit}
 
 .hero{background:var(--dark);color:#F4FFF5;padding:28px 0 72px}
 .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}
-.logo{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:.04em;text-decoration:none}
+.logo{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
 .logo span{color:var(--neon)}
-.private{font-size:13px;font-weight:600;color:#B9D6C4;border:1px solid #2B5446;border-radius:999px;padding:4px 12px}
+.private{font-size:13px;font-weight:600;color:#B9D6C4;border:1px solid #2B5446;border-radius:999px;padding:4px 12px;white-space:nowrap}
+@media(max-width:480px){.top{gap:12px}.logo{font-size:15px}.private{font-size:12px;padding:4px 10px}}
 .hero-grid{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
 .hero-text{flex:999 1 460px;display:flex;flex-direction:column;gap:22px;min-width:0}
 .eyebrow{color:var(--neon);font-weight:600}
@@ -33,7 +34,7 @@ a{color:inherit}
 .hero h1 em{font-style:normal;color:var(--neon)}
 .hero .lead{font-size:20px;color:#B9D6C4;max-width:36ch}
 .me{display:flex;align-items:center;gap:14px}
-.face{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--neon);flex:none}
+.face{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--neon);flex:none}
 .me b{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:18px;color:#fff}
 .me span{font-size:14px;color:#B9D6C4}
 
@@ -121,10 +122,10 @@ footer a{color:var(--neon)}
 
 <header class="hero">
   <div class="wrap">
-    <div class="top"><a class="logo" href="/">MARTIN <span>EMDE</span></a><span class="private">Private link · just for you</span></div>
+    <div class="top"><a class="logo" href="/">MARTIN <span>EMDE</span></a><span class="private">Private link</span></div>
     <div class="hero-grid">
       <div class="hero-text">
-        <div class="me"><img class="face" src="/martin-face.jpg" alt="Martin Emde" width="72" height="72"><div><b>Hi, I'm Martin</b><span>Let's look at your numbers</span></div></div>
+        <div class="me"><img class="face" src="/martin-face.jpg" alt="Martin Emde" width="64" height="64"><div><b>Hi, I'm Martin</b><span>Let's look at your numbers</span></div></div>
         <p class="eyebrow">You sent me OPTIMIZE. Here's your next step.</p>
         <h1>Know your <em>number first.</em></h1>
         <p class="lead">You read about the 6 days. Now the question is: what does <em>your</em> blood say? Here's how I'd find out with you, step by step.</p>
@@ -351,7 +352,7 @@ footer a{color:var(--neon)}
       <li><a href="https://doi.org/10.3390/nu18060909">Wang et al. (2026). Comparative effects of dietary protein, creatine, and omega-3 supplementation on muscle strength, endurance, and recovery in trained athletes: a network meta-analysis. Nutrients.</a></li>
       <li><a href="https://doi.org/10.1080/17461391.2018.1491626">Black et al. (2018). Adding omega-3 fatty acids to a protein-based supplement during pre-season training results in reduced muscle soreness and the better maintenance of explosive power in professional Rugby Union players. Eur J Sport Sci.</a></li>
       <li><a href="https://doi.org/10.1123/ijsnem.2017-0161">Philpott et al. (2018). Adding fish oil to whey protein, leucine and carbohydrate over a six-week supplementation period attenuates muscle soreness following eccentric exercise in competitive soccer players. Int J Sport Nutr Exerc Metab.</a></li>
-      <li>Simopoulos (2007). Omega-3 fatty acids and athletics. Curr Sports Med Rep 6(4):230-6. PubMed 17617998.</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/17617998/">Simopoulos (2007). Omega-3 fatty acids and athletics. Curr Sports Med Rep 6(4):230-6.</a></li>
       <li><a href="https://doi.org/10.1186/s12944-025-02676-6">Torrissen, Gisslevik, Gundersen, Bolstad, Eide, Rizzo, Clayton &amp; Robertson (2025). Global variations in omega-3 fatty acid status and omega-6:omega-3 ratios: insights from &gt;500,000 whole-blood dried blood spot samples. Lipids Health Dis. Several authors work for the company that provides the test.</a></li>
       <li><a href="https://doi.org/10.3390/nu12082246">VanDusseldorp et al. (2020). Impact of varying dosages of fish oil on recovery and soreness following eccentric exercise. Nutrients.</a></li>
       <li><a href="https://doi.org/10.1249/MSS.0000000000003332">Heileson et al. (2024). Long-chain omega-3 fatty acid supplementation and exercise-induced muscle damage: EPA or DHA? Med Sci Sports Exerc.</a></li>
