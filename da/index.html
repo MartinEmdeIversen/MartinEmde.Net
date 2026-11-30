@@ -132,11 +132,16 @@ p{margin:0;max-width:58ch}
 
 /* Facts */
 .facts{padding:6rem 0}
-.facts h2{margin-bottom:2rem}
-.fact-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2rem 2.5rem}
-.fact-grid li{border-left:4px solid #4E8C6A;padding:.3rem 0 .3rem 1.1rem;display:grid;gap:.35rem}
-.fact-grid b{font-family:var(--display);font-weight:900;font-size:1.35rem;line-height:1.1}
+.facts-head{display:grid;gap:.8rem;margin-bottom:2.5rem}
+.facts-head p{color:var(--ink-soft);font-size:1.15rem}
+.fact-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;counter-reset:f}
+.fact-grid li{counter-increment:f;background:#fff;border:2px solid var(--dark);border-radius:22px;padding:1.3rem 1.3rem 1.4rem;display:grid;gap:.4rem;align-content:start}
+.fact-grid li::before{content:counter(f,decimal-leading-zero);font-family:var(--display);font-weight:900;font-size:1rem;color:#4E8C6A;letter-spacing:.04em}
+.fact-grid b{font-family:var(--display);font-weight:900;font-size:1.3rem;line-height:1.1}
 .fact-grid span{color:var(--ink-soft);font-size:.98rem;line-height:1.45}
+@media(min-width:1000px){.fact-grid{grid-template-columns:repeat(5,1fr)}}
+.facts-ask{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:1rem 1.4rem;align-items:center}
+.facts-ask p{font-family:var(--display);font-weight:800;font-size:1.3rem}
 
 /* Test */
 .test{background:var(--pale);padding:6rem 0}
@@ -284,15 +289,26 @@ footer a{color:var(--neon)}
 
 <section class="facts">
   <div class="wrap">
-    <h2>Lidt om mig</h2>
+    <div class="facts-head">
+      <h2>10 ting du måske ikke vidste om mig</h2>
+      <p>Ikke alt handler om sport. Men det hele har gjort mig til den, jeg er.</p>
+    </div>
     <ul class="fact-grid">
-      <li><b>Fodbold</b><span>Spillede på højt niveau som teenager.</span></li>
-      <li><b>Ultraløb</b><span>Først maraton. Så blev jeg ved.</span></li>
-      <li><b>Athletic Fitness</b><span>Konkurrerede og elskede træningen.</span></li>
-      <li><b>Tømrer</b><span>Uddannet, fra København. Jeg er stadig glad for mit dagjob.</span></li>
-      <li><b>Newcastle</b><span>Flyttede til England og lærte engelsk ved at bruge det hver dag.</span></li>
-      <li><b>Engang genert</b><span>Jeg kæmpede med social angst. Det blev bedre, én samtale ad gangen.</span></li>
+      <li><b>København til Herning</b><span>Født i København. I dag bor jeg i Herning.</span></li>
+      <li><b>Fem lande</b><span>Jeg har boet i Thailand, England, på Færøerne, i Spanien og i Danmark.</span></li>
+      <li><b>Fodbold først</b><span>Jeg spillede fodbold på højt niveau, da jeg var yngre.</span></li>
+      <li><b>11 år klar i hovedet</b><span>Jeg har ikke været fuld eller taget stoffer i 11 år.</span></li>
+      <li><b>Halv, hel, ultra</b><span>Jeg har løbet halvmaraton, maraton og ultraløb og konkurreret i Athletic Fitness.</span></li>
+      <li><b>Tømrer</b><span>Uddannet. Mange år i byggebranchen, og jeg er stadig glad for det.</span></li>
+      <li><b>Én bog startede det</b><span>Den første bog om personlig udvikling, jeg læste færdig, var Unlimited Power af Tony Robbins.</span></li>
+      <li><b>Engang genert</b><span>Jeg kæmpede med social angst. Så jeg snakkede med fremmede tre til fem gange om ugen i cirka et år.</span></li>
+      <li><b>Newcastle, 2015</b><span>Jeg flyttede derover uden at kende nogen og med begrænset engelsk. Jeg lærte det ved at bruge det hver dag.</span></li>
+      <li><b>Plan B</b><span>Jeg ville investere i ejendomme. I stedet endte jeg med at bygge en webshop.</span></li>
     </ul>
+    <div class="facts-ask">
+      <p>Hvilken overraskede dig?</p>
+      <a class="btn dark" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener" data-contact="">Fortæl mig det</a>
+    </div>
   </div>
 </section>
 

@@ -131,11 +131,16 @@ p{margin:0;max-width:58ch}
 
 /* Facts */
 .facts{padding:6rem 0}
-.facts h2{margin-bottom:2rem}
-.fact-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2rem 2.5rem}
-.fact-grid li{border-left:4px solid #4E8C6A;padding:.3rem 0 .3rem 1.1rem;display:grid;gap:.35rem}
-.fact-grid b{font-family:var(--display);font-weight:900;font-size:1.35rem;line-height:1.1}
+.facts-head{display:grid;gap:.8rem;margin-bottom:2.5rem}
+.facts-head p{color:var(--ink-soft);font-size:1.15rem}
+.fact-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;counter-reset:f}
+.fact-grid li{counter-increment:f;background:#fff;border:2px solid var(--dark);border-radius:22px;padding:1.3rem 1.3rem 1.4rem;display:grid;gap:.4rem;align-content:start}
+.fact-grid li::before{content:counter(f,decimal-leading-zero);font-family:var(--display);font-weight:900;font-size:1rem;color:#4E8C6A;letter-spacing:.04em}
+.fact-grid b{font-family:var(--display);font-weight:900;font-size:1.3rem;line-height:1.1}
 .fact-grid span{color:var(--ink-soft);font-size:.98rem;line-height:1.45}
+@media(min-width:1000px){.fact-grid{grid-template-columns:repeat(5,1fr)}}
+.facts-ask{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:1rem 1.4rem;align-items:center}
+.facts-ask p{font-family:var(--display);font-weight:800;font-size:1.3rem}
 
 /* Test */
 .test{background:var(--pale);padding:6rem 0}
@@ -283,15 +288,26 @@ footer a{color:var(--neon)}
 
 <section class="facts">
   <div class="wrap">
-    <h2>A few things about me</h2>
+    <div class="facts-head">
+      <h2>10 things you might not know about me</h2>
+      <p>Not everything is about sport. But all of it made me who I am.</p>
+    </div>
     <ul class="fact-grid">
-      <li><b>Football</b><span>Played at a high level as a teenager.</span></li>
-      <li><b>Ultramarathons</b><span>Marathons first. Then I kept going.</span></li>
-      <li><b>Athletic Fitness</b><span>Competed, and loved the training.</span></li>
-      <li><b>Carpenter</b><span>Qualified, from Copenhagen. I still enjoy my day job.</span></li>
-      <li><b>Newcastle</b><span>Moved to England and learned English by using it every day.</span></li>
-      <li><b>Shy, once</b><span>I struggled with social anxiety. I got better one conversation at a time.</span></li>
+      <li><b>Copenhagen to Herning</b><span>Born in Copenhagen. Today I live in Herning, Denmark.</span></li>
+      <li><b>Five countries</b><span>I&rsquo;ve lived in Thailand, England, the Faroe Islands, Spain and Denmark.</span></li>
+      <li><b>Football first</b><span>I played football at a high level when I was younger.</span></li>
+      <li><b>11 years clear</b><span>I haven&rsquo;t been drunk or used drugs in 11 years.</span></li>
+      <li><b>Half, full, ultra</b><span>I&rsquo;ve run half marathons, marathons and ultras, and competed in Athletic Fitness.</span></li>
+      <li><b>Carpenter</b><span>Qualified. Many years in the building industry, and I still enjoy it.</span></li>
+      <li><b>One book started it</b><span>The first personal development book I finished was Unlimited Power by Tony Robbins.</span></li>
+      <li><b>Shy, once</b><span>I struggled with social anxiety. So I talked to strangers three to five times a week, for about a year.</span></li>
+      <li><b>Newcastle, 2015</b><span>I moved there knowing nobody, with limited English. I learned by using it every day.</span></li>
+      <li><b>Plan B</b><span>I planned to invest in property. Instead I ended up building an online shop.</span></li>
     </ul>
+    <div class="facts-ask">
+      <p>Which one surprised you?</p>
+      <a class="btn dark" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener" data-contact="">Tell me</a>
+    </div>
   </div>
 </section>
 
