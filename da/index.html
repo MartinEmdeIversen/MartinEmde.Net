@@ -49,10 +49,17 @@ p{margin:0;max-width:58ch}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1.2rem;padding-bottom:1.2rem}
 .logo{font-family:var(--display);font-weight:900;font-size:1.15rem;letter-spacing:.04em;color:var(--on-dark);text-decoration:none}
 .logo span{color:var(--neon)}
-.top nav a{color:var(--on-dark-soft);text-decoration:none;font-weight:600;font-size:.95rem;margin-left:1.4rem}
-.top nav a:hover{color:var(--neon)}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .9rem;border:1.5px solid var(--on-dark-soft);border-radius:999px;color:var(--on-dark);font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:hover,.menu[open] summary{color:var(--neon);border-color:var(--neon)}
+.menu summary:focus-visible{outline:2px solid var(--on-dark);outline-offset:3px}
+.menu summary svg{width:16px;height:16px}
+.menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:230px;display:grid;padding:.5rem;background:var(--on-dark);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.menu-panel a{padding:.75rem .9rem;border-radius:12px;color:var(--dark);text-decoration:none;font-weight:600;font-size:1rem}
+.menu-panel a:hover,.menu-panel a:focus-visible{background:var(--pale);outline:none}
 .top-right{display:flex;align-items:center}
-.logo,.top nav a{white-space:nowrap}
+.logo{white-space:nowrap}
 .lang{display:inline-flex;margin-left:1.4rem;border:1.5px solid var(--on-dark-soft);border-radius:999px;overflow:hidden;font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.04em}
 .lang a{padding:.35rem .75rem;color:var(--on-dark-soft);text-decoration:none}
 .lang a:hover{color:var(--neon)}
@@ -177,7 +184,7 @@ footer .wrap{display:grid;gap:.4rem}
 footer a{color:var(--neon)}
 
 @media(max-width:859px){.hero{padding-top:1.5rem}.hero .wrap{gap:1.6rem}.portrait-box{order:-1;justify-self:start;width:132px}.ring{inset:-8px;border-width:2px}.chip{display:none}}
-@media(max-width:520px){.top nav a:not(:last-child){display:none}.top nav a{margin-left:0;font-size:.9rem}.lang{margin-left:.75rem}.lang a{padding:.3rem .6rem}.btn-row .btn{width:100%}.btn.ghost{min-height:48px;border:0;text-decoration:underline;text-underline-offset:4px}}
+@media(max-width:520px){.logo{font-size:1rem}.menu summary{padding:.35rem .7rem;gap:.4rem}.menu-panel{min-width:250px}.lang{margin-left:.5rem}.lang a{padding:.3rem .6rem}.btn-row .btn{width:100%}.btn.ghost{min-height:48px;border:0;text-decoration:underline;text-underline-offset:4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -187,7 +194,7 @@ footer a{color:var(--neon)}
   <div class="wrap">
     <a class="logo" href="/da/">MARTIN <span>EMDE</span></a>
     <div class="top-right">
-      <nav><a href="#about">Om mig</a><a href="#help">Sådan hjælper jeg</a><a href="/articles/">Artikler</a><a href="https://ig.me/m/martin.emde">Skriv til mig</a></nav>
+      <details class="menu"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</summary><nav class="menu-panel" aria-label="Menu"><a href="#about">Om mig</a><a href="#help">Sådan kan jeg hjælpe dig</a><a href="#test">Test din ernæring</a><a href="#business">Byg en forretning ved siden af din sport</a><a href="/articles/">Artikler (på engelsk)</a></nav></details>
       <div class="lang" role="group" aria-label="Sprog"><a href="/" hreflang="en" lang="en">EN</a><a href="/da/" hreflang="da" lang="da" aria-current="page">DA</a></div>
     </div>
   </div>
@@ -352,5 +359,10 @@ footer a{color:var(--neon)}
   </div>
 </footer>
 
+<script>
+document.querySelectorAll('.menu-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
+document.addEventListener('click',e=>{const m=document.querySelector('.menu');if(m&&m.open&&!m.contains(e.target))m.removeAttribute('open')});
+document.addEventListener('keydown',e=>{const m=document.querySelector('.menu');if(e.key==='Escape'&&m&&m.open){m.removeAttribute('open');m.querySelector('summary').focus()}});
+</script>
 </body>
 </html>
