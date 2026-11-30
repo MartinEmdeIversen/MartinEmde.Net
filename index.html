@@ -9,6 +9,10 @@
 <meta property="og:title" content="Martin Emde | Measure, don't guess">
 <meta property="og:description" content="Test-based sports nutrition for athletes, and a business alongside your sport.">
 <meta property="og:image" content="https://martinemde.net/img/martin-portrait-green.jpg">
+<link rel="canonical" href="https://martinemde.net/">
+<link rel="alternate" hreflang="en" href="https://martinemde.net/">
+<link rel="alternate" hreflang="da" href="https://martinemde.net/da/">
+<link rel="alternate" hreflang="x-default" href="https://martinemde.net/">
 <link rel="icon" href="/img/martin-portrait-green.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,6 +49,13 @@ p{margin:0;max-width:58ch}
 .logo span{color:var(--neon)}
 .top nav a{color:var(--on-dark-soft);text-decoration:none;font-weight:600;font-size:.95rem;margin-left:1.4rem}
 .top nav a:hover{color:var(--neon)}
+.top-right{display:flex;align-items:center}
+.logo,.top nav a{white-space:nowrap}
+.lang{display:inline-flex;margin-left:1.4rem;border:1.5px solid var(--on-dark-soft);border-radius:999px;overflow:hidden;font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.04em}
+.lang a{padding:.35rem .75rem;color:var(--on-dark-soft);text-decoration:none}
+.lang a:hover{color:var(--neon)}
+.lang a[aria-current]{background:var(--neon);color:var(--dark)}
+.lang a:focus-visible{outline:2px solid var(--on-dark);outline-offset:-3px}
 
 /* Hero */
 .hero{background:var(--dark);color:var(--on-dark);padding:2.5rem 0 4rem;overflow:hidden}
@@ -157,14 +168,14 @@ p{margin:0;max-width:58ch}
 /* Final */
 .final{background:var(--pale);color:var(--dark);padding:6rem 0}
 .final .wrap{display:grid;gap:1.4rem;justify-items:start}
-.final h2{font-size:clamp(2.6rem,10vw,5.2rem);max-width:12ch}
+.final h2{font-size:clamp(2.1rem,9.5vw,5.2rem);max-width:12ch}
 .final p{font-size:1.2rem}
 footer{background:var(--dark);color:var(--on-dark-soft);padding:2.2rem 0;font-size:.9rem}
 footer .wrap{display:grid;gap:.4rem}
 footer a{color:var(--neon)}
 
 @media(max-width:859px){.hero{padding-top:1.5rem}.hero .wrap{gap:1.6rem}.portrait-box{order:-1;justify-self:start;width:132px}.ring{inset:-8px;border-width:2px}.chip{display:none}}
-@media(max-width:520px){.top nav a:not(:last-child){display:none}.btn-row .btn{width:100%}.btn.ghost{min-height:48px;border:0;text-decoration:underline;text-underline-offset:4px}}
+@media(max-width:520px){.top nav a:not(:last-child){display:none}.top nav a{margin-left:0;font-size:.9rem}.lang{margin-left:.75rem}.lang a{padding:.3rem .6rem}.btn-row .btn{width:100%}.btn.ghost{min-height:48px;border:0;text-decoration:underline;text-underline-offset:4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -173,7 +184,10 @@ footer a{color:var(--neon)}
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/">MARTIN <span>EMDE</span></a>
-    <nav><a href="#about">About</a><a href="#help">How I help</a><a href="/articles/">Articles</a><a href="https://ig.me/m/martin.emde">Message me</a></nav>
+    <div class="top-right">
+      <nav><a href="#about">About</a><a href="#help">How I help</a><a href="/articles/">Articles</a><a href="https://ig.me/m/martin.emde">Message me</a></nav>
+      <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/da/" hreflang="da" lang="da">DA</a></div>
+    </div>
   </div>
 </header>
 
