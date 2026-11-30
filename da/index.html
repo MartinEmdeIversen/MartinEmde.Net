@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Martin Emde | Testbaseret sportsernæring til atleter</title>
 <meta name="description" content="Jeg er Martin Emde. Jeg hjælper atleter med at måle deres ernæring med en simpel blodprøve i stedet for at gætte, og jeg hjælper folk med at bygge en forretning ved siden af deres sport.">
-<meta name="keywords" content="Martin Emde, testbaseret sportsernæring, sportsernæring til atleter, kost til atleter, blodprøve ernæring, mål i stedet for at gætte, forretning ved siden af sporten">
-<meta property="og:title" content="Martin Emde | Mål, gæt ikke">
+<meta name="keywords" content="Martin Emde, testbaseret sportsernæring, sportsernæring til atleter, kost til atleter, blodprøve ernæring, test i stedet for at gætte, forretning ved siden af sporten">
+<meta property="og:title" content="Martin Emde | Test, gæt ikke">
 <meta property="og:description" content="Testbaseret sportsernæring til atleter, og en forretning ved siden af din sport.">
 <meta property="og:locale" content="da_DK">
 <meta property="og:image" content="https://martinemde.net/img/martin-portrait-green.jpg">
@@ -27,6 +27,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
 img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
@@ -44,7 +45,7 @@ p{margin:0;max-width:58ch}
 .keyword{font-family:var(--display);font-weight:900;letter-spacing:.02em}
 
 /* Top bar */
-.top{background:var(--dark);color:var(--on-dark)}
+.top{background:var(--dark);color:var(--on-dark);position:sticky;top:0;z-index:50;box-shadow:0 1px 0 rgba(255,255,255,.06)}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1.2rem;padding-bottom:1.2rem}
 .logo{font-family:var(--display);font-weight:900;font-size:1.15rem;letter-spacing:.04em;color:var(--on-dark);text-decoration:none}
 .logo span{color:var(--neon)}
@@ -196,7 +197,7 @@ footer a{color:var(--neon)}
   <div class="wrap">
     <div class="hero-text">
       <p class="eyebrow">Hej, jeg hedder Martin Emde.</p>
-      <h1>Mål, <em>gæt ikke.</em></h1>
+      <h1>Test, <em>gæt ikke.</em></h1>
       <p class="lead"><b>Testbaseret sportsernæring</b> til atleter. En simpel blodprøve viser, hvor din krop står lige nu, så du kan stoppe med at gætte.</p>
       <div class="btn-row">
         <a class="btn" href="#help">Sådan kan jeg hjælpe dig</a>
@@ -217,7 +218,7 @@ footer a{color:var(--neon)}
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span><span>Mål, gæt ikke.</span><span>&#9679;</span></div></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span><span>Test, gæt ikke.</span><span>&#9679;</span></div></div>
 
 <main>
 <section class="help" id="help">
