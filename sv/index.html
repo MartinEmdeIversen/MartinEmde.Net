@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Emde | Testbaserad idrottsnutrition för idrottare</title>
+<meta name="description" content="Jag heter Martin Emde. Jag hjälper idrottare att mäta sin kost med ett enkelt blodprov i stället för att gissa, och jag hjälper människor att bygga ett företag vid sidan av sin idrott.">
+<meta name="keywords" content="Martin Emde, testbaserad idrottsnutrition, idrottsnutrition för idrottare, kost för idrottare, blodprov kost, testa i stället för att gissa, företag vid sidan av idrotten">
+<meta property="og:title" content="Martin Emde | Sluta gissa. Testa i stället.">
+<meta property="og:description" content="Testbaserad idrottsnutrition för idrottare, och ett företag vid sidan av din idrott.">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:image" content="https://martinemde.net/img/martin-portrait-green.jpg">
+<link rel="canonical" href="https://martinemde.net/sv/">
+<link rel="alternate" hreflang="en" href="https://martinemde.net/">
+<link rel="alternate" hreflang="da" href="https://martinemde.net/da/">
+<link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/">
+<link rel="alternate" hreflang="x-default" href="https://martinemde.net/">
+<link rel="icon" href="/img/martin-portrait-green.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#0F2A22; --dark-2:#1A3D31; --neon:#A9CDB6; --pale:#EEF3EF; --bg:#F8F7F3; --cta:#8EE89B; --cta-hover:#A6EFB0;
+  --ink:#2A3D35; --ink-soft:#55675E; --on-dark:#E4EDE7; --on-dark-soft:#B5C9BD;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.3rem,8vw,4.2rem);font-weight:900;letter-spacing:-.03em;text-transform:uppercase}
+h3{font-size:1.3rem;font-weight:800}
+p{margin:0;max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:0 1.9rem;border-radius:999px;background:var(--cta);color:var(--dark);border:2px solid var(--dark);font-family:var(--display);font-weight:800;font-size:1.1rem;text-decoration:none;box-shadow:0 6px 18px rgba(142,232,155,.30);transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px);background:var(--cta-hover)}
+.btn:focus-visible{outline:3px solid var(--on-dark);outline-offset:4px}
+.btn.ghost{background:transparent;color:var(--on-dark);border:2px solid var(--on-dark-soft);box-shadow:none}
+.btn.ghost:hover{background:transparent;color:var(--neon)}
+.btn.dark{}
+.btn.dark:focus-visible{outline-color:var(--dark)}
+.keyword{font-family:var(--display);font-weight:900;letter-spacing:.02em}
+
+/* Top bar */
+.top{background:var(--dark);color:var(--on-dark);position:sticky;top:0;z-index:50;box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1.2rem;padding-bottom:1.2rem}
+.logo{font-family:var(--display);font-weight:900;font-size:1.15rem;letter-spacing:.04em;color:var(--on-dark);text-decoration:none}
+.logo span{color:var(--neon)}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .9rem;border:1.5px solid var(--on-dark-soft);border-radius:999px;color:var(--on-dark);font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:hover,.menu[open] summary{color:var(--neon);border-color:var(--neon)}
+.menu summary:focus-visible{outline:2px solid var(--on-dark);outline-offset:3px}
+.menu summary svg{width:16px;height:16px}
+.menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:230px;display:grid;padding:.5rem;background:var(--on-dark);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.menu-panel a{padding:.75rem .9rem;border-radius:12px;color:var(--dark);text-decoration:none;font-weight:600;font-size:1rem}
+.menu-panel a:hover,.menu-panel a:focus-visible{background:var(--pale);outline:none}
+.top-right{display:flex;align-items:center}
+.logo{white-space:nowrap}
+.lang{display:inline-flex;margin-left:1.4rem;border:1.5px solid var(--on-dark-soft);border-radius:999px;overflow:hidden;font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.04em}
+.lang a{padding:.35rem .75rem;color:var(--on-dark-soft);text-decoration:none}
+.lang a:hover{color:var(--neon)}
+.lang a[aria-current]{background:var(--neon);color:var(--dark)}
+.lang a:focus-visible{outline:2px solid var(--on-dark);outline-offset:-3px}
+
+/* Hero */
+.hero{background:var(--dark);color:var(--on-dark);padding:2.5rem 0 4rem;overflow:hidden}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+.hero-text{display:grid;gap:1.4rem;min-width:0}
+.eyebrow{font-weight:600;color:var(--neon);letter-spacing:.02em}
+.hero h1{font-size:clamp(3.4rem,14vw,6.6rem);font-weight:900;letter-spacing:-.035em;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--neon)}
+.hero h1{font-size:clamp(2.4rem,10.5vw,5.4rem)}
+.hero .lead{font-size:1.25rem;color:var(--on-dark-soft);max-width:36ch}
+.hero .lead b{color:var(--on-dark);font-weight:600}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.trust{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--on-dark-soft);font-size:.95rem}
+.trust li{display:flex;align-items:center;gap:.45rem}
+.trust li::before{content:"";width:18px;height:18px;flex:none;border-radius:50%;background:var(--neon) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='%230F2A22' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.portrait-box{position:relative;justify-self:center;width:min(74vw,400px)}
+.portrait{width:100%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;position:relative;z-index:1;animation:rise .9s ease-out both}
+.ring{position:absolute;inset:-14px;border-radius:50%;border:3px dashed var(--neon);opacity:.55;animation:spin 40s linear infinite}
+.chip{position:absolute;z-index:2;background:var(--on-dark);color:var(--dark);border-radius:16px;padding:.6rem .9rem;font-size:.85rem;font-weight:600;line-height:1.25;box-shadow:0 10px 30px rgba(0,0,0,.25);animation:float 5s ease-in-out infinite}
+.chip b{display:block;font-family:var(--display);font-weight:900;font-size:1.3rem}
+.chip.one{left:-6%;bottom:12%}
+.chip.two{right:-4%;top:8%;animation-delay:-2.5s;background:var(--neon)}
+@keyframes rise{from{transform:translateY(14px) scale(.97)}to{transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(min-width:860px){
+  .hero{padding:4.5rem 0 6rem}
+  .hero .wrap{grid-template-columns:1.35fr 1fr;gap:3.5rem}
+  .portrait-box{justify-self:end;width:100%;max-width:410px}
+}
+
+/* Ticker */
+.ticker{background:#4E8C6A;color:#fff;overflow:hidden;white-space:nowrap;padding:.9rem 0}
+.ticker-track{display:inline-flex;gap:2.5rem;animation:slide 26s linear infinite;font-family:var(--display);font-weight:900;font-size:clamp(1.3rem,4vw,2rem);text-transform:uppercase}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* Help overview */
+.help{padding:6rem 0}
+.help .wrap{display:grid;gap:2.2rem}
+.help-head{display:grid;gap:1rem}
+.help-head p{color:var(--ink-soft);font-size:1.15rem}
+.ways{display:grid;gap:22px}
+@media(min-width:760px){.ways{grid-template-columns:1fr 1fr}}
+.way{display:flex;flex-direction:column;gap:.9rem;border:2px solid var(--dark);border-radius:28px;padding:1.8rem 1.6rem;background:#fff;color:var(--ink);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.way:hover{transform:translateY(-4px);box-shadow:8px 8px 0 var(--dark)}
+.way:focus-visible{outline:3px solid var(--dark);outline-offset:4px}
+.way .num{font-family:var(--display);font-weight:900;font-size:3.6rem;line-height:.85}
+.way h3{font-size:1.7rem;line-height:1.05}
+.way p{color:var(--ink-soft)}
+.way .more{margin-top:auto;padding-top:.4rem;font-family:var(--display);font-weight:800}
+.way .more::after{content:" \2193"}
+.way.alt{background:var(--dark);color:var(--on-dark);border-color:var(--dark)}
+.way.alt p{color:var(--on-dark-soft)}
+.way.alt .num,.way.alt .more{color:var(--neon)}
+.way .more{color:var(--ink)}
+.way svg{width:64px;height:64px}
+
+/* Story */
+.story{background:var(--pale);padding:6rem 0}
+.story .wrap{display:grid;gap:2.5rem}
+.story-text{display:grid;gap:1rem;min-width:0}
+.story-text .turn{font-family:var(--display);font-size:clamp(2rem,6.5vw,3.2rem);font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1;max-width:16ch;margin:1rem 0}
+.story img{width:100%;max-width:440px;border-radius:28px}
+.story .note{color:var(--ink-soft);font-size:.95rem}
+@media(min-width:860px){.story .wrap{grid-template-columns:1.25fr 1fr;gap:4.5rem;align-items:start}.story img{position:sticky;top:2rem}}
+
+/* Facts */
+.facts{padding:6rem 0}
+.facts-head{display:grid;gap:.8rem;margin-bottom:2.5rem}
+.facts-head p{color:var(--ink-soft);font-size:1.15rem}
+.fact-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;counter-reset:f}
+.fact-grid li{counter-increment:f;background:#fff;border:2px solid var(--dark);border-radius:22px;padding:1.3rem 1.3rem 1.4rem;display:grid;gap:.4rem;align-content:start}
+.fact-grid li::before{content:counter(f,decimal-leading-zero);font-family:var(--display);font-weight:900;font-size:1rem;color:#4E8C6A;letter-spacing:.04em}
+.fact-grid b{font-family:var(--display);font-weight:900;font-size:1.3rem;line-height:1.1}
+.fact-grid span{color:var(--ink-soft);font-size:.98rem;line-height:1.45}
+@media(min-width:1000px){.fact-grid{grid-template-columns:repeat(5,1fr)}}
+.fact-grid li{cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.fact-grid li:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--dark)}
+.fact-grid li:focus-visible{outline:3px solid var(--dark);outline-offset:3px}
+.fact-grid li::after{content:"Tryk for at v\00E6lge \2192";margin-top:.5rem;font-family:var(--display);font-weight:800;font-size:.85rem;color:#4E8C6A}
+.facts-head b{color:var(--ink);font-weight:600}
+.contact .picked{display:grid;gap:.4rem}
+.contact [hidden]{display:none!important}
+.contact .picked .msg{background:#fff;border:1.5px solid #4E8C6A;border-radius:14px;padding:.7rem .9rem;font-weight:600;color:var(--ink)}
+.facts-ask{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:1rem 1.4rem;align-items:center}
+.facts-ask p{font-family:var(--display);font-weight:800;font-size:1.3rem}
+
+/* Test */
+.test{background:var(--pale);padding:6rem 0}
+.test .wrap{display:grid;gap:3rem}
+.test-head{display:grid;gap:1rem}
+.test-head p{font-size:1.15rem;color:var(--ink-soft)}
+.label{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:2.25rem;counter-reset:s}
+.steps li{display:grid;grid-template-columns:4rem 1fr;gap:1rem;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:900;font-size:4rem;line-height:.85;color:var(--dark)}
+.steps li div{display:grid;gap:.35rem;min-width:0}
+@media(min-width:860px){.test .steps{grid-template-columns:repeat(4,1fr);gap:2.5rem}.test .steps li{grid-template-columns:1fr;gap:.9rem}.test .steps li::before{font-size:5.5rem}}
+.cta-row{display:grid;gap:1rem;justify-items:start}
+.cta-row p{font-size:1.15rem}
+
+.contact{border:0;padding:0;background:transparent;max-width:min(92vw,420px);width:100%}
+.contact::backdrop{background:rgba(15,42,34,.6)}
+.contact-box{background:var(--bg);color:var(--ink);border-radius:26px;padding:1.6rem 1.4rem 1.4rem;display:grid;gap:1.1rem;position:relative}
+.contact h2{font-size:1.6rem;text-transform:none;letter-spacing:-.01em;padding-right:2.5rem}
+.contact .hint{color:var(--ink-soft);font-size:.98rem}
+.contact .hint b{font-family:var(--display);font-weight:900;color:var(--ink)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.contact-grid a{display:grid;justify-items:center;gap:.45rem;padding:1rem .5rem;border:2px solid var(--dark);border-radius:18px;background:#fff;color:var(--dark);text-decoration:none;font-family:var(--display);font-weight:800;transition:transform .15s ease,background .15s ease}
+.contact-grid a:hover,.contact-grid a:focus-visible{background:var(--cta);transform:translateY(-2px);outline:none}
+.contact-grid svg{width:34px;height:34px}
+.contact .close{position:absolute;top:1rem;right:1rem;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ink-soft);background:transparent;color:var(--ink);font-size:1.4rem;line-height:1;cursor:pointer}
+/* Business */
+.biz{background:var(--dark);color:var(--on-dark);padding:6rem 0}
+.biz .wrap{display:grid;gap:2.75rem}
+.biz-text{display:grid;gap:1rem;min-width:0}
+.biz-text > p{color:var(--on-dark-soft)}
+.biz-text > p.big{color:var(--on-dark);font-size:1.3rem;font-weight:500}
+.biz .label{color:var(--neon)}
+.biz h3{color:var(--neon);margin-top:1.25rem;text-transform:uppercase;letter-spacing:.01em}
+.biz .steps{gap:1.1rem}
+.biz .steps li{grid-template-columns:2.6rem 1fr}
+.biz .steps li::before{font-size:2rem;color:var(--neon)}
+.biz .keyword{color:var(--neon)}
+.biz img{width:100%;max-width:420px;border-radius:28px}
+@media(min-width:860px){.biz .wrap{grid-template-columns:1fr 1.3fr;gap:4.5rem;align-items:start}.biz img{position:sticky;top:2rem}}
+
+/* Articles teaser */
+.reads{padding:5rem 0}
+.reads-box{border:2px dashed var(--dark);border-radius:28px;padding:2rem 1.6rem;display:grid;gap:1.2rem;align-items:center}
+.reads-box h2{font-size:clamp(1.9rem,6vw,3rem)}
+.reads-box p{color:var(--ink-soft)}
+@media(min-width:860px){.reads-box{grid-template-columns:1fr auto;padding:2.5rem 2.8rem;gap:2.5rem}}
+
+/* Final */
+.final{background:var(--pale);color:var(--dark);padding:6rem 0}
+.final .wrap{display:grid;gap:1.4rem;justify-items:start}
+.final h2{font-size:clamp(2.1rem,9.5vw,5.2rem);max-width:12ch}
+.final p{font-size:1.2rem}
+footer{background:var(--dark);color:var(--on-dark-soft);padding:2.2rem 0;font-size:.9rem}
+footer .wrap{display:grid;gap:.4rem}
+footer a{color:var(--neon)}
+
+@media(max-width:859px){.hero{padding-top:1.5rem}.hero .wrap{gap:1.6rem}.portrait-box{order:-1;justify-self:start;width:132px}.ring{inset:-8px;border-width:2px}.chip{display:none}}
+@media(max-width:520px){.logo{font-size:1rem}.menu summary{padding:.35rem .7rem;gap:.4rem}.menu-panel{min-width:250px}.lang{margin-left:.5rem}.lang a{padding:.3rem .6rem}.btn-row .btn{width:100%}.btn.ghost{min-height:48px;border:0;text-decoration:underline;text-underline-offset:4px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.lang a{display:inline-flex;align-items:center;gap:.4rem;min-height:36px;margin:0}
+.flag{width:20px;height:14px;border-radius:3px;flex:none}
+@media(max-width:520px){.lang a{padding:.3rem .5rem;gap:.3rem}.flag{width:18px;height:12px}}
+@media(max-width:560px){.lang{margin-left:.4rem}.lang a{font-size:0;letter-spacing:0;padding:.35rem .5rem;gap:0}.lang .flag{width:22px;height:15px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/sv/">MARTIN <span>EMDE</span></a>
+    <div class="top-right">
+      <details class="menu"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</summary><nav class="menu-panel" aria-label="Menu"><a href="/sv/om-mig/">Om mig</a><a href="#help">Så kan jag hjälpa dig</a><a href="#test">Testa din kost</a><a href="#business">Bygg ett företag vid sidan av din idrott</a><a href="/sv/artiklar/">Artiklar</a></nav></details>
+      <div class="lang" role="group" aria-label="Språk"><a href="/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg>EN</a><a href="/da/" hreflang="da" lang="da"><svg class="flag" viewBox="0 0 37 28" aria-hidden="true"><rect width="37" height="28" fill="#C8102E"/><path d="M12 0V28M0 14H37" stroke="#fff" stroke-width="4"/></svg>DA</a><a href="/sv/" hreflang="sv" lang="sv" aria-current="page"><svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><path d="M6 0V10M0 5H16" stroke="#FECC02" stroke-width="2"/></svg>SV</a></div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Hej, jag heter Martin Emde.</p>
+      <h1>Sluta gissa. <em>Testa i&nbsp;stället.</em></h1>
+      <p class="lead"><b>Testbaserad idrottsnutrition</b> för idrottare. Ett enkelt blodprov visar var din kropp står just nu, så att du kan sluta gissa.</p>
+      <div class="btn-row">
+        <a class="btn" href="#help">Så kan jag hjälpa dig</a>
+        <a class="btn ghost" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener" data-contact="">Skicka ett meddelande</a>
+      </div>
+      <ul class="trust">
+        <li>Idrottare sedan tonåren</li>
+        <li>Byggt på studier av idrottare</li>
+        <li>Jag svarar själv på alla meddelanden</li>
+      </ul>
+    </div>
+    <div class="portrait-box">
+      <div class="ring" aria-hidden="true"></div>
+      <img class="portrait" src="/img/martin-portrait-green.jpg" alt="Martin Emde ler" width="500" height="500">
+      <div class="chip one" aria-hidden="true"><b>Entreprenör</b>vid sidan av idrotten</div>
+      <div class="chip two" aria-hidden="true"><b>Idrottare</b>för livet</div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span><span>Sluta gissa. Testa i stället.</span><span>&#9679;</span></div></div>
+
+<main>
+<section class="help" id="help">
+  <div class="wrap">
+    <div class="help-head">
+      <h2>Två sätt jag kan hjälpa dig</h2>
+      <p>Du håller koll på ditt tempo, dina lyft och din sömn. Vad mäter du egentligen när det gäller din kost?</p>
+    </div>
+    <div class="ways">
+      <a class="way" href="#test">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#E6F0EA"/><path d="M32 14c6 9 11 15 11 22a11 11 0 0 1-22 0c0-7 5-13 11-22z" fill="#0F2A22"/><path d="M27 37a5 5 0 0 0 5 5" stroke="#A9CDB6" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        <span class="num">1</span>
+        <h3>Testa din kost</h3>
+        <p>Ett enkelt blodprov hemma visar var du står i dag. Då kan du göra ett mer informerat val om hur du äter.</p>
+        <span class="more">Se hur det fungerar</span>
+      </a>
+      <a class="way alt" href="#business">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1A3D31"/><circle cx="20" cy="26" r="6" fill="#A9CDB6"/><circle cx="44" cy="26" r="6" fill="#A9CDB6"/><circle cx="32" cy="44" r="6" fill="#E4EDE7"/><path d="M20 26L32 44L44 26Z" fill="none" stroke="#B5C9BD" stroke-width="2"/></svg>
+        <span class="num">2</span>
+        <h3>Bygg något vid sidan av din idrott</h3>
+        <p>Ett företag kring något du redan brinner för. Träffa ambitiösa människor i idrotten och utanför.</p>
+        <span class="more">Se hur det ser ut</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="wrap">
+    <div class="story-text">
+      <h2>Jag har hållit på med idrott större delen av mitt liv.</h2>
+      <p>Fotboll på hög nivå. Mycket löpning. Athletic Fitness.</p>
+      <p>Sen 2021 blev jag skadad och min energi var borta. Och jag insåg att jag hade gissat hela tiden.</p>
+      <p>I dag mäter jag. Och vid sidan av idrotten och mitt jobb som snickare bygger jag ett företag.</p>
+      <div style="margin-top:1rem"><a class="btn dark" href="/sv/om-mig/">Lär känna mig</a></div>
+    </div>
+    <img src="/img/martin-sea.jpg" alt="Martin står vid havet efter träning" width="720" height="959" loading="lazy">
+  </div>
+</section>
+
+<section class="test" id="test">
+  <div class="wrap">
+    <div class="test-head">
+      <p class="label">Sätt 1: Testa din kost</p>
+      <h2>Ta reda på vad din kropp faktiskt säger dig.</h2>
+    </div>
+    <ol class="steps">
+      <li><div><h3>Gör ett enkelt test hemma</h3><p>Ett litet stick i fingret, och du skickar det till ett laboratorium.</p></div></li>
+      <li><div><h3>Få dina värden</h3><p>Nu vet du var du står i dag.</p></div></li>
+      <li><div><h3>Använd det du lär dig</h3><p>Vi pratar om vad det kan betyda för hur du äter.</p></div></li>
+      <li><div><h3>Testa igen efter ungefär fyra månader</h3><p>Nu kan du se vad som har förändrats.</p></div></li>
+    </ol>
+    <div class="cta-row">
+      <p>Nyfiken? Skicka ordet <span class="keyword">OPTIMIZE</span>.</p>
+      <a class="btn dark" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener" data-contact="OPTIMIZE">Skicka ett meddelande</a>
+    </div>
+  </div>
+</section>
+
+<section class="biz" id="business">
+  <div class="wrap">
+    <img src="/img/martin-work.jpg" alt="Martin ler på jobbet i en reflexjacka" width="720" height="771" loading="lazy">
+    <div class="biz-text">
+      <p class="label">Sätt 2: Bygg något vid sidan av din idrott</p>
+      <h2>Har du någonsin tänkt på att bygga ett företag vid sidan av din idrott?</h2>
+      <p class="big">Kring något du redan brinner för.</p>
+      <p>Jag är utbildad snickare från Köpenhamn. Jag har ett dagjobb som jag verkligen trivs med.</p>
+      <p>Vid sidan av bygger jag ett internationellt onlineföretag med team i Danmark, Sverige, England och USA.</p>
+      <p>För mig handlar det om frihet. Mer tid med min flickvän, min familj och de människor som betyder mest.</p>
+      <p>Och det bästa är människorna. Du träffar ambitiösa personer i idrotten och utanför. Ni håller kontakten. Dörrar öppnas.</p>
+      <h3>Så ser dina första steg ut</h3>
+      <ol class="steps">
+        <li><div><p>Skriv ner ditt mål och varför det betyder något för dig.</p></div></li>
+        <li><div><p>Planera de timmar du faktiskt har, runt träning och jobb.</p></div></li>
+        <li><div><p>Jag visar dig hur det fungerar och är med i dina första samtal.</p></div></li>
+        <li><div><p>Coachning och evenemang varje vecka, så att du aldrig står ensam med det.</p></div></li>
+      </ol>
+      <div class="cta-row">
+        <p>Nyfiken? Skicka ordet <span class="keyword">OPPORTUNITY</span>.</p>
+        <a class="btn" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener" data-contact="OPPORTUNITY">Skicka ett meddelande</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reads">
+  <div class="wrap">
+    <div class="reads-box">
+      <div style="display:grid;gap:.8rem">
+        <h2>Vill du se forskningen?</h2>
+        <p>Jag läser studier av idrottare och förklarar vad de visade, på ett enkelt språk. Sömn, återhämtning, tarmen och mer.</p>
+      </div>
+      <a class="btn dark" href="/sv/artiklar/">Läs mina artiklar</a>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Sluta gissa. Börja med ett samtal.</h2>
+    <p>Skicka ett meddelande till mig på Instagram, Messenger, WhatsApp eller mejl, så hör jag själv av mig till dig.</p>
+    <a class="btn dark" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener" data-contact="">Skicka ett meddelande</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Full öppenhet: Jag är oberoende partner i ett nutritionsföretag.</p>
+    <p>Bara information, inte medicinsk rådgivning.</p>
+    <p>&copy; Martin Emde &middot; <a href="/sv/artiklar/">Artiklar</a></p>
+  </div>
+</footer>
+
+<dialog class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact-box">
+    <button class="close" type="button" autofocus aria-label="Stäng">&times;</button>
+    <h2 id="contact-title">Var vill du skriva till mig?</h2>
+    <p class="hint" hidden>Kom ihåg att skicka ordet <b></b>.</p>
+    <div class="picked" hidden><p class="hint">Ditt meddelande:</p><p class="msg"></p><p class="hint copied">Kopierat. På Instagram eller Messenger klistrar du bara in det.</p></div>
+    <div class="contact-grid">
+      <a data-to="ig" href="https://ig.me/m/martin.emde" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Instagram</a>
+      <a data-to="fb" href="https://m.me/100025572150775" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.4S17 3 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 13.5l3-3.2 2 2 3-3.2-3 3.2-2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Messenger</a>
+      <a data-to="wa" href="https://wa.me/4521993183" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.2c.3-.4.8-.4 1 0l.7 1.5c.1.3 0 .6-.2.8l-.5.5c.6 1.3 1.6 2.3 2.9 2.9l.5-.5c.2-.2.5-.3.8-.2l1.5.7c.4.2.4.7 0 1-.6.6-1.5.9-2.3.6-2.4-.8-4.2-2.6-5-5-.3-.8 0-1.7.6-2.3z" fill="currentColor"/></svg>WhatsApp</a>
+      <a data-to="em" href="mailto:martinemde@protonmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mejl</a>
+    </div>
+  </div>
+</dialog>
+<script>
+(function(){
+  const d=document.getElementById('contact'); if(!d||!d.showModal) return;
+  const links={ig:'https://ig.me/m/martin.emde',fb:'https://m.me/100025572150775',wa:'https://wa.me/4521993183',em:'mailto:martinemde@protonmail.com'};
+  const hint=d.querySelector('.hint'),picked=d.querySelector('.picked');
+  function openC(k,msg){
+    const t=encodeURIComponent(msg||k);
+    d.querySelector('[data-to=ig]').href=links.ig;
+    d.querySelector('[data-to=fb]').href=links.fb;
+    d.querySelector('[data-to=wa]').href=links.wa+(t?'?text='+t:'');
+    d.querySelector('[data-to=em]').href=links.em+(t?'?subject='+t:'');
+    hint.hidden=!k||!!msg; if(k) hint.querySelector('b').textContent=k;
+    picked.hidden=!msg; if(msg){picked.querySelector('.msg').textContent=msg; const c=picked.querySelector('.copied'); c.hidden=true; if(navigator.clipboard) navigator.clipboard.writeText(msg).then(()=>{c.hidden=false},()=>{});}
+    d.showModal();
+  }
+  const TPL='Nr {n} överraskade mig: {t}';
+  document.querySelectorAll('.fact-grid li').forEach((li,i)=>{
+    li.tabIndex=0; li.setAttribute('role','button');
+    const go=()=>openC('',TPL.replace('{n}',i+1).replace('{t}',li.querySelector('b').textContent));
+    li.addEventListener('click',go);
+    li.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});
+  });
+  document.querySelectorAll('[data-contact]').forEach(b=>b.addEventListener('click',e=>{
+    e.preventDefault(); openC(b.dataset.contact,'');
+  }));
+  d.querySelector('.close').addEventListener('click',()=>d.close());
+  d.addEventListener('click',e=>{if(e.target===d)d.close()});
+  d.querySelectorAll('.contact-grid a').forEach(a=>a.addEventListener('click',()=>setTimeout(()=>d.close(),100)));
+})();
+</script>
+<script>
+document.querySelectorAll('.menu-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
+document.addEventListener('click',e=>{const m=document.querySelector('.menu');if(m&&m.open&&!m.contains(e.target))m.removeAttribute('open')});
+document.addEventListener('keydown',e=>{const m=document.querySelector('.menu');if(e.key==='Escape'&&m&&m.open){m.removeAttribute('open');m.querySelector('summary').focus()}});
+</script>
+</body>
+</html>

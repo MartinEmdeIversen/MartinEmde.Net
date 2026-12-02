@@ -4,11 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sleep for athletes | Martin Emde</title>
+<link rel="canonical" href="https://martinemde.net/sleep/">
 <meta name="description" content="What research on athletes and sleep actually found, and what's still guesswork. By Martin Emde.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
+:root{--dark:#13322B}
+.wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
+header.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+.logo{font-family:Archivo,sans-serif;font-weight:900;font-size:20px;color:var(--dark);text-decoration:none}
+.pill-link{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:2px solid var(--dark);color:var(--dark);font-weight:600;font-size:15px;text-decoration:none;border-radius:999px}
+@media (max-width:640px){.wrap{padding-left:16px;padding-right:16px}}
 body{margin:0;background:#FBFAF6}
 a{color:#1F7A50}a:hover{color:#13322B}
 @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
@@ -22,6 +29,14 @@ a{color:#1F7A50}a:hover{color:#13322B}
 .grow{transform-box:fill-box;transform-origin:left;animation:grow 1.8s ease-out both}
 .up{transform-box:fill-box;transform-origin:bottom;animation:up 1.8s ease-out both}
 @media (prefers-reduced-motion:reduce){.tw,.rise,.steam,.float,.grow,.up{animation:none}}
+.lang{display:inline-flex;border:2px solid var(--dark);border-radius:999px;overflow:hidden;font-family:Archivo,sans-serif;font-weight:800;font-size:14px;letter-spacing:.04em;background:#fff}
+.lang a{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 13px;color:var(--dark);text-decoration:none}
+.lang a:hover{background:#E3F4EA}
+.lang a[aria-current]{background:var(--dark);color:#fff}
+.flag{width:22px;height:15px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(19,50,43,.15)}
+.top-right{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.94);box-shadow:0 0 0 100vmax rgba(251,250,246,.94);clip-path:inset(0 -100vmax);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+@media (max-width:640px){header.top{padding-top:12px;padding-bottom:12px;gap:10px}.lang a{padding:0 10px;gap:5px}.pill-link{padding:0 14px}}
 </style>
 
 <style>html{scroll-behavior:smooth}</style>
@@ -30,9 +45,9 @@ a{color:#1F7A50}a:hover{color:#13322B}
 
 <div style="background: #FBFAF6; color: #13322B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
-<header style="max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-<div style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 20px">MARTIN EMDE</div>
-<a href="https://ig.me/m/martin.emde" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 2px solid #13322B; color: #13322B; font-weight: 600; font-size: 15px; text-decoration: none; border-radius: 999px">Message me</a>
+<header class="top wrap">
+<a class="logo" href="/">MARTIN EMDE</a>
+<div class="top-right"><div class="lang" role="group" aria-label="Language"><a href="/sleep/" hreflang="en" lang="en" aria-current="page"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg>EN</a><a href="/da/soevn/" hreflang="da" lang="da"><svg class="flag" viewBox="0 0 37 28" aria-hidden="true"><rect width="37" height="28" fill="#C8102E"/><path d="M12 0V28M0 14H37" stroke="#fff" stroke-width="4"/></svg>DA</a><a href="/sv/somn/" hreflang="sv" lang="sv"><svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><path d="M6 0V10M0 5H16" stroke="#FECC02" stroke-width="2"/></svg>SV</a></div><a class="pill-link" href="https://ig.me/m/martin.emde">Message me</a></div>
 </header>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
@@ -390,7 +405,7 @@ a{color:#1F7A50}a:hover{color:#13322B}
 </div>
 <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(32px, 4.5vw, 54px); line-height: 1.02">Want to talk about your sleep?</h2>
-<p style="margin: 0; color: #E3F0E9; font-size: 18px">I'm Martin. I've run marathons, done strength training and competed in Athletic Fitness, and I work with test-based sports nutrition. No miracle fixes. Just an honest chat about what you can measure and what might be worth looking at.</p>
+<p style="margin: 0; color: #E3F0E9; font-size: 18px">I'm Martin. I've done a lot of running, strength training and competed in Athletic Fitness, and I work with test-based sports nutrition. No miracle fixes. Just an honest chat about what you can measure and what might be worth looking at.</p>
 <div style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); border-radius: 16px; padding: 16px 20px; display: flex; gap: 14px; align-items: center">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9BE8B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg>
 <span style="font-size: 16px">Send me a message and I'll send you my free sleep checklist for athletes.</span>

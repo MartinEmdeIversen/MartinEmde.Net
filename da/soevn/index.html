@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Søvn for atleter | Martin Emde</title>
+<link rel="canonical" href="https://martinemde.net/da/soevn/">
+<meta name="description" content="Hvad forskning i atleter og søvn faktisk fandt, og hvad der stadig er gætværk. Af Martin Emde.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--dark:#13322B}
+.wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
+header.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+.logo{font-family:Archivo,sans-serif;font-weight:900;font-size:20px;color:var(--dark);text-decoration:none}
+.pill-link{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:2px solid var(--dark);color:var(--dark);font-weight:600;font-size:15px;text-decoration:none;border-radius:999px}
+@media (max-width:640px){.wrap{padding-left:16px;padding-right:16px}}
+body{margin:0;background:#FBFAF6}
+a{color:#1F7A50}a:hover{color:#13322B}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes rise{from{transform:translateY(80px)}to{transform:translateY(0)}}
+@keyframes steam{0%{transform:translateY(10px);opacity:0}50%{opacity:.9}100%{transform:translateY(-18px);opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.tw{animation:tw 3s ease-in-out infinite}.rise{animation:rise 4s ease-out both}
+.steam{animation:steam 2.8s ease-in-out infinite}.float{animation:float 5s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.8s ease-out both}
+.up{transform-box:fill-box;transform-origin:bottom;animation:up 1.8s ease-out both}
+@media (prefers-reduced-motion:reduce){.tw,.rise,.steam,.float,.grow,.up{animation:none}}
+.lang{display:inline-flex;border:2px solid var(--dark);border-radius:999px;overflow:hidden;font-family:Archivo,sans-serif;font-weight:800;font-size:14px;letter-spacing:.04em;background:#fff}
+.lang a{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 13px;color:var(--dark);text-decoration:none}
+.lang a:hover{background:#E3F4EA}
+.lang a[aria-current]{background:var(--dark);color:#fff}
+.flag{width:22px;height:15px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(19,50,43,.15)}
+.top-right{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.94);box-shadow:0 0 0 100vmax rgba(251,250,246,.94);clip-path:inset(0 -100vmax);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+@media (max-width:640px){header.top{padding-top:12px;padding-bottom:12px;gap:10px}.lang a{padding:0 10px;gap:5px}.pill-link{padding:0 14px}}
+</style>
+
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+
+<div style="background: #FBFAF6; color: #13322B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<header class="top wrap">
+<a class="logo" href="/da/">MARTIN EMDE</a>
+<div class="top-right"><div class="lang" role="group" aria-label="Sprog"><a href="/sleep/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg>EN</a><a href="/da/soevn/" hreflang="da" lang="da" aria-current="page"><svg class="flag" viewBox="0 0 37 28" aria-hidden="true"><rect width="37" height="28" fill="#C8102E"/><path d="M12 0V28M0 14H37" stroke="#fff" stroke-width="4"/></svg>DA</a><a href="/sv/somn/" hreflang="sv" lang="sv"><svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><path d="M6 0V10M0 5H16" stroke="#FECC02" stroke-width="2"/></svg>SV</a></div><a class="pill-link" href="https://ig.me/m/martin.emde">Skriv til mig</a></div>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="align-self: flex-start; padding: 6px 14px; background: #E3F4EA; color: #1F7A50; font-size: 14px; font-weight: 600; border-radius: 999px">Søvn for atleter · 5 min. læsning</div>
+<h1 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(44px, 6.4vw, 84px); line-height: 0.98; letter-spacing: -0.02em">Du træner hårdt.<br><span style="color: #1F7A50">Og så sover du, som om det ikke betyder noget.</span></h1>
+<p style="margin: 0; font-size: 20px; color: #3E5A52; max-width: 560px">Hvad nu hvis det letteste, du kan gøre for din præstation, er det, du springer over hver nat? Jeg har gennemgået forskningen i atleter og søvn. Her er historien, ét studie ad gangen.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#part1" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; background: #13322B; color: #FFFFFF; font-weight: 600; text-decoration: none; border-radius: 999px">Start historien</a>
+<a href="https://ig.me/m/martin.emde" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; background: #FFFFFF; border: 1px solid #D7DED9; color: #13322B; font-weight: 600; text-decoration: none; border-radius: 999px">Tal med mig om din søvn</a>
+</div>
+</div>
+<div style="flex: 1 1 380px; position: relative; min-height: 500px">
+<div style="position: absolute; inset: 0; border-radius: 28px; overflow: hidden; background: #1B3B5A">
+<svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" style="width: 100%; height: 100%; display: block" role="img" aria-label="Illustration af en stjernenat, der bliver til solopgang over grønne bakker">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B3B5A"></stop><stop offset="0.45" stop-color="#5B6F9A"></stop><stop offset="0.72" stop-color="#FFB37A"></stop><stop offset="1" stop-color="#FFE3B8"></stop></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE7A3" stop-opacity="0.9"></stop><stop offset="1" stop-color="#FFE7A3" stop-opacity="0"></stop></radialGradient>
+</defs>
+<rect width="400" height="520" fill="url(#sky)"></rect>
+<circle class="tw" cx="48" cy="56" r="2.2" fill="#FFFFFF"></circle>
+<circle class="tw" cx="120" cy="32" r="1.6" fill="#FFFFFF" style="animation-delay: 0.6s"></circle>
+<circle class="tw" cx="178" cy="88" r="2" fill="#FFFFFF" style="animation-delay: 1.2s"></circle>
+<circle class="tw" cx="236" cy="40" r="1.4" fill="#FFFFFF" style="animation-delay: 1.8s"></circle>
+<circle class="tw" cx="80" cy="130" r="1.5" fill="#FFFFFF" style="animation-delay: 0.9s"></circle>
+<circle class="tw" cx="352" cy="150" r="1.8" fill="#FFFFFF" style="animation-delay: 2.2s"></circle>
+<path d="M318 62a34 34 0 1 0 30 50a28 28 0 1 1 -30 -50z" fill="#FFF4D6"></path>
+<g class="rise"><circle cx="200" cy="392" r="120" fill="url(#glow)"></circle><circle cx="200" cy="392" r="62" fill="#FFD36E"></circle></g>
+<path d="M0 400 C 70 360 140 380 210 405 C 280 430 340 390 400 370 L400 520 L0 520 Z" fill="#9BE0B6"></path>
+<path d="M0 440 C 90 410 160 430 240 450 C 310 468 360 440 400 430 L400 520 L0 520 Z" fill="#4FB585"></path>
+<path d="M0 478 C 100 455 200 470 300 486 C 340 492 370 486 400 480 L400 520 L0 520 Z" fill="#1F7A50"></path>
+</svg>
+</div>
+<div class="float" style="position: absolute; left: -20px; top: 48px; background: #FFFFFF; border-radius: 16px; padding: 14px 18px; box-shadow: 0 12px 32px rgba(19,50,43,0.14); display: flex; flex-direction: column">
+<span style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px; color: #1F7A50">+111 min</span>
+<span style="font-size: 13px; color: #3E5A52">ekstra søvn pr. nat i ét studie</span>
+</div>
+<div class="float" style="position: absolute; right: -16px; bottom: 56px; background: #13322B; color: #FFFFFF; border-radius: 16px; padding: 14px 18px; box-shadow: 0 12px 32px rgba(19,50,43,0.2); display: flex; flex-direction: column; animation-delay: 1.5s">
+<span style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px; color: #9BE8B8">0,7 s hurtigere</span>
+<span style="font-size: 13px; color: #D5E6DD">sprinttid efter mere søvn</span>
+</div>
+</div>
+</section>
+
+<nav aria-label="Historien" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px">
+<a href="#part1" style="display: flex; gap: 12px; align-items: center; padding: 16px; background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 16px; text-decoration: none; color: #13322B"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700">1</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Søvn gør dig hurtigere</span></a>
+<a href="#part2" style="display: flex; gap: 12px; align-items: center; padding: 16px; background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 16px; text-decoration: none; color: #13322B"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700">2</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Spring den over, og du betaler</span></a>
+<a href="#part3" style="display: flex; gap: 12px; align-items: center; padding: 16px; background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 16px; text-decoration: none; color: #13322B"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700">3</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Hvad stjæler din søvn</span></a>
+<a href="#part4" style="display: flex; gap: 12px; align-items: center; padding: 16px; background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 16px; text-decoration: none; color: #13322B"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700">4</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">De hurtige løsninger</span></a>
+<a href="#part5" style="display: flex; gap: 12px; align-items: center; padding: 16px; background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 16px; text-decoration: none; color: #13322B"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #1F7A50; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700">5</span><span style="font-weight: 600; font-size: 15px; line-height: 1.3">Hvad jeg ville gøre</span></a>
+</div>
+</nav>
+
+<section id="part1" style="background: #F1F6EF; padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; gap: 20px; align-items: center">
+<span style="flex: none; width: 64px; height: 64px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px">1</span>
+<div><div style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1F7A50">Del 1</div><h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(30px, 4vw, 48px); line-height: 1.05">Søvn gør dig hurtigere</h2></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; color: #1F7A50">Stanford University · 2011</div>
+<h3 style="margin: 0; font-size: 26px; font-family: Archivo, sans-serif; font-weight: 800">Hvad sker der, hvis basketballspillere bare sover mere?</h3>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #1F7A50; width: 120px">Hvad de gjorde</span><span>Elleve basketballspillere fra et universitetshold sov som normalt i 2 til 4 uger. Derefter gik de efter 10 timer i sengen hver nat i 5 til 7 uger.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #1F7A50; width: 120px">Hvad de fandt</span><span>De sov næsten to timer mere pr. nat. Deres sprint blev 0,7 sekunder hurtigere, og både straffekast og trepointere gik op med cirka 9 %.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #5C736C; width: 120px">Husk</span><span style="color: #5C736C">Kun 11 spillere og ingen kontrolgruppe.</span></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 600">Søvn pr. nat</div>
+<svg viewBox="0 0 340 96" style="width: 100%; display: block" role="img" aria-label="Søjlediagram: under 7 timers søvn før, cirka 8,5 timer under studiet">
+<rect x="0" y="6" width="340" height="34" rx="17" fill="#EEF2EF"></rect>
+<rect class="grow" x="0" y="6" width="231" height="34" rx="17" fill="#5C736C"></rect>
+<text x="14" y="28" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Før: under 7 t</text>
+<rect x="0" y="56" width="340" height="34" rx="17" fill="#EEF2EF"></rect>
+<rect class="grow" x="0" y="56" width="289" height="34" rx="17" fill="#1F7A50" style="animation-delay: 0.4s"></rect>
+<text x="14" y="78" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Med mere søvn: ~8,5 t</text>
+</svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 600">Sprinttid (sekunder, lavere er bedre)</div>
+<svg viewBox="0 0 340 170" style="width: 100%; display: block" role="img" aria-label="Linjediagram: sprinttiden faldt fra 16,2 sekunder før til 15,5 sekunder efter mere søvn">
+<line x1="40" y1="20" x2="330" y2="20" stroke="#EEF2EF"></line><line x1="40" y1="70" x2="330" y2="70" stroke="#EEF2EF"></line><line x1="40" y1="120" x2="330" y2="120" stroke="#EEF2EF"></line>
+<text x="32" y="24" text-anchor="end" font-family="Inter, sans-serif" font-size="12" fill="#5C736C">16.5</text>
+<text x="32" y="74" text-anchor="end" font-family="Inter, sans-serif" font-size="12" fill="#5C736C">16.0</text>
+<text x="32" y="124" text-anchor="end" font-family="Inter, sans-serif" font-size="12" fill="#5C736C">15.5</text>
+<line x1="90" y1="50" x2="280" y2="120" stroke="#1F7A50" stroke-width="4" stroke-linecap="round"></line>
+<circle cx="90" cy="50" r="9" fill="#5C736C"></circle><circle cx="280" cy="120" r="9" fill="#1F7A50"></circle>
+<text x="90" y="36" text-anchor="middle" font-family="Archivo, sans-serif" font-size="16" font-weight="800" fill="#13322B">16.2</text>
+<text x="280" y="106" text-anchor="middle" font-family="Archivo, sans-serif" font-size="16" font-weight="800" fill="#1F7A50">15.5</text>
+<text x="90" y="158" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#3E5A52">Før</text>
+<text x="280" y="158" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#3E5A52">Efter</text>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="part2" style="padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; gap: 20px; align-items: center">
+<span style="flex: none; width: 64px; height: 64px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px">2</span>
+<div><div style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1F7A50">Del 2</div><h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(30px, 4vw, 48px); line-height: 1.05">Spring den over, og du betaler</h2></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; color: #1F7A50">Deakin University · 2021</div>
+<h3 style="margin: 0; font-size: 26px; font-family: Archivo, sans-serif; font-weight: 800">Hvad gør én dårlig nat ved dine muskler?</h3>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #1F7A50; width: 120px">Hvad de gjorde</span><span>Tretten raske unge voksne var én nat helt uden søvn og én nat med normal søvn. Dagen efter målte forskerne, hvor hurtigt deres muskler byggede protein.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #1F7A50; width: 120px">Hvad de fandt</span><span>Efter den søvnløse nat faldt musklernes proteinopbygning med 18 %. Kortisol steg 21 %, og testosteron faldt 24 %.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #5C736C; width: 120px">Husk</span><span style="color: #5C736C">En hel nat uden søvn er ekstremt, og gruppen var lille.</span></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 14px; font-weight: 600">Musklernes proteinopbygning (% pr. time)</div>
+<svg viewBox="0 0 340 220" style="width: 100%; display: block" role="img" aria-label="Søjlediagram: musklernes proteinopbygning var 0,072 procent pr. time efter normal søvn og 0,059 efter ingen søvn">
+<line x1="20" y1="190" x2="330" y2="190" stroke="#C9D3CD"></line>
+<rect class="up" x="60" y="34" width="90" height="156" rx="10" fill="#1F7A50"></rect>
+<rect class="up" x="200" y="62" width="90" height="128" rx="10" fill="#C2571B" style="animation-delay: 0.4s"></rect>
+<text x="105" y="24" text-anchor="middle" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#13322B">0.072</text>
+<text x="245" y="52" text-anchor="middle" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#13322B">0.059</text>
+<text x="105" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#3E5A52">Normal søvn</text>
+<text x="245" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#3E5A52">Ingen søvn</text>
+</svg>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="background: #FDE7DA; border-radius: 14px; padding: 14px; display: flex; flex-direction: column"><span style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 24px; color: #9A3E0F">Kortisol +21 %</span><span style="font-size: 13px; color: #3E5A52">stresshormon op</span></div>
+<div style="background: #FDE7DA; border-radius: 14px; padding: 14px; display: flex; flex-direction: column"><span style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 24px; color: #9A3E0F">Testosteron −24 %</span><span style="font-size: 13px; color: #3E5A52">opbygningshormon ned</span></div>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; color: #1F7A50">Unge atleter · 2014</div>
+<h3 style="margin: 0; font-size: 26px; font-family: Archivo, sans-serif; font-weight: 800">Og hvad med skader?</h3>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #1F7A50; width: 120px">Hvad de gjorde</span><span>Forskere spurgte 112 unge atleter om deres træning og søvn og kiggede derefter på deres skader, som skolens fysioterapeuter havde registreret.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #1F7A50; width: 120px">Hvad de fandt</span><span>De, der sov 8 timer eller mere pr. nat, havde 68 % mindre risiko for at blive skadet end dem, der sov mindre.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #5C736C; width: 120px">Husk</span><span style="color: #5C736C">En spørgeskemaundersøgelse viser en sammenhæng, ikke at søvnen var årsagen.</span></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; background: #13322B; color: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#9BE8B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<span style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 64px; line-height: 1; color: #9BE8B8">68%</span>
+<span style="font-size: 18px; color: #D5E6DD">mindre risiko for skader med 8 timers søvn eller mere pr. nat</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="part3" style="background: #FFF6EC; padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; gap: 20px; align-items: center">
+<span style="flex: none; width: 64px; height: 64px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px">3</span>
+<div><div style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C2571B">Del 3</div><h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(30px, 4vw, 48px); line-height: 1.05">Hvad stjæler din søvn</h2></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; color: #C2571B">Australian Institute of Sport · 2015</div>
+<h3 style="margin: 0; font-size: 26px; font-family: Archivo, sans-serif; font-weight: 800">Hvorfor kan du ikke sove før et stort løb eller en stor kamp?</h3>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #C2571B; width: 120px">Hvad de gjorde</span><span>283 eliteatleter svarede på spørgsmål om, hvordan de havde sovet før vigtige konkurrencer det seneste år.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #C2571B; width: 120px">Hvad de fandt</span><span>64 % havde sovet dårligere før en stor konkurrence. Det største problem var at falde i søvn, og hovedårsagen var tanker om konkurrencen. Over halvdelen af atleterne i holdsport havde ingen plan for det.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #5C736C; width: 120px">Husk</span><span style="color: #5C736C">Det er, hvad atleterne selv fortalte, ikke målt søvn.</span></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; gap: 22px; align-items: center">
+<svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Cirkeldiagram: 64 procent sov dårligere før en vigtig konkurrence" style="flex: none">
+<circle cx="60" cy="60" r="48" fill="none" stroke="#FDE7DA" stroke-width="16"></circle>
+<circle cx="60" cy="60" r="48" fill="none" stroke="#C2571B" stroke-width="16" stroke-dasharray="193 302" stroke-linecap="round" transform="rotate(-90 60 60)"></circle>
+<text x="60" y="68" text-anchor="middle" font-family="Archivo, sans-serif" font-size="26" font-weight="900" fill="#13322B">64%</text>
+</svg>
+<span style="font-size: 16px; font-weight: 600">sov dårligere før en vigtig konkurrence</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 600">Hvorfor de sov dårligt</div>
+<svg viewBox="0 0 340 90" style="width: 100%; display: block" role="img" aria-label="Søjlediagram: 83,5 procent nævnte tanker om konkurrencen, 43,8 procent nævnte nervøsitet">
+<rect x="0" y="4" width="340" height="34" rx="17" fill="#FFF1E4"></rect>
+<rect class="grow" x="0" y="4" width="284" height="34" rx="17" fill="#C2571B"></rect>
+<text x="14" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Tanker om konkurrencen · 84 %</text>
+<rect x="0" y="52" width="340" height="34" rx="17" fill="#FFF1E4"></rect>
+<rect class="grow" x="0" y="52" width="149" height="34" rx="17" fill="#9A3E0F" style="animation-delay: 0.4s"></rect>
+<text x="14" y="74" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Nervøsitet · 44 %</text>
+</svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 600">Havde ingen plan for en dårlig nat</div>
+<svg viewBox="0 0 340 90" style="width: 100%; display: block" role="img" aria-label="Søjlediagram: 59 procent af atleterne i holdsport og 33 procent i individuel sport havde ingen plan">
+<rect x="0" y="4" width="340" height="34" rx="17" fill="#EEF2EF"></rect>
+<rect class="grow" x="0" y="4" width="201" height="34" rx="17" fill="#13322B"></rect>
+<text x="14" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Holdsport · 59 %</text>
+<rect x="0" y="52" width="340" height="34" rx="17" fill="#EEF2EF"></rect>
+<rect class="grow" x="0" y="52" width="111" height="34" rx="17" fill="#5C736C" style="animation-delay: 0.4s"></rect>
+<text x="14" y="74" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Individuel · 33 %</text>
+</svg>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; color: #C2571B">Henry Ford søvncenter · 2013</div>
+<h3 style="margin: 0; font-size: 26px; font-family: Archivo, sans-serif; font-weight: 800">Er eftermiddagskaffen virkelig et problem?</h3>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #C2571B; width: 120px">Hvad de gjorde</span><span>Tolv personer, der normalt sov godt, tog 400 mg koffein, cirka 2 til 3 kopper kaffe, ved sengetid, 3 timer før eller 6 timer før. Nogle dage fik de placebo.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #C2571B; width: 120px">Hvad de fandt</span><span>Selv seks timer før sengetid mistede de omkring en times søvn. De fleste lagde ikke selv mærke til det.</span></div>
+<div style="display: flex; gap: 14px"><span style="flex: none; font-weight: 700; color: #5C736C; width: 120px">Husk</span><span style="color: #5C736C">Ikke atleter, og en stor dosis. Men tænk på den pre-workout kl. 18.</span></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; min-height: 360px; border-radius: 24px; overflow: hidden; background: linear-gradient(200deg, #FFF1DE 0%, #FFC48F 100%)">
+<svg viewBox="0 0 400 380" preserveAspectRatio="xMidYMid meet" style="width: 100%; height: 100%; display: block" role="img" aria-label="Eksempel på tidslinje: kaffe kl. 16, i seng kl. 22, cirka en times mindre søvn">
+<path class="steam" d="M90 150 q -12 -18 0 -36 q 12 -18 0 -36" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"></path>
+<path class="steam" d="M120 156 q -12 -18 0 -36 q 12 -18 0 -36" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" style="animation-delay: 0.9s"></path>
+<path class="steam" d="M150 150 q -12 -18 0 -36 q 12 -18 0 -36" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" style="animation-delay: 1.8s"></path>
+<path d="M196 196 h14 a26 26 0 0 1 0 52 h-16" fill="none" stroke="#13322B" stroke-width="11" stroke-linecap="round"></path>
+<path d="M60 170 h140 v66 a56 56 0 0 1 -56 56 h-28 a56 56 0 0 1 -56 -56 z" fill="#13322B"></path>
+<path d="M74 182 h112 v16 h-112 z" fill="#7A4A2A"></path>
+<path d="M300 110 a30 30 0 1 0 26 44 a24 24 0 1 1 -26 -44 z" fill="#13322B"></path>
+<line x1="40" y1="330" x2="360" y2="330" stroke="#13322B" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"></line>
+<circle cx="120" cy="330" r="10" fill="#C2571B"></circle><circle cx="310" cy="330" r="10" fill="#13322B"></circle>
+<text x="120" y="362" text-anchor="middle" font-family="Archivo, sans-serif" font-size="16" font-weight="800" fill="#13322B">Kaffe kl. 16</text>
+<text x="310" y="362" text-anchor="middle" font-family="Archivo, sans-serif" font-size="16" font-weight="800" fill="#13322B">Seng kl. 22</text>
+<text x="215" y="316" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#9A3E0F">≈ 1 times mindre søvn</text>
+</svg>
+</div>
+</div>
+</div>
+</section>
+
+<section id="part4" style="padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; gap: 20px; align-items: center">
+<span style="flex: none; width: 64px; height: 64px; border-radius: 50%; background: #13322B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px">4</span>
+<div><div style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1F7A50">Del 4</div><h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(30px, 4vw, 48px); line-height: 1.05">De hurtige løsninger: hvad holder?</h2></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+
+<article style="background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 170px; background: linear-gradient(135deg, #E3F4EA 0%, #A8DDBE 100%)">
+<svg viewBox="0 0 300 180" style="width: 100%; height: 100%; display: block" role="img" aria-label="Illustration af grønne blade, mandler og frø">
+<g class="float"><path d="M70 150 C 40 110 50 50 110 30 C 130 80 120 130 70 150 Z" fill="#2F9E6B"></path><path d="M70 150 C 85 110 95 75 110 30" fill="none" stroke="#1F7A50" stroke-width="4" stroke-linecap="round"></path></g>
+<g class="float" style="animation-delay: 1s"><path d="M120 155 C 110 110 150 70 200 75 C 195 125 160 150 120 155 Z" fill="#4FB585"></path><path d="M120 155 C 145 125 170 100 200 75" fill="none" stroke="#1F7A50" stroke-width="4" stroke-linecap="round"></path></g>
+<ellipse cx="225" cy="130" rx="22" ry="14" transform="rotate(-25 225 130)" fill="#C98A4B"></ellipse>
+<ellipse cx="255" cy="105" rx="20" ry="13" transform="rotate(20 255 105)" fill="#B57538"></ellipse>
+<ellipse cx="250" cy="150" rx="18" ry="12" transform="rotate(10 250 150)" fill="#D9A066"></ellipse>
+<circle cx="200" cy="160" r="5" fill="#13322B"></circle><circle cx="214" cy="166" r="5" fill="#13322B"></circle><circle cx="186" cy="168" r="5" fill="#13322B"></circle>
+</svg>
+</div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="align-self: flex-start; padding: 4px 12px; background: #FDE7DA; color: #9A3E0F; font-size: 13px; font-weight: 600; border-radius: 999px">Holdt ikke</div>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">"Tag bare magnesium"</h3>
+<p style="margin: 0; color: #3E5A52">I to studier på mænd, der træner, ændrede et populært tilskud med magnesium og zink ikke deres søvn. Heller ikke efter to nætter med for lidt søvn.</p>
+<p style="margin: 0; font-size: 14px; color: #5C736C; margin-top: auto">Husk: de var raske og spiste godt. Hvis du har for lidt, kan det være en anden historie.</p>
+</div>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 170px; background: linear-gradient(135deg, #FFE4E4 0%, #F4B0B0 100%)">
+<svg viewBox="0 0 300 180" style="width: 100%; height: 100%; display: block" role="img" aria-label="Illustration af et glas kirsebærsaft og to kirsebær">
+<path d="M70 40 h70 l-8 125 h-54 z" fill="#FFFFFF" opacity="0.7"></path>
+<path d="M76 80 h58 l-5 80 h-48 z" fill="#B3172E"></path>
+<g class="float">
+<path d="M205 50 C 210 80 195 100 190 115" fill="none" stroke="#2F6B3A" stroke-width="4" stroke-linecap="round"></path>
+<path d="M205 50 C 220 80 240 95 245 108" fill="none" stroke="#2F6B3A" stroke-width="4" stroke-linecap="round"></path>
+<path d="M205 50 C 220 35 240 38 250 46 C 235 56 218 56 205 50 Z" fill="#4FB585"></path>
+<circle cx="188" cy="130" r="22" fill="#C41E3A"></circle><circle cx="246" cy="124" r="22" fill="#A8152E"></circle>
+<circle cx="181" cy="122" r="6" fill="#FFFFFF" opacity="0.5"></circle><circle cx="239" cy="116" r="6" fill="#FFFFFF" opacity="0.5"></circle>
+</g>
+</svg>
+</div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="align-self: flex-start; padding: 4px 12px; background: #E3F4EA; color: #1F7A50; font-size: 13px; font-weight: 600; border-radius: 999px">Lovende, lille studie</div>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">Saft af syrlige kirsebær</h3>
+<p style="margin: 0; color: #3E5A52">20 raske voksne drak koncentreret saft af syrlige kirsebær eller placebo i 7 dage. Med saften lå de længere i sengen, sov længere, og deres søvneffektivitet gik op.</p>
+<p style="margin: 0; font-size: 14px; color: #5C736C; margin-top: auto">Husk: kun 20 personer, én uge, og ikke atleter.</p>
+</div>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E8E4; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 170px; background: linear-gradient(135deg, #FFF6DA 0%, #F5D27E 100%)">
+<svg viewBox="0 0 300 180" style="width: 100%; height: 100%; display: block" role="img" aria-label="Illustration af en lilla krokus med røde safrantråde">
+<path d="M150 175 V 110" stroke="#2F9E6B" stroke-width="6" stroke-linecap="round"></path>
+<path d="M150 150 C 120 140 105 120 100 100" fill="none" stroke="#4FB585" stroke-width="5" stroke-linecap="round"></path>
+<path d="M150 150 C 180 140 195 120 200 100" fill="none" stroke="#4FB585" stroke-width="5" stroke-linecap="round"></path>
+<g class="float">
+<path d="M150 112 C 112 100 104 52 128 28 C 146 50 152 82 150 112 Z" fill="#8E6BC8"></path>
+<path d="M150 112 C 188 100 196 52 172 28 C 154 50 148 82 150 112 Z" fill="#7A55B8"></path>
+<path d="M150 112 C 132 80 136 40 150 18 C 164 40 168 80 150 112 Z" fill="#A98BDC"></path>
+<path d="M150 98 C 140 70 128 56 118 48" fill="none" stroke="#D62828" stroke-width="4" stroke-linecap="round"></path>
+<path d="M150 98 C 152 68 150 50 150 38" fill="none" stroke="#E63946" stroke-width="4" stroke-linecap="round"></path>
+<path d="M150 98 C 160 70 172 56 182 48" fill="none" stroke="#D62828" stroke-width="4" stroke-linecap="round"></path>
+</g>
+</svg>
+</div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="align-self: flex-start; padding: 4px 12px; background: #FFF3D1; color: #7A5300; font-size: 13px; font-weight: 600; border-radius: 999px">Overraskende</div>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">Safran? Seriøst?</h3>
+<p style="margin: 0; color: #3E5A52">120 voksne, der sov dårligt, tog et safranekstrakt en time før sengetid i fire uger. De vurderede deres søvnkvalitet som bedre end placebogruppen.</p>
+<p style="margin: 0; font-size: 14px; color: #5C736C; margin-top: auto">Husk: ikke atleter, det er, hvordan de selv havde det, og andre målinger viste ingen forskel.</p>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="part5" style="background: #F1F6EF; padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; gap: 20px; align-items: center">
+<span style="flex: none; width: 64px; height: 64px; border-radius: 50%; background: #1F7A50; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 900; font-size: 28px">5</span>
+<div><div style="font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1F7A50">Del 5</div><h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(30px, 4vw, 48px); line-height: 1.05">Hvad jeg ville gøre, i denne rækkefølge</h2></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 40px; color: #1F7A50; line-height: 1">01</div>
+<h3 style="margin: 0; font-size: 19px">Giv søvnen tiden</h3>
+<p style="margin: 0; color: #3E5A52; font-size: 16px">Del 1 og 2 peger samme vej. Tid i sengen kommer før ethvert tilskud.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 40px; color: #C2571B; line-height: 1">02</div>
+<h3 style="margin: 0; font-size: 19px">Pas på sen koffein</h3>
+<p style="margin: 0; color: #3E5A52; font-size: 16px">Kaffe og pre-workout sent på dagen tæller. Du mærker det måske ikke.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 40px; color: #7A5300; line-height: 1">03</div>
+<h3 style="margin: 0; font-size: 19px">Planlæg natten før</h3>
+<p style="margin: 0; color: #3E5A52; font-size: 16px">Nerver er normale. En rutine slår at ligge og tænke på løbet.</p>
+</div>
+<div style="background: #13322B; color: #FFFFFF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 40px; color: #9BE8B8; line-height: 1">04</div>
+<h3 style="margin: 0; font-size: 19px">Mål, gæt ikke</h3>
+<p style="margin: 0; color: #D5E6DD; font-size: 16px">Du måler din træning. Mål også din ernæring, før du kopierer en andens løsning.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; background: linear-gradient(135deg, #1F7A50 0%, #13322B 100%); color: #FFFFFF; border-radius: 32px; padding: 56px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 260px; min-height: 320px; border-radius: 24px; overflow: hidden; background: #1B3B5A">
+<svg viewBox="0 0 300 320" preserveAspectRatio="xMidYMid slice" style="width: 100%; height: 100%; display: block" role="img" aria-label="Illustration af en halvmåne og stjerner over en søvnbølge">
+<rect width="300" height="320" fill="#1B3B5A"></rect>
+<circle class="tw" cx="40" cy="50" r="2" fill="#FFFFFF"></circle>
+<circle class="tw" cx="240" cy="40" r="2.4" fill="#FFFFFF" style="animation-delay: 0.8s"></circle>
+<circle class="tw" cx="70" cy="200" r="1.6" fill="#FFFFFF" style="animation-delay: 1.6s"></circle>
+<circle class="tw" cx="260" cy="180" r="1.8" fill="#FFFFFF" style="animation-delay: 2.1s"></circle>
+<g class="float"><path d="M150 70 a62 62 0 1 0 56 92 a50 50 0 1 1 -56 -92 z" fill="#FFF4D6"></path></g>
+<path d="M0 270 Q 37 240 75 270 T 150 270 T 225 270 T 300 270 V320 H0 Z" fill="#2F9E6B"></path>
+<path d="M0 290 Q 37 266 75 290 T 150 290 T 225 290 T 300 290 V320 H0 Z" fill="#1F7A50"></path>
+</svg>
+</div>
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(32px, 4.5vw, 54px); line-height: 1.02">Vil du tale om din søvn?</h2>
+<p style="margin: 0; color: #E3F0E9; font-size: 18px">Jeg er Martin. Jeg har løbet meget, styrketrænet og konkurreret i Athletic Fitness, og jeg arbejder med testbaseret sportsernæring. Ingen mirakelkure. Bare en ærlig snak om, hvad du kan måle, og hvad der kunne være værd at kigge på.</p>
+<div style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); border-radius: 16px; padding: 16px 20px; display: flex; gap: 14px; align-items: center">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9BE8B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg>
+<span style="font-size: 16px">Send mig en besked, så sender jeg dig min gratis søvn-tjekliste til atleter.</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<a href="https://ig.me/m/martin.emde" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 32px; background: #FFFFFF; color: #13322B; font-weight: 600; font-size: 18px; text-decoration: none; border-radius: 999px">Send mig en besked</a>
+<span style="font-size: 15px; color: #D5E6DD">@martin.emde</span>
+</div>
+<p style="margin: 0; color: #C3DACE; font-size: 14px">Fuld åbenhed: Jeg er selvstændig partner i en ernæringsvirksomhed. Det siger jeg altid ærligt fra start.</p>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E3E8E4; padding: 48px 32px 64px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; font-size: 14px; color: #5C736C">
+<div style="font-weight: 600; color: #13322B">Kilder</div>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px">
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/21731144/">Mah et al. (2011). Sleep extension and athletic performance in college basketball players. Sleep.</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/33400856/">Lamon et al. (2021). Acute sleep deprivation and muscle protein synthesis. Physiological Reports.</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/25028798/">Milewski et al. (2014). Chronic lack of sleep and sports injuries in adolescent athletes. J Pediatr Orthop.</a></li>
+<li><a href="https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Understanding-sleep-disturbance-in-athletes-prior/991005542103107891">Juliff et al. (2015). Sleep disturbance in athletes before important competitions. J Sci Med Sport.</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807">Drake et al. (2013). Caffeine taken 0, 3 or 6 hours before bed. J Clin Sleep Med.</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10820214/">ZMA, sleep and weightlifting after partial sleep deprivation.</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11313716/">An acute dose of ZMA, sleep and morning performance in trained males.</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22038497/">Howatson et al. (2012). Tart cherry juice, melatonin and sleep quality. Eur J Nutr.</a></li>
+<li><a href="https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/An-investigation-into-an-evening-intake/991005543396707891">Lopresti et al. (2021). Evening intake of saffron extract and sleep. Sleep Medicine.</a></li>
+</ul>
+<p style="margin: 8px 0 0">Graferne er tegnet af mig ud fra tallene i hvert studie. Siden er kun til information og er ikke medicinsk rådgivning. Har du vedvarende søvnproblemer, så tal med en læge.</p>
+</div>
+</footer>
+
+</div>
+
+<script src="/contact.js" defer></script>
+</body>
+</html>
