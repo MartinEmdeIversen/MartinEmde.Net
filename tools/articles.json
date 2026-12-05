@@ -1,5 +1,5 @@
 {
-  "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short study of the day). art = key in ART in the script, or omit for the topic's default icon. Topic colours here are the ONE site-wide colour map: build also writes /topics.css (classes .topic-pill.t-<key>); use it on every page.",
+  "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short study of the day). art = key in ART in the script, or omit for the topic's default icon. Topic colours here are the ONE site-wide colour map: build also writes /topics.css (classes .topic-pill.t-<key>); use it on every page. keyword = ONE grey second tag naming what the study MEASURED (e.g. Vitamin D, Gut bacteria), never an outcome/health claim. Max two tags: topic + keyword.",
   "topics": {
     "recovery": {
       "en": "Recovery",
@@ -62,6 +62,11 @@
     {
       "type": "study",
       "topic": "vitamins",
+      "keyword": {
+        "en": "Vitamin D",
+        "da": "D-vitamin",
+        "sv": "D-vitamin"
+      },
       "date": "2026-12-05",
       "art": "sun",
       "url": {
@@ -83,6 +88,11 @@
     {
       "type": "article",
       "topic": "gut",
+      "keyword": {
+        "en": "Gut bacteria",
+        "da": "Tarmbakterier",
+        "sv": "Tarmbakterier"
+      },
       "date": "2026-12-02",
       "art": "gut",
       "url": {
@@ -104,6 +114,11 @@
     {
       "type": "article",
       "topic": "recovery",
+      "keyword": {
+        "en": "Muscle damage",
+        "da": "Muskelskade",
+        "sv": "Muskelskada"
+      },
       "date": "2026-11-28",
       "art": "recovery",
       "url": {
@@ -125,6 +140,11 @@
     {
       "type": "article",
       "topic": "sleep",
+      "keyword": {
+        "en": "Sleep time",
+        "da": "Søvnlængde",
+        "sv": "Sömnlängd"
+      },
       "date": "2026-11-28",
       "art": "sleep",
       "url": {
