@@ -142,6 +142,7 @@ def page(post, lg):
 <meta property="article:published_time" content="{post["date"]}">
 <link rel="icon" href="/img/martin-portrait-green.jpg">
 <script type="application/ld+json">{ld}</script>
+<link rel="stylesheet" href="/topics.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -156,7 +157,7 @@ def page(post, lg):
 <main>
 <article class="post"><div class="wrap">
   <div class="head">
-    <div class="meta"><span class="pill type">{e(t["type"])}</span><span class="pill topic">{e(t["topic"])}</span><time datetime="{post["date"]}">{e(t["date_fmt"])}</time></div>
+    <div class="meta"><span class="pill type">{e(t["type"])}</span><span class="pill topic topic-pill t-{post["topic"]}">{e(t["topic"])}</span><time datetime="{post["date"]}">{e(t["date_fmt"])}</time></div>
     <h1>{e(t["hook"])}</h1>
     <p class="dek">{e(t["dek"])}</p>
     <div class="by"><img src="/img/martin-portrait-green.jpg" alt="Martin Emde" width="44" height="44">{e(t["by"])}</div>
@@ -213,8 +214,17 @@ def sitemap(post):
     if add:
         p.write_text(s.replace("</urlset>", add + "</urlset>"))
 
+def topic_colors(post):
+    """One colour per topic site-wide: tools/articles.json "topics" wins over the post's own accent."""
+    a = ROOT / "tools" / "articles.json"
+    if a.exists():
+        t = json.loads(a.read_text()).get("topics", {}).get(post["topic"])
+        if t:
+            post["accent"], post["accent_soft"] = t["color"], t.get("soft", post.get("accent_soft"))
+
 def main(path):
     post = json.loads(pathlib.Path(path).read_text())
+    topic_colors(post)
     for lg in ("en", "da", "sv"):
         d = ROOT / url(post, lg).strip("/"); d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page(post, lg))
