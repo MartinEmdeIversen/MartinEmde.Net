@@ -3,16 +3,25 @@
   "topic": "vitamins",
   "accent": "#E0A526",
   "accent_soft": "#FFF4D6",
-  "keyword": "OPTIMIZE",
+  "keyword": "VD56",
   "source": {
     "cite": "Farrokhyar F, Tabasinejad R, Dao D, et al. Prevalence of vitamin D inadequacy in athletes: a systematic review and meta-analysis. Sports Medicine. 2015;45(3):365-378.",
     "url": "https://doi.org/10.1007/s40279-014-0267-6"
   },
   "stat": "56%",
   "bars": [
-    {"value": 1.19, "key": "indoor"},
-    {"value": 1.85, "key": "winter"},
-    {"value": 1.85, "key": "north"}
+    {
+      "value": 1.19,
+      "key": "indoor"
+    },
+    {
+      "value": 1.85,
+      "key": "winter"
+    },
+    {
+      "value": 1.85,
+      "key": "north"
+    }
   ],
   "en": {
     "slug": "half-the-team-is-low",
@@ -32,14 +41,18 @@
     "found": "56% were below it. More than half. And some groups were low more often than others.",
     "chart_title": "How much more often athletes were low",
     "chart_note": "1.0 = the group they were compared with. North of 40°N: after leaving out the Middle East, which the researchers saw as an outlier.",
-    "bar_labels": {"indoor": "Indoor sports", "winter": "Winter and spring", "north": "North of 40°N (all of Denmark and Sweden)"},
+    "bar_labels": {
+      "indoor": "Indoor sports",
+      "winter": "Winter and spring",
+      "north": "North of 40°N (all of Denmark and Sweden)"
+    },
     "times": "×",
     "keep_h": "Keep in mind",
     "keep": "The 23 studies were quite different from each other, and the 32 ng/mL cut-off is stricter than some guidelines use.",
     "loop": "So here's my question. Are you in the 56%, or not? Guessing won't tell you. A blood test can.",
     "cta_h": "Want to know where you are?",
-    "cta_p": "Send me the word OPTIMIZE and let's talk about it.",
-    "cta_btn": "Message me: OPTIMIZE",
+    "cta_p": "Send me the code VD56 and let's talk about it.",
+    "cta_btn": "Message me: VD56",
     "transparency": "Full transparency: I'm an independent partner with a nutrition company.",
     "source_h": "Source",
     "chart_credit": "The chart is redrawn from the numbers reported in the study.",
@@ -67,14 +80,18 @@
     "found": "56 % lå under grænsen. Mere end halvdelen. Og nogle grupper lå oftere lavt end andre.",
     "chart_title": "Hvor meget oftere atleterne lå lavt",
     "chart_note": "1,0 = den gruppe, de blev sammenlignet med. Nord for 40°N: efter at Mellemøsten blev taget ud, fordi forskerne så det som en undtagelse.",
-    "bar_labels": {"indoor": "Indendørs sport", "winter": "Vinter og forår", "north": "Nord for 40°N (hele Danmark og Sverige)"},
+    "bar_labels": {
+      "indoor": "Indendørs sport",
+      "winter": "Vinter og forår",
+      "north": "Nord for 40°N (hele Danmark og Sverige)"
+    },
     "times": "×",
     "keep_h": "Husk",
     "keep": "De 23 studier var ret forskellige, og grænsen på 32 ng/mL er strengere end den, nogle retningslinjer bruger.",
     "loop": "Så mit spørgsmål er: Er du blandt de 56 %, eller er du ikke? Gætteri giver dig ikke svaret. Det kan en blodprøve.",
     "cta_h": "Vil du vide, hvor du ligger?",
-    "cta_p": "Send mig ordet OPTIMIZE, så tager vi en snak om det.",
-    "cta_btn": "Skriv til mig: OPTIMIZE",
+    "cta_p": "Send mig koden VD56, så tager vi en snak om det.",
+    "cta_btn": "Skriv til mig: VD56",
     "transparency": "Fuld åbenhed: Jeg er selvstændig partner i et ernæringsfirma.",
     "source_h": "Kilde",
     "chart_credit": "Grafen er tegnet ud fra de tal, studiet rapporterer.",
@@ -102,14 +119,18 @@
     "found": "56 % låg under gränsen. Mer än hälften. Och vissa grupper låg lågt oftare än andra.",
     "chart_title": "Hur mycket oftare idrottarna låg lågt",
     "chart_note": "1,0 = gruppen de jämfördes med. Norr om 40°N: efter att Mellanöstern togs bort, eftersom forskarna såg det som ett undantag.",
-    "bar_labels": {"indoor": "Inomhusidrott", "winter": "Vinter och vår", "north": "Norr om 40°N (hela Danmark och Sverige)"},
+    "bar_labels": {
+      "indoor": "Inomhusidrott",
+      "winter": "Vinter och vår",
+      "north": "Norr om 40°N (hela Danmark och Sverige)"
+    },
     "times": "×",
     "keep_h": "Tänk på",
     "keep": "De 23 studierna skilde sig ganska mycket åt, och gränsen på 32 ng/mL är strängare än den som vissa riktlinjer använder.",
     "loop": "Så min fråga är: Är du en av de 56 %, eller inte? Att gissa ger dig inte svaret. Det kan ett blodprov.",
     "cta_h": "Vill du veta var du ligger?",
-    "cta_p": "Skicka ordet OPTIMIZE till mig så pratar vi om det.",
-    "cta_btn": "Skriv till mig: OPTIMIZE",
+    "cta_p": "Skicka koden VD56 till mig så pratar vi om det.",
+    "cta_btn": "Skriv till mig: VD56",
     "transparency": "Full öppenhet: Jag är självständig partner i ett nutritionsföretag.",
     "source_h": "Källa",
     "chart_credit": "Grafen är ritad utifrån siffrorna som studien rapporterar.",
