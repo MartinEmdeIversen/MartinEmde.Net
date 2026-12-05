@@ -1,54 +1,61 @@
 {
-  "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short study of the day). art = key in ART in the script, or omit for the topic's default icon.",
+  "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short study of the day). art = key in ART in the script, or omit for the topic's default icon. Topic colours here are the ONE site-wide colour map: build also writes /topics.css (classes .topic-pill.t-<key>); use it on every page.",
   "topics": {
     "recovery": {
       "en": "Recovery",
       "da": "Restitution",
       "sv": "Återhämtning",
       "color": "#1F8A4C",
-      "bg": "#1D2220"
+      "bg": "#1D2220",
+      "soft": "#E3F4EA"
     },
     "gut": {
       "en": "Gut",
       "da": "Tarm",
       "sv": "Tarm",
       "color": "#0E7C7B",
-      "bg": "#163331"
+      "bg": "#163331",
+      "soft": "#DDF1EF"
     },
     "sleep": {
       "en": "Sleep",
       "da": "Søvn",
       "sv": "Sömn",
       "color": "#3F5FA8",
-      "bg": "#1C2236"
+      "bg": "#1C2236",
+      "soft": "#E4E9F6"
     },
     "hydration": {
       "en": "Hydration",
       "da": "Væske",
       "sv": "Vätska",
       "color": "#2B7FB8",
-      "bg": "#18283A"
+      "bg": "#18283A",
+      "soft": "#E1EFF8"
     },
     "fuel": {
       "en": "Fuel",
       "da": "Energi",
       "sv": "Energi",
-      "color": "#A8661A",
-      "bg": "#2E261B"
+      "color": "#C2571B",
+      "bg": "#2E1F17",
+      "soft": "#FBE7DC"
     },
     "business": {
       "en": "Business",
       "da": "Business",
       "sv": "Business",
-      "color": "#2A302D",
-      "bg": "#2A302D"
+      "color": "#1D2220",
+      "bg": "#2A302D",
+      "soft": "#E6E9E7"
     },
     "vitamins": {
       "en": "Vitamins",
       "da": "Vitaminer",
       "sv": "Vitaminer",
-      "color": "#946600",
-      "bg": "#2E2714"
+      "color": "#E0A526",
+      "bg": "#2E2714",
+      "soft": "#FFF4D6"
     }
   },
   "items": [
