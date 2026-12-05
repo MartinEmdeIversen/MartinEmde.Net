@@ -232,9 +232,6 @@ def main(path):
         (d / "index.html").write_text(page(post, lg))
         print("wrote", url(post, lg))
     sitemap(post)
-    from codepage import codepage
-    d = ROOT / post["keyword"].lower(); d.mkdir(exist_ok=True)
-    (d / "index.html").write_text(codepage(post)); print("wrote", "/" + post["keyword"].lower() + "/")
 
 if __name__ == "__main__":
     main(sys.argv[1])
