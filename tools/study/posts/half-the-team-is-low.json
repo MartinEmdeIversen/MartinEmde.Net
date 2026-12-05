@@ -44,7 +44,7 @@
     "bar_labels": {
       "indoor": "Indoor sports",
       "winter": "Winter and spring",
-      "north": "North of 40°N (all of Denmark and Sweden)"
+      "north": "North of 40°N (all of Scandinavia)"
     },
     "times": "×",
     "keep_h": "Keep in mind",
@@ -84,7 +84,7 @@
     "bar_labels": {
       "indoor": "Indendørs sport",
       "winter": "Vinter og forår",
-      "north": "Nord for 40°N (hele Danmark og Sverige)"
+      "north": "Nord for 40°N (hele Skandinavien)"
     },
     "times": "×",
     "keep_h": "Husk",
@@ -124,7 +124,7 @@
     "bar_labels": {
       "indoor": "Inomhusidrott",
       "winter": "Vinter och vår",
-      "north": "Norr om 40°N (hela Danmark och Sverige)"
+      "north": "Norr om 40°N (hela Skandinavien)"
     },
     "times": "×",
     "keep_h": "Tänk på",
