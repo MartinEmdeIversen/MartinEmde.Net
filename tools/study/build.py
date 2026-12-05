@@ -66,6 +66,7 @@ a{color:var(--ink)}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font-size:.9rem;color:var(--ink-soft)}
 .pill{padding:.25rem .8rem;border-radius:999px;font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
 .pill.type{background:var(--dark);color:var(--neon)}
+.kw-pill{display:inline-block;padding:.25rem .8rem;border-radius:999px;font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;background:#F0F1F0;color:#4A524E;border:1.5px solid #C9CDCA}
 .pill.topic{background:var(--accent-soft);color:var(--dark);border:1.5px solid var(--accent)}
 .head{display:grid;gap:1rem;max-width:760px}
 .head h1{font-size:clamp(2.6rem,9vw,4.6rem);font-weight:900;letter-spacing:-.03em;text-transform:uppercase}
@@ -157,7 +158,7 @@ def page(post, lg):
 <main>
 <article class="post"><div class="wrap">
   <div class="head">
-    <div class="meta"><span class="pill type">{e(t["type"])}</span><span class="pill topic topic-pill t-{post["topic"]}">{e(t["topic"])}</span><time datetime="{post["date"]}">{e(t["date_fmt"])}</time></div>
+    <div class="meta"><span class="pill type">{e(t["type"])}</span><span class="pill topic topic-pill t-{post["topic"]}">{e(t["topic"])}</span>{f'<span class="kw-pill">{e(t["measure"])}</span>' if t.get("measure") else ""}<time datetime="{post["date"]}">{e(t["date_fmt"])}</time></div>
     <h1>{e(t["hook"])}</h1>
     <p class="dek">{e(t["dek"])}</p>
     <div class="by"><img src="/img/martin-portrait-green.jpg" alt="Martin Emde" width="44" height="44">{e(t["by"])}</div>
