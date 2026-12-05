@@ -1,37 +1,140 @@
 {
   "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short study of the day). art = key in ART in the script, or omit for the topic's default icon.",
   "topics": {
-    "recovery":  {"en": "Recovery",  "da": "Restitution", "sv": "Återhämtning", "color": "#1F8A4C", "bg": "#1D2220"},
-    "gut":       {"en": "Gut",       "da": "Tarm",        "sv": "Tarm",         "color": "#0E7C7B", "bg": "#163331"},
-    "sleep":     {"en": "Sleep",     "da": "Søvn",        "sv": "Sömn",         "color": "#3F5FA8", "bg": "#1C2236"},
-    "hydration": {"en": "Hydration", "da": "Væske",       "sv": "Vätska",       "color": "#2B7FB8", "bg": "#18283A"},
-    "fuel":      {"en": "Fuel",      "da": "Energi",      "sv": "Energi",       "color": "#A8661A", "bg": "#2E261B"},
-    "business":  {"en": "Business",  "da": "Business",    "sv": "Business",     "color": "#2A302D", "bg": "#2A302D"}
+    "recovery": {
+      "en": "Recovery",
+      "da": "Restitution",
+      "sv": "Återhämtning",
+      "color": "#1F8A4C",
+      "bg": "#1D2220"
+    },
+    "gut": {
+      "en": "Gut",
+      "da": "Tarm",
+      "sv": "Tarm",
+      "color": "#0E7C7B",
+      "bg": "#163331"
+    },
+    "sleep": {
+      "en": "Sleep",
+      "da": "Søvn",
+      "sv": "Sömn",
+      "color": "#3F5FA8",
+      "bg": "#1C2236"
+    },
+    "hydration": {
+      "en": "Hydration",
+      "da": "Væske",
+      "sv": "Vätska",
+      "color": "#2B7FB8",
+      "bg": "#18283A"
+    },
+    "fuel": {
+      "en": "Fuel",
+      "da": "Energi",
+      "sv": "Energi",
+      "color": "#A8661A",
+      "bg": "#2E261B"
+    },
+    "business": {
+      "en": "Business",
+      "da": "Business",
+      "sv": "Business",
+      "color": "#2A302D",
+      "bg": "#2A302D"
+    },
+    "vitamins": {
+      "en": "Vitamins",
+      "da": "Vitaminer",
+      "sv": "Vitaminer",
+      "color": "#946600",
+      "bg": "#2E2714"
+    }
   },
   "items": [
     {
-      "type": "article", "topic": "gut", "date": "2026-12-02", "art": "gut",
-      "url":   {"en": "/your-gut-trains-too/", "da": "/da/din-tarm-traener-ogsaa/", "sv": "/sv/din-tarm-tranar-ocksa/"},
-      "title": {"en": "Your gut trains too.", "da": "Din tarm træner også.", "sv": "Din tarm tränar också."},
-      "sum":   {"en": "40 professional rugby players. A more varied mix of gut bacteria. What one study on athletes found.",
-                "da": "40 professionelle rugbyspillere. En mere varieret blanding af tarmbakterier. Hvad ét studie på atleter fandt.",
-                "sv": "40 professionella rugbyspelare. En mer varierad blandning av tarmbakterier. Vad en studie på idrottare hittade."}
+      "type": "study",
+      "topic": "vitamins",
+      "date": "2026-12-05",
+      "art": "sun",
+      "url": {
+        "en": "/study/half-the-team-is-low/",
+        "da": "/da/studie/halvdelen-af-holdet-ligger-lavt/",
+        "sv": "/sv/studie/halva-laget-ligger-lagt/"
+      },
+      "title": {
+        "en": "Half the team is low.",
+        "da": "Halvdelen af holdet ligger lavt.",
+        "sv": "Halva laget ligger lågt."
+      },
+      "sum": {
+        "en": "23 studies, 2,313 athletes: 56% were below the vitamin D cut-off. Winter and indoor sports came out higher.",
+        "da": "23 studier, 2.313 atleter: 56 % lå under grænsen for D-vitamin. Vinter og indendørs sport lå højere.",
+        "sv": "23 studier, 2 313 idrottare: 56 % låg under gränsen för D-vitamin. Vinter och inomhusidrott låg högre."
+      }
     },
     {
-      "type": "article", "topic": "recovery", "date": "2026-11-28", "art": "recovery",
-      "url":   {"en": "/recovery-is-where-you-grow/", "da": "/da/restitution-er-der-hvor-du-vokser/", "sv": "/sv/aterhamtning-ar-dar-du-vaxer/"},
-      "title": {"en": "Recovery is where you grow.", "da": "Restitution er der, hvor du vokser.", "sv": "Återhämtning är där du växer."},
-      "sum":   {"en": "One match. Legs back in 3 to 5 days. The blood needed 6+. What one study on athletes found.",
-                "da": "Én kamp. Benene tilbage efter 3 til 5 dage. Blodet skulle bruge 6+. Hvad ét studie på atleter fandt.",
-                "sv": "En match. Benen tillbaka efter 3 till 5 dagar. Blodet behövde 6+. Vad en studie på idrottare hittade."}
+      "type": "article",
+      "topic": "gut",
+      "date": "2026-12-02",
+      "art": "gut",
+      "url": {
+        "en": "/your-gut-trains-too/",
+        "da": "/da/din-tarm-traener-ogsaa/",
+        "sv": "/sv/din-tarm-tranar-ocksa/"
+      },
+      "title": {
+        "en": "Your gut trains too.",
+        "da": "Din tarm træner også.",
+        "sv": "Din tarm tränar också."
+      },
+      "sum": {
+        "en": "40 professional rugby players. A more varied mix of gut bacteria. What one study on athletes found.",
+        "da": "40 professionelle rugbyspillere. En mere varieret blanding af tarmbakterier. Hvad ét studie på atleter fandt.",
+        "sv": "40 professionella rugbyspelare. En mer varierad blandning av tarmbakterier. Vad en studie på idrottare hittade."
+      }
     },
     {
-      "type": "article", "topic": "sleep", "date": "2026-11-28", "art": "sleep",
-      "url":   {"en": "/sleep/", "da": "/da/soevn/", "sv": "/sv/somn/"},
-      "title": {"en": "You train hard. Then you sleep like it doesn't matter.", "da": "Du træner hårdt. Og så sover du, som om det ikke betyder noget.", "sv": "Du tränar hårt. Sen sover du som om det inte spelar någon roll."},
-      "sum":   {"en": "Five studies on athletes and sleep. What happened when they slept more, and less.",
-                "da": "Fem studier om atleter og søvn. Hvad skete der, når de sov mere, og mindre.",
-                "sv": "Fem studier om idrottare och sömn. Vad hände när de sov mer, och mindre."}
+      "type": "article",
+      "topic": "recovery",
+      "date": "2026-11-28",
+      "art": "recovery",
+      "url": {
+        "en": "/recovery-is-where-you-grow/",
+        "da": "/da/restitution-er-der-hvor-du-vokser/",
+        "sv": "/sv/aterhamtning-ar-dar-du-vaxer/"
+      },
+      "title": {
+        "en": "Recovery is where you grow.",
+        "da": "Restitution er der, hvor du vokser.",
+        "sv": "Återhämtning är där du växer."
+      },
+      "sum": {
+        "en": "One match. Legs back in 3 to 5 days. The blood needed 6+. What one study on athletes found.",
+        "da": "Én kamp. Benene tilbage efter 3 til 5 dage. Blodet skulle bruge 6+. Hvad ét studie på atleter fandt.",
+        "sv": "En match. Benen tillbaka efter 3 till 5 dagar. Blodet behövde 6+. Vad en studie på idrottare hittade."
+      }
+    },
+    {
+      "type": "article",
+      "topic": "sleep",
+      "date": "2026-11-28",
+      "art": "sleep",
+      "url": {
+        "en": "/sleep/",
+        "da": "/da/soevn/",
+        "sv": "/sv/somn/"
+      },
+      "title": {
+        "en": "You train hard. Then you sleep like it doesn't matter.",
+        "da": "Du træner hårdt. Og så sover du, som om det ikke betyder noget.",
+        "sv": "Du tränar hårt. Sen sover du som om det inte spelar någon roll."
+      },
+      "sum": {
+        "en": "Five studies on athletes and sleep. What happened when they slept more, and less.",
+        "da": "Fem studier om atleter og søvn. Hvad skete der, når de sov mere, og mindre.",
+        "sv": "Fem studier om idrottare och sömn. Vad hände när de sov mer, och mindre."
+      }
     }
   ]
 }
