@@ -5,6 +5,7 @@ Usage: python3 tools/study/build.py tools/study/posts/<name>.json
 Writes /study/<slug>/, /da/studie/<slug>/, /sv/studie/<slug>/ and adds them to sitemap.xml.
 """
 import json, sys, html, re, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://martinemde.net"
@@ -231,6 +232,9 @@ def main(path):
         (d / "index.html").write_text(page(post, lg))
         print("wrote", url(post, lg))
     sitemap(post)
+    from codepage import codepage
+    d = ROOT / post["keyword"].lower(); d.mkdir(exist_ok=True)
+    (d / "index.html").write_text(codepage(post)); print("wrote", "/" + post["keyword"].lower() + "/")
 
 if __name__ == "__main__":
     main(sys.argv[1])
