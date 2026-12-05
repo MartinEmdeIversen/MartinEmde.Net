@@ -58,7 +58,7 @@
     "chart_credit": "The chart is redrawn from the numbers reported in the study.",
     "disclaimer": "Information only, not medical advice.",
     "more": "More studies",
-    "articles_url": "/articles/",
+    "articles_url": "/articles/?v=2",
     "nav_articles": "Articles",
     "home": "/",
     "measure": "Vitamin D"
@@ -98,7 +98,7 @@
     "chart_credit": "Grafen er tegnet ud fra de tal, studiet rapporterer.",
     "disclaimer": "Kun til information, ikke medicinsk rådgivning.",
     "more": "Flere studier",
-    "articles_url": "/da/artikler/",
+    "articles_url": "/da/artikler/?v=2",
     "nav_articles": "Artikler",
     "home": "/da/",
     "measure": "D-vitamin"
@@ -138,7 +138,7 @@
     "chart_credit": "Grafen är ritad utifrån siffrorna som studien rapporterar.",
     "disclaimer": "Endast information, inte medicinsk rådgivning.",
     "more": "Fler studier",
-    "articles_url": "/sv/artiklar/",
+    "articles_url": "/sv/artiklar/?v=2",
     "nav_articles": "Artiklar",
     "home": "/sv/",
     "measure": "D-vitamin"
