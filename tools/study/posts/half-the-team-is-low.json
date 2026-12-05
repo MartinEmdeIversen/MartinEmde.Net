@@ -60,7 +60,8 @@
     "more": "More studies",
     "articles_url": "/articles/",
     "nav_articles": "Articles",
-    "home": "/"
+    "home": "/",
+    "measure": "Vitamin D"
   },
   "da": {
     "slug": "halvdelen-af-holdet-ligger-lavt",
@@ -99,7 +100,8 @@
     "more": "Flere studier",
     "articles_url": "/da/artikler/",
     "nav_articles": "Artikler",
-    "home": "/da/"
+    "home": "/da/",
+    "measure": "D-vitamin"
   },
   "sv": {
     "slug": "halva-laget-ligger-lagt",
@@ -138,6 +140,7 @@
     "more": "Fler studier",
     "articles_url": "/sv/artiklar/",
     "nav_articles": "Artiklar",
-    "home": "/sv/"
+    "home": "/sv/",
+    "measure": "D-vitamin"
   }
 }
