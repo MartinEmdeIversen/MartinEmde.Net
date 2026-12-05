@@ -1,6 +1,7 @@
 # Study of the day
 
 Short posts: one athlete study, one chart, what they did / found / keep in mind, open question, DM CTA.
+Topic colour comes from the "topics" block in tools/articles.json (one colour per topic site-wide; add new topics there first). Pages link /topics.css and use `topic-pill t-<key>`.
 Each post has its OWN short DM code in "keyword" (e.g. VD56 = vitamin D, 56%: topic letters + the key number), so Martin knows which post a message comes from. Use it in cta_p and cta_btn in all 3 languages. Never reuse a code.
 No tips, no health claims, no product or company names, only numbers checked in the source.
 
