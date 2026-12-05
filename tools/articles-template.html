@@ -106,8 +106,11 @@ ul{list-style:none;margin:0;padding:0}
 /* Feed rows */
 .feed li+li{border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:112px minmax(0,1fr);gap:1rem;align-items:center;padding:1rem 0;color:var(--ink);text-decoration:none}
-.thumb{aspect-ratio:4/3;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+.thumb{position:relative;aspect-ratio:4/3;border-radius:12px;display:grid;place-items:center;overflow:hidden}
 .thumb svg{width:84%;height:auto;transition:transform .3s ease}
+.qs{position:absolute;left:8px;top:8px;background:var(--cta);color:var(--dark);border:1.5px solid var(--dark);border-radius:999px;padding:.15rem .55rem;font-family:var(--display);font-weight:800;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.3;white-space:nowrap}
+.qs.inline{position:static}
+.lt-tags{display:flex;flex-wrap:wrap;gap:6px}
 .row:hover .thumb svg{transform:scale(1.06)}
 .row h3{font-family:var(--body);font-weight:600;font-size:1.12rem;line-height:1.3;color:var(--dark)}
 .row:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}

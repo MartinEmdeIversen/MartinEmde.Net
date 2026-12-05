@@ -1,4 +1,4 @@
-# Study of the day
+# Quick study
 
 Short posts: one athlete study, one chart, what they did / found / keep in mind, open question, DM CTA.
 Topic colour comes from the "topics" block in tools/articles.json (one colour per topic site-wide; add new topics there first). Pages link /topics.css and use `topic-pill t-<key>`.

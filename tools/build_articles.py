@@ -24,7 +24,7 @@ L = {
    title="Articles | Martin Emde", desc="Articles on sleep, recovery, gut health and nutrition for athletes. What the studies actually found, and what's still guesswork. By Martin Emde.",
    ogdesc="Test-based sports nutrition for athletes. What the studies actually found, and what's still guesswork.",
    by="By Martin Emde", h1="The <em>articles.</em>", lead="One topic at a time. What the studies on athletes actually found, and what's still guesswork.",
-   top="Top story", all_h="All articles", all="All", topics="Topics", latest="Latest", study="Study of the day", article="Article",
+   top="Top story", all_h="All articles", all="All", topics="Topics", latest="Latest", study="Quick study", article="Article",
    ask_h="Got a question?", ask_p="Send it to me. It might become the next article.", ask_b="Suggest a topic",
    empty="Nothing here yet. More is on the way.",
    final_h="Got a question? <em>Ask me.</em>", final_p="Send me a message on Instagram, Messenger, WhatsApp or email. I read every one and get back to you personally.",
@@ -34,7 +34,7 @@ L = {
    title="Artikler | Martin Emde", desc="Artikler om søvn, restitution, tarm og ernæring for atleter. Hvad studierne faktisk fandt, og hvad der stadig er gætværk. Af Martin Emde.",
    ogdesc="Testbaseret sportsernæring for atleter. Hvad studierne faktisk fandt, og hvad der stadig er gætværk.",
    by="Af Martin Emde", h1="Mine <em>artikler.</em>", lead="Ét emne ad gangen. Hvad studierne på atleter faktisk fandt, og hvad der stadig er gætværk.",
-   top="Tophistorie", all_h="Alle artikler", all="Alle", topics="Emner", latest="Seneste", study="Dagens studie", article="Artikel",
+   top="Tophistorie", all_h="Alle artikler", all="Alle", topics="Emner", latest="Seneste", study="Kort studie", article="Artikel",
    ask_h="Har du et spørgsmål?", ask_p="Send det til mig. Måske bliver det den næste artikel.", ask_b="Foreslå et emne",
    empty="Intet her endnu. Der kommer mere.",
    final_h="Har du et spørgsmål? <em>Spørg mig.</em>", final_p="Send mig en besked på Instagram, Messenger, WhatsApp eller mail. Jeg læser dem alle og svarer dig personligt.",
@@ -44,7 +44,7 @@ L = {
    title="Artiklar | Martin Emde", desc="Artiklar om sömn, återhämtning, tarm och kost för idrottare. Vad studierna faktiskt visat, och vad som fortfarande är gissningar. Av Martin Emde.",
    ogdesc="Testbaserad idrottsnutrition för idrottare. Vad studierna faktiskt visat, och vad som fortfarande är gissningar.",
    by="Av Martin Emde", h1="Mina <em>artiklar.</em>", lead="Ett ämne i taget. Vad studierna på idrottare faktiskt visat, och vad som fortfarande är gissningar.",
-   top="Toppnyhet", all_h="Alla artiklar", all="Alla", topics="Ämnen", latest="Senaste", study="Dagens studie", article="Artikel",
+   top="Toppnyhet", all_h="Alla artiklar", all="Alla", topics="Ämnen", latest="Senaste", study="Kort studie", article="Artikel",
    ask_h="Har du en fråga?", ask_p="Skicka den till mig. Den kanske blir nästa artikel.", ask_b="Föreslå ett ämne",
    empty="Inget här än. Mer är på väg.",
    final_h="Har du en fråga? <em>Fråga mig.</em>", final_p="Skicka ett meddelande till mig på Instagram, Messenger, WhatsApp eller mejl. Jag läser alla och svarar dig personligen.",
@@ -62,14 +62,15 @@ def fdate(iso, lang):
     y, m, d = iso.split("-"); t = L[lang]
     return t["datefmt"].format(d=int(d), m=t["months"][int(m)-1], y=y)
 
-def art(it, cls):
+def art(it, cls, lang=None):
     t = TOPICS[it["topic"]]
+    badge = f'<span class="qs">{L[lang]["study"]}</span>' if lang and it["type"] == "study" else ""
     key = it.get("art") or DEFAULT_ART.get(it["topic"], "people")
-    return f'<div class="{cls}" style="background:{t["bg"]}" aria-hidden="true"><svg viewBox="0 0 200 120">{ART[key]}</svg></div>'
+    return f'<div class="{cls}" style="background:{t["bg"]}" ><svg viewBox="0 0 200 120" aria-hidden="true">{ART[key]}</svg>{badge}</div>'
 
 def meta(it, lang, dark=False):
     t = TOPICS[it["topic"]]; lab = L[lang]
-    kind = f'<span class="kind">{lab["study"]}</span>' if it["type"] == "study" else ""
+    kind = ""
     kw = f'<span class="kw-pill">{e(it["keyword"][lang])}</span>' if it.get("keyword") else ""
     return (f'<p class="meta"><span class="topic-pill t-{it["topic"]}">{e(t[lang])}</span>{kw}{kind}'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>')
@@ -96,7 +97,7 @@ def build(lang):
 
     rows = []
     for it in items:
-        rows.append(f'''<li><a class="row" href="{it["url"][lang]}" data-topic="{it["topic"]}" data-type="{it["type"]}">{art(it, "thumb")}
+        rows.append(f'''<li><a class="row" href="{it["url"][lang]}" data-topic="{it["topic"]}" data-type="{it["type"]}">{art(it, "thumb", lang)}
           <div class="row-text">{meta(it, lang)}<h3>{e(it["title"][lang])}</h3><p class="sum">{e(it["sum"][lang])}</p></div></a></li>''')
 
     chips = [f'<a class="chip" href="#all" data-filter="all" aria-current="true">{lab["all"]} <span>{len(items)}</span></a>']
@@ -104,7 +105,7 @@ def build(lang):
         chips.append(f'<a class="chip t-{k}" href="#{k}" data-filter="{k}"><i></i>{e(TOPICS[k][lang])} <span>{counts[k]}</span></a>')
 
     latest = "".join(
-        f'<li><a href="{it["url"][lang]}"><span class="topic-pill t-{it["topic"]}">{e(TOPICS[it["topic"]][lang])}</span><b>{e(it["title"][lang])}</b><time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></a></li>'
+        f'<li><a href="{it["url"][lang]}"><span class="lt-tags"><span class="topic-pill t-{it["topic"]}">{e(TOPICS[it["topic"]][lang])}</span>{f'<span class="qs inline">{lab["study"]}</span>' if it["type"] == "study" else ""}</span><b>{e(it["title"][lang])}</b><time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></a></li>'
         for it in items[:6])
     topic_list = "".join(
         f'<li><a class="t-{k}" href="#{k}" data-filter="{k}"><i></i>{e(TOPICS[k][lang])}<span>{counts[k]}</span></a></li>' for k in used)

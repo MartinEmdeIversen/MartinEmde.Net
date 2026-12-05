@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a 'study of the day' post in EN/DA/SV from tools/study/posts/<name>.json.
+"""Build a 'quick study' post in EN/DA/SV from tools/study/posts/<name>.json.
 
 Usage: python3 tools/study/build.py tools/study/posts/<name>.json
 Writes /study/<slug>/, /da/studie/<slug>/, /sv/studie/<slug>/ and adds them to sitemap.xml.
