@@ -24,7 +24,8 @@ def num(v, lg): return f"{v:.2f}".rstrip("0").rstrip(".") if lg == "en" else f"{
 
 def chart(post, lg):
     t = post[lg]; bars = post["bars"]
-    vmax = max(2.0, max(b["value"] for b in bars)) * 1.18
+    pct = post.get("chart_kind") == "percent"  # bars are shares in %, no 1.0 reference line
+    vmax = 100 * 1.18 if pct else max(2.0, max(b["value"] for b in bars)) * 1.18
     x0, w, rowh = 4, 392, 74
     h = 40 + rowh * len(bars) + 30
     sx = lambda v: x0 + w * v / vmax
@@ -34,9 +35,13 @@ def chart(post, lg):
         out.append(f'<text x="{x0}" y="{y}" class="bl">{e(t["bar_labels"][b["key"]])}</text>')
         out.append(f'<rect x="{x0}" y="{y+10}" width="{w}" height="30" rx="8" fill="#EEF3EF"/>')
         out.append(f'<rect class="grow" style="animation-delay:{i*0.15:.2f}s" x="{x0}" y="{y+10}" width="{sx(b["value"])-x0:.1f}" height="30" rx="8" fill="var(--accent)"/>')
-        out.append(f'<line x1="{sx(1):.1f}" y1="{y+4}" x2="{sx(1):.1f}" y2="{y+46}" stroke="#1D2220" stroke-width="2" stroke-dasharray="4 4"/><text x="{sx(b["value"])+10:.1f}" y="{y+31}" class="bv">{num(b["value"], lg)}{t["times"]}</text>')
+        if pct:
+            out.append(f'<text x="{sx(b["value"])+10:.1f}" y="{y+31}" class="bv">{num(b["value"], lg)}{t["times"]}</text>')
+        else:
+            out.append(f'<line x1="{sx(1):.1f}" y1="{y+4}" x2="{sx(1):.1f}" y2="{y+46}" stroke="#1D2220" stroke-width="2" stroke-dasharray="4 4"/><text x="{sx(b["value"])+10:.1f}" y="{y+31}" class="bv">{num(b["value"], lg)}{t["times"]}</text>')
     yb = 40 + rowh * len(bars)
-    out.append(f'<text x="{sx(1):.1f}" y="{yb+20}" text-anchor="middle" class="bn">{"1.0" if lg=="en" else "1,0"}</text>')
+    if not pct:
+        out.append(f'<text x="{sx(1):.1f}" y="{yb+20}" text-anchor="middle" class="bn">{"1.0" if lg=="en" else "1,0"}</text>')
     out.append('</svg>')
     return "".join(out)
 

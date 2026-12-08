@@ -172,4 +172,28 @@
     <loc>https://martinemde.net/country-health-atlas/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
+  <url>
+    <loc>https://martinemde.net/study/two-in-three-started-dry/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/two-in-three-started-dry/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/to-ud-af-tre-manglede-vaeske/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/tva-av-tre-saknade-vatska/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/two-in-three-started-dry/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/da/studie/to-ud-af-tre-manglede-vaeske/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/two-in-three-started-dry/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/to-ud-af-tre-manglede-vaeske/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/tva-av-tre-saknade-vatska/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/two-in-three-started-dry/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/sv/studie/tva-av-tre-saknade-vatska/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/two-in-three-started-dry/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/to-ud-af-tre-manglede-vaeske/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/tva-av-tre-saknade-vatska/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/two-in-three-started-dry/"/>
+  </url>
 </urlset>
