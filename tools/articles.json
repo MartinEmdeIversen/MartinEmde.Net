@@ -61,6 +61,32 @@
   "items": [
     {
       "type": "study",
+      "topic": "hydration",
+      "keyword": {
+        "en": "Urine test",
+        "da": "Urinprøve",
+        "sv": "Urinprov"
+      },
+      "date": "2026-12-08",
+      "art": "drop",
+      "url": {
+        "en": "/study/two-in-three-started-dry/",
+        "da": "/da/studie/to-ud-af-tre-manglede-vaeske/",
+        "sv": "/sv/studie/tva-av-tre-saknade-vatska/"
+      },
+      "title": {
+        "en": "Two in three started dry.",
+        "da": "To ud af tre manglede væske.",
+        "sv": "Två av tre saknade vätska."
+      },
+      "sum": {
+        "en": "263 college athletes, one urine sample before practice: 66% were under-hydrated before they even started.",
+        "da": "263 college-atleter, én urinprøve før træning: 66 % manglede væske, før de overhovedet var startet.",
+        "sv": "263 collegeidrottare, ett urinprov före träning: 66 % hade för lite vätska innan de ens börjat."
+      }
+    },
+    {
+      "type": "study",
       "topic": "vitamins",
       "keyword": {
         "en": "Vitamin D",
