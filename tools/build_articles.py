@@ -15,9 +15,10 @@ ART = {
 "drop": '''<path class="pulse" d="M100 14 C 100 14, 66 56, 66 78 A34 34 0 0 0 134 78 C 134 56, 100 14, 100 14 Z" fill="#8CC8EE"/><path d="M84 80 a16 16 0 0 0 16 16" fill="none" stroke="#18283A" stroke-width="5" stroke-linecap="round"/><circle cx="40" cy="30" r="2" fill="#E4EDE7"/><circle cx="160" cy="90" r="2" fill="#E4EDE7"/>''',
 "sun": '''<circle class="pulse" cx="100" cy="60" r="26" fill="#F2C14E"/><g stroke="#F2C14E" stroke-width="5" stroke-linecap="round"><path d="M100 14V24M100 96V106M54 60H64M136 60H146M67 27L74 34M126 86L133 93M67 93L74 86M126 34L133 27"/></g><circle cx="30" cy="96" r="2" fill="#E4EDE7"/><circle cx="170" cy="24" r="2" fill="#E4EDE7"/>''',
 "bolt": '''<path class="pulse" d="M110 10 L70 66 H96 L88 110 L132 50 H106 Z" fill="#F0C27A"/><circle cx="40" cy="30" r="2" fill="#E4EDE7"/><circle cx="160" cy="90" r="2" fill="#E4EDE7"/>''',
+"fish": '''<path class="pulse" d="M40 60 C 70 20 140 20 160 60 C 140 100 70 100 40 60 Z" fill="#D4A8EA"/><path d="M42 60 L 14 38 L 22 60 L 14 82 Z" fill="#B98AD6"/><circle cx="138" cy="54" r="5" fill="#241A2B"/><circle cx="176" cy="34" r="4" fill="none" stroke="#E4EDE7" stroke-width="2"/><circle cx="186" cy="18" r="2.5" fill="none" stroke="#C5CEC9" stroke-width="2"/><circle cx="30" cy="100" r="1.5" fill="#C5CEC9"/>''',
 "people": '''<circle cx="70" cy="44" r="16" fill="#7FDB9C"/><circle cx="130" cy="44" r="16" fill="#C5CEC9"/><path d="M40 104 a30 30 0 0 1 60 0Z" fill="#7FDB9C"/><path d="M100 104 a30 30 0 0 1 60 0Z" fill="#C5CEC9"/><path class="pulse" d="M88 44 H112" stroke="#E4EDE7" stroke-width="4" stroke-dasharray="4 5"/>''',
 }
-DEFAULT_ART = {"recovery": "recovery", "gut": "gut", "sleep": "sleep", "hydration": "drop", "fuel": "bolt", "business": "people", "vitamins": "sun"}
+DEFAULT_ART = {"recovery": "recovery", "gut": "gut", "sleep": "sleep", "hydration": "drop", "fuel": "bolt", "business": "people", "vitamins": "sun", "omega3": "fish"}
 
 L = {
  "en": dict(path="/articles/", home="/", about="/about/", about_t="About me", msg_t="Message me", lang_label="Language",

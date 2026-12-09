@@ -56,9 +56,43 @@
       "color": "#E0A526",
       "bg": "#2E2714",
       "soft": "#FFF4D6"
+    },
+    "omega3": {
+      "en": "Omega-3",
+      "da": "Omega-3",
+      "sv": "Omega-3",
+      "color": "#7A3E9D",
+      "bg": "#241A2B",
+      "soft": "#F1E6F6"
     }
   },
   "items": [
+    {
+      "type": "article",
+      "topic": "omega3",
+      "keyword": {
+        "en": "Omega-3 Index",
+        "da": "Omega-3-indeks",
+        "sv": "Omega-3-index"
+      },
+      "date": "2026-12-09",
+      "art": "fish",
+      "url": {
+        "en": "/omega-3/",
+        "da": "/da/omega-3/",
+        "sv": "/sv/omega-3/"
+      },
+      "title": {
+        "en": "You eat well. Your blood might disagree.",
+        "da": "Du spiser sundt. Dit blod er måske uenigt.",
+        "sv": "Du äter bra. Ditt blod kanske inte håller med."
+      },
+      "sum": {
+        "en": "Three studies tested omega-3 in athletes' blood. 1 in 106 elite athletes was in the target zone. What they found, and what they can't tell you.",
+        "da": "Tre studier målte omega-3 i atleters blod. 1 ud af 106 eliteatleter lå i målzonen. Hvad de fandt, og hvad de ikke kan fortælle dig.",
+        "sv": "Tre studier mätte omega-3 i idrottares blod. 1 av 106 elitidrottare låg i målzonen. Vad de visade, och vad de inte kan berätta."
+      }
+    },
     {
       "type": "study",
       "topic": "hydration",
