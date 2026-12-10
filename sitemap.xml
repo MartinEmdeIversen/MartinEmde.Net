@@ -220,4 +220,28 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/omega-3/"/>
   </url>
+  <url>
+    <loc>https://martinemde.net/study/most-were-short-on-fuel/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/most-were-short-on-fuel/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/de-fleste-manglede-braendstof/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/de-flesta-saknade-bransle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/most-were-short-on-fuel/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/da/studie/de-fleste-manglede-braendstof/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/most-were-short-on-fuel/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/de-fleste-manglede-braendstof/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/de-flesta-saknade-bransle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/most-were-short-on-fuel/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/sv/studie/de-flesta-saknade-bransle/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/most-were-short-on-fuel/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/de-fleste-manglede-braendstof/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/de-flesta-saknade-bransle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/most-were-short-on-fuel/"/>
+  </url>
 </urlset>
