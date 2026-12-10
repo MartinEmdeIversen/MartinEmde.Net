@@ -68,6 +68,32 @@
   },
   "items": [
     {
+      "type": "study",
+      "topic": "fuel",
+      "keyword": {
+        "en": "Energy availability",
+        "da": "Energitilgængelighed",
+        "sv": "Energitillgänglighet"
+      },
+      "date": "2026-12-10",
+      "art": "bolt",
+      "url": {
+        "en": "/study/most-were-short-on-fuel/",
+        "da": "/da/studie/de-fleste-manglede-braendstof/",
+        "sv": "/sv/studie/de-flesta-saknade-bransle/"
+      },
+      "title": {
+        "en": "Most were short on fuel.",
+        "da": "De fleste manglede brændstof.",
+        "sv": "De flesta saknade bränsle."
+      },
+      "sum": {
+        "en": "40 elite female endurance athletes in Scandinavia, 7 days of food and training measured: 63% had too little energy left.",
+        "da": "40 kvindelige eliteatleter i udholdenhedssport i Skandinavien, 7 dages mad og træning målt: 63 % havde for lidt energi tilbage.",
+        "sv": "40 kvinnliga elitidrottare i uthållighetsidrott i Skandinavien, 7 dagars mat och träning mätt: 63 % hade för lite energi kvar."
+      }
+    },
+    {
       "type": "article",
       "topic": "omega3",
       "keyword": {
