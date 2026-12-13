@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://martinemde.net/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/about/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/about/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/om-mig/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/om-mig/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/om-mig/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/about/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/om-mig/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/om-mig/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/om-mig/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/about/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/om-mig/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/om-mig/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/articles/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/articles/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/artikler/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/artiklar/"/>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/artikler/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/articles/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/artikler/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/artiklar/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/artiklar/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/articles/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/artikler/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/artiklar/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sleep/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/sleep/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/soevn/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/somn/"/>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/soevn/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/sleep/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/soevn/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/somn/"/>
@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/somn/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/sleep/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/soevn/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/somn/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/recovery-is-where-you-grow/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/recovery-is-where-you-grow/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/restitution-er-der-hvor-du-vokser/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/aterhamtning-ar-dar-du-vaxer/"/>
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/restitution-er-der-hvor-du-vokser/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/recovery-is-where-you-grow/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/restitution-er-der-hvor-du-vokser/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/aterhamtning-ar-dar-du-vaxer/"/>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/aterhamtning-ar-dar-du-vaxer/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/recovery-is-where-you-grow/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/restitution-er-der-hvor-du-vokser/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/aterhamtning-ar-dar-du-vaxer/"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/your-gut-trains-too/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/your-gut-trains-too/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/din-tarm-traener-ogsaa/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/din-tarm-tranar-ocksa/"/>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/din-tarm-traener-ogsaa/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/your-gut-trains-too/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/din-tarm-traener-ogsaa/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/din-tarm-tranar-ocksa/"/>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/din-tarm-tranar-ocksa/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/your-gut-trains-too/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/din-tarm-traener-ogsaa/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/din-tarm-tranar-ocksa/"/>
@@ -198,7 +198,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/omega-3/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/omega-3/"/>
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/omega-3/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/omega-3/"/>
@@ -214,7 +214,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/omega-3/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/omega-3/"/>

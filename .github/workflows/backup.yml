@@ -1,0 +1,55 @@
+# Automatic backup of martinemde.net.
+# Runs every time something goes live (push to main), every Monday morning, and on demand
+# (Actions tab -> "Website backup" -> "Run workflow").
+# Result: a zip of the whole website you can always download from
+#   https://github.com/martinemdeiversen/martinemde.net/releases/tag/backup-latest
+# plus a dated copy under the run's "Artifacts" (kept 90 days). No accounts or secrets needed.
+name: Website backup
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: website-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zip the website
+        run: |
+          d=$(date -u +%Y-%m-%d)
+          git archive --format=zip -o "martinemde-net-backup-$d.zip" HEAD
+          cp "martinemde-net-backup-$d.zip" martinemde-net-backup-latest.zip
+          echo "DATED=martinemde-net-backup-$d.zip" >> "$GITHUB_ENV"
+
+      - name: Keep a dated copy (90 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.DATED }}
+          path: ${{ env.DATED }}
+          retention-days: 90
+
+      - name: Update the "latest backup" download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git tag -f backup-latest
+          git push -f origin refs/tags/backup-latest
+          notes="Automatic backup of martinemde.net. Download martinemde-net-backup-latest.zip below. Updated $(date -u '+%d %B %Y %H:%M UTC'). To restore: unzip and upload the files to any static host (see BACKUP.md)."
+          if gh release view backup-latest >/dev/null 2>&1; then
+            gh release edit backup-latest --notes "$notes" --latest=false
+          else
+            gh release create backup-latest --title "Latest website backup" --notes "$notes" --latest=false
+          fi
+          gh release upload backup-latest martinemde-net-backup-latest.zip --clobber
