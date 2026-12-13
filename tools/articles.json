@@ -68,6 +68,32 @@
   },
   "items": [
     {
+      "type": "study",
+      "topic": "recovery",
+      "keyword": {
+        "en": "Muscle soreness",
+        "da": "Muskelømhed",
+        "sv": "Muskelömhet"
+      },
+      "date": "2026-12-13",
+      "art": "recovery",
+      "url": {
+        "en": "/study/still-sore-three-days-later/",
+        "da": "/da/studie/stadig-oem-tre-dage-efter/",
+        "sv": "/sv/studie/fortfarande-om-tre-dagar-senare/"
+      },
+      "title": {
+        "en": "Still sore three days later?",
+        "da": "Stadig øm tre dage efter?",
+        "sv": "Fortfarande öm tre dagar senare?"
+      },
+      "sum": {
+        "en": "77 studies, 1,105 football players: three days after a match, soreness and hamstring strength were still not back to normal.",
+        "da": "77 studier, 1.105 fodboldspillere: tre dage efter en kamp var ømheden og styrken i baglåret stadig ikke tilbage.",
+        "sv": "77 studier, 1 105 fotbollsspelare: tre dagar efter en match var ömheten och styrkan i baksida lår fortfarande inte tillbaka."
+      }
+    },
+    {
       "type": "article",
       "topic": "omega3",
       "keyword": {
