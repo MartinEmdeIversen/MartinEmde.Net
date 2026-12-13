@@ -127,10 +127,6 @@ def page(post, lg):
     langs = "".join(
         f'<a href="{url(post, l)}" hreflang="{l}" lang="{l}"{" aria-current=\"page\"" if l == lg else ""}>{FLAGS[l]}{l.upper()}</a>'
         for l in ("en", "da", "sv"))
-    ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": t["hook"],
-        "description": t["meta"], "datePublished": post["date"], "inLanguage": lg,
-        "author": {"@type": "Person", "name": "Martin Emde", "url": BASE + "/"},
-        "mainEntityOfPage": canon, "citation": post["source"]["url"]}, ensure_ascii=False)
     kw = post["keyword"]
     return f"""<!doctype html>
 <html lang="{lg}">
@@ -148,7 +144,6 @@ def page(post, lg):
 <meta property="og:image" content="{BASE}/img/martin-portrait-green.jpg">
 <meta property="article:published_time" content="{post["date"]}">
 <link rel="icon" href="/img/martin-portrait-green.jpg">
-<script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="/topics.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -237,6 +232,9 @@ def main(path):
         (d / "index.html").write_text(page(post, lg))
         print("wrote", url(post, lg))
     sitemap(post)
+    # Structured data, social tags, dates, llms.txt and robots.txt for every page.
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools" / "seo.py")], check=True)
 
 if __name__ == "__main__":
     main(sys.argv[1])

@@ -146,3 +146,7 @@ print("wrote topics.css")
 
 for lg in ("en", "da", "sv"):
     build(lg)
+
+# Structured data, social tags, dates, llms.txt and robots.txt for every page.
+import subprocess, sys
+subprocess.run([sys.executable, str(ROOT / "tools" / "seo.py")], check=True)

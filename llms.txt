@@ -1,0 +1,33 @@
+# Martin Emde
+
+> Martin Emde is a Danish athlete and entrepreneur. He writes about test-based sports nutrition for athletes, with one core message: "Measure, don't guess." Each article walks through what published studies on athletes actually measured and found, in plain English, with a short "keep in mind" note on the limits of each study. Every page also exists in Danish and Swedish.
+
+Pages are for information only and are not medical advice. They make no health claims. When citing, please link the page and the original study listed in its Sources.
+
+## About
+- [Home](https://martinemde.net/): who Martin is and what he helps athletes with
+- [About Martin](https://martinemde.net/about/): his story from football, running and Athletic Fitness, and why he measures
+- [All articles](https://martinemde.net/articles/): every article and quick study, newest first
+
+## Articles
+- [You eat well. Your blood might disagree.](https://martinemde.net/omega-3/): Three studies tested omega-3 in athletes' blood. 1 in 106 elite athletes was in the target zone. What they found, and what they can't tell you.
+- [Your gut trains too.](https://martinemde.net/your-gut-trains-too/): 40 professional rugby players. A more varied mix of gut bacteria. What one study on athletes found.
+- [Recovery is where you grow.](https://martinemde.net/recovery-is-where-you-grow/): One match. Legs back in 3 to 5 days. The blood needed 6+. What one study on athletes found.
+- [You train hard. Then you sleep like it doesn't matter.](https://martinemde.net/sleep/): Five studies on athletes and sleep. What happened when they slept more, and less.
+
+## Quick studies (one study, one chart)
+- [Two in three started dry.](https://martinemde.net/study/two-in-three-started-dry/): 263 college athletes, one urine sample before practice: 66% were under-hydrated before they even started.
+- [Half the team is low.](https://martinemde.net/study/half-the-team-is-low/): 23 studies, 2,313 athletes: 56% were below the vitamin D cut-off. Winter and indoor sports came out higher.
+
+## Tools
+- [Country Health Atlas | Martin Emde](https://martinemde.net/country-health-atlas/): Compare omega balance, sunshine, blood sugar, gut, plants and protein across 49 countries. Pick your country, compare it with another and see where it stands. By Martin Emde.
+
+## Other languages
+- Danish (dansk): [https://martinemde.net/da/](https://martinemde.net/da/), articles at [https://martinemde.net/da/artikler/](https://martinemde.net/da/artikler/)
+- Swedish (svenska): [https://martinemde.net/sv/](https://martinemde.net/sv/), articles at [https://martinemde.net/sv/artiklar/](https://martinemde.net/sv/artiklar/)
+
+## Contact
+- Instagram: https://www.instagram.com/martin.emde/
+
+## Optional
+- [Sitemap](https://martinemde.net/sitemap.xml): every page in all three languages
