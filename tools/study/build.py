@@ -237,6 +237,9 @@ def main(path):
         (d / "index.html").write_text(page(post, lg))
         print("wrote", url(post, lg))
     sitemap(post)
+    # Visitor counter (GoatCounter) on the new pages.
+    sys.path.insert(0, str(ROOT / "tools"))
+    import analytics; analytics.run()
 
 if __name__ == "__main__":
     main(sys.argv[1])
