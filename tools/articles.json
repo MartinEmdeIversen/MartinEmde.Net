@@ -69,6 +69,31 @@
   "items": [
     {
       "type": "study",
+      "topic": "sleep",
+      "keyword": {
+        "en": "Sleep efficiency",
+        "da": "Søvneffektivitet",
+        "sv": "Sömneffektivitet"
+      },
+      "date": "2026-12-15",
+      "url": {
+        "en": "/study/in-bed-but-awake/",
+        "da": "/da/studie/i-seng-men-vaagen/",
+        "sv": "/sv/studie/i-sangen-men-vaken/"
+      },
+      "title": {
+        "en": "In bed, but awake.",
+        "da": "I seng, men vågen.",
+        "sv": "I sängen, men vaken."
+      },
+      "sum": {
+        "en": "47 Olympic athletes wore a wrist tracker: they slept as long as non-athletes, but were asleep for only 80.6% of their time in bed.",
+        "da": "47 olympiske atleter bar en tracker på håndleddet: de sov lige så længe som ikke-atleter, men sov kun 80,6 % af tiden i sengen.",
+        "sv": "47 olympiska idrottare bar en tracker på handleden: de sov lika länge som icke-idrottare, men sov bara 80,6 % av tiden i sängen."
+      }
+    },
+    {
+      "type": "study",
       "topic": "fuel",
       "keyword": {
         "en": "Energy availability",
