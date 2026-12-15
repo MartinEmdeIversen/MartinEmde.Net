@@ -24,8 +24,9 @@ def num(v, lg): return f"{v:.2f}".rstrip("0").rstrip(".") if lg == "en" else f"{
 
 def chart(post, lg):
     t = post[lg]; bars = post["bars"]
-    pct = post.get("chart_kind") == "percent"  # bars are shares in %, no 1.0 reference line
-    vmax = 100 * 1.18 if pct else max(2.0, max(b["value"] for b in bars)) * 1.18
+    kind = post.get("chart_kind")
+    pct = kind in ("percent", "change")  # percent: shares of 100 %; change: % change, scaled to the largest bar. No 1.0 line.
+    vmax = (100 if kind == "percent" else max(b["value"] for b in bars) * 1.35) * 1.18 if pct else max(2.0, max(b["value"] for b in bars)) * 1.18
     x0, w, rowh = 4, 392, 74
     h = 40 + rowh * len(bars) + 30
     sx = lambda v: x0 + w * v / vmax
