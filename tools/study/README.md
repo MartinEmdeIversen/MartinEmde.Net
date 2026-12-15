@@ -11,3 +11,8 @@ No tips, no health claims, no product or company names, only numbers checked in 
 2. `python3 tools/study/build.py tools/study/posts/<file>.json` writes
    `/study/<slug>/`, `/da/studie/<slug>/`, `/sv/studie/<slug>/` and adds them to `sitemap.xml`.
 3. Open a pull request. Martin approves; merging to main is what makes it live.
+
+## Visitor counter
+
+Every page gets the GoatCounter visitor counter (no cookies). `build.py` and `tools/build_articles.py` add it automatically.
+For a hand-made page, run `python3 tools/analytics.py` from the repo root before committing. Stats: https://martinemde.goatcounter.com

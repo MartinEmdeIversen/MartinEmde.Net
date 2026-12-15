@@ -146,3 +146,7 @@ print("wrote topics.css")
 
 for lg in ("en", "da", "sv"):
     build(lg)
+
+# Visitor counter (GoatCounter) on every page, incl. the lists just written.
+import sys; sys.path.insert(0, str(ROOT / "tools"))
+import analytics; analytics.run()
