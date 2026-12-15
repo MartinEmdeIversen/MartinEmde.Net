@@ -220,4 +220,28 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/omega-3/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/omega-3/"/>
   </url>
+  <url>
+    <loc>https://martinemde.net/study/in-bed-but-awake/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/in-bed-but-awake/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/i-seng-men-vaagen/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/i-sangen-men-vaken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/in-bed-but-awake/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/da/studie/i-seng-men-vaagen/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/in-bed-but-awake/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/i-seng-men-vaagen/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/i-sangen-men-vaken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/in-bed-but-awake/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/sv/studie/i-sangen-men-vaken/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/study/in-bed-but-awake/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/studie/i-seng-men-vaagen/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/studie/i-sangen-men-vaken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/study/in-bed-but-awake/"/>
+  </url>
 </urlset>
