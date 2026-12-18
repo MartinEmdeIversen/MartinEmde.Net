@@ -136,7 +136,7 @@ section{padding:6rem 0}
 @media(min-width:720px){.meter .verdict{flex-basis:auto}}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .gotyou{margin-top:1.4rem;background:var(--dark);color:#fff;border-radius:24px;padding:1.6rem 1.4rem;animation:pop .45s ease-out both;max-width:640px}
-.gotyou[hidden],.notyou[hidden]{display:none}
+.gotyou[hidden],.notyou[hidden],.gy-form[hidden],.gotyou p[hidden]{display:none}
 .notyou{margin-top:1.4rem;background:#fff;border:2px solid #B9C8BF;border-radius:24px;padding:1.4rem;max-width:640px;animation:pop .4s ease-out both}
 .notyou p{margin:0 0 .5rem;color:var(--ink-soft)}
 .notyou .ny-title{font-family:var(--display);font-weight:900;font-size:1.35rem;color:var(--dark)}
@@ -298,6 +298,9 @@ footer .credits a{color:inherit}
         <input id="gy-email" type="email" name="email" placeholder="Din e-mail" autocomplete="email" required>
         <input type="hidden" name="_subject" value="OPTIMIZE: 4 ud af 4 på hjemmesiden (DA)">
         <input type="hidden" name="message" value="Svarede ja til alle fire på &#39;Er det dig?&#39;">
+        <input type="hidden" name="_next" value="https://martinemde.net/da/?sent=1#this-is-you">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
         <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button type="submit" class="btn">Skriv til mig</button>
       </form>
@@ -372,8 +375,8 @@ const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p
 const n=a-y,nudge=['Svar på alle fire.','Ét ja. Er der ét mere?','To ja. Bliv ved.','Tre ja. Ét tilbage.',''];
 verdict.textContent=n?'':nudge[y];verdict.className='verdict'+(y?' v':'');verdict.hidden=!!n||y===4;ny.hidden=!n;
 const show=!n&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
-const f=document.querySelector('.gy-form');f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sender...';
-fetch('https://formsubmit.co/ajax/martinemde@protonmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(r=>{if(!r.ok)throw 0;f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-thanks').hidden=false}).catch(()=>{location.href='mailto:martinemde@protonmail.com?subject=OPTIMIZE&body='+encodeURIComponent('Hej Martin, jeg svarede ja til alle fire. Min e-mail: '+f.email.value)})});
+const f=document.querySelector('.gy-form');f.addEventListener('submit',()=>{const b=f.querySelector('button');setTimeout(()=>{b.disabled=true},0)});
+if(new URLSearchParams(location.search).has('sent')){qs.forEach(q=>{q.classList.add('is-y');q.querySelector('.y').setAttribute('aria-pressed','true')});upd();gy.hidden=false;gy.querySelector('.gy-title+p').hidden=true;f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-thanks').hidden=false;history.replaceState(null,'',location.pathname+'#this-is-you');setTimeout(()=>gy.scrollIntoView({block:'center'}),300)}
 qs.forEach(q=>q.querySelectorAll('.yn button').forEach(b=>b.addEventListener('click',()=>{const yes=b.classList.contains('y');q.classList.toggle('is-y',yes);q.classList.toggle('is-n',!yes);q.querySelector('.y').setAttribute('aria-pressed',yes);q.querySelector('.n').setAttribute('aria-pressed',!yes);upd()})));
 document.querySelectorAll('[data-copy]').forEach(a=>a.addEventListener('click',()=>{const n=document.querySelector('.cta-note');if(navigator.clipboard)navigator.clipboard.writeText('OPTIMIZE').then(()=>{n.textContent='OPTIMIZE er kopieret. Sæt det bare ind i chatten.'},()=>{})}));
 document.querySelectorAll('.menu-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
