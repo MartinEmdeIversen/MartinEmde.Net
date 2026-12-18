@@ -92,6 +92,14 @@ def credits(items, lang):
             out.append(f'<a href="{e(ph["link"])}" rel="noopener">{e(ph["credit"])}</a>')
     return f'<p class="credits">{CREDIT_L[lang]} {", ".join(out)}</p>' if out else ""
 
+# Extra sidebar box per language (EN only for now: the Country Health Atlas moved off the home page).
+EXTRA = {"en": """        <div class="box">
+          <h2 class="sec-h">Country Health Atlas</h2>
+          <p>Omega balance, sunshine, blood sugar, gut, plants and protein for 49 countries. Pick yours and compare.</p>
+          <p><a href="/country-health-atlas/">Open the atlas &rarr;</a></p>
+        </div>
+"""}
+
 def build(lang):
     lab = L[lang]
     items = sorted(DATA["items"], key=lambda x: x["date"], reverse=True)
@@ -145,6 +153,7 @@ def build(lang):
       "TOPICS_H": lab["topics"], "TOPICLIST": topic_list, "ASK_H": lab["ask_h"], "ASK_P": lab["ask_p"], "ASK_B": lab["ask_b"],
       "FINAL_H": lab["final_h"], "FINAL_P": lab["final_p"], "FINAL_B": lab["final_b"], "DISC": lab["disc"], "FOOT": lab["foot"],
       "JSONLD": json.dumps(ld, ensure_ascii=False), "CREDITS": credits(items, lang),
+      "EXTRA": EXTRA.get(lang, ""),
     }
     for k, v in rep.items():
         out = out.replace("{{" + k + "}}", v)
