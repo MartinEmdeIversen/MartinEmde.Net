@@ -114,22 +114,49 @@ section{padding:6rem 0}
 .fit-head p{color:var(--ink-soft)}
 .checks{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
 @media(min-width:720px){.checks{grid-template-columns:1fr 1fr}}
-.checks button{all:unset;box-sizing:border-box;width:100%;height:100%;cursor:pointer;display:grid;grid-template-columns:52px 1fr 30px;gap:1rem;align-items:center;background:#fff;border:2px solid #DCE5DF;border-radius:22px;padding:1.2rem 1.2rem;font-size:1.1rem;font-weight:600;line-height:1.4;color:var(--ink);transition:transform .15s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease}
-.checks button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(29,34,32,.08)}
-.checks button:focus-visible{outline:3px solid var(--dark);outline-offset:3px}
-.checks .ic{width:52px;height:52px;border-radius:16px;background:var(--pale);display:grid;place-items:center;color:var(--green)}
+.checks .q{display:grid;grid-template-columns:52px 1fr auto;gap:.8rem 1rem;align-items:center;background:#fff;border:2px solid #DCE5DF;border-radius:22px;padding:1.1rem 1.2rem;font-size:1.08rem;font-weight:600;line-height:1.4;transition:border-color .2s ease,background .2s ease,opacity .2s ease}
+.checks .ic{width:52px;height:52px;border-radius:16px;background:var(--pale);display:grid;place-items:center;color:var(--green);transition:background .2s ease}
 .checks .ic svg{width:28px;height:28px}
-.checks .box{width:30px;height:30px;border-radius:50%;border:2px solid #B9C8BF;display:grid;place-items:center;transition:background .2s ease,border-color .2s ease}
-.checks .box svg{width:18px;height:18px;opacity:0;transform:scale(.4);transition:opacity .2s ease,transform .25s cubic-bezier(.3,1.6,.6,1)}
-.checks button[aria-pressed=true]{border-color:var(--dark);background:#F6FCF7}
-.checks button[aria-pressed=true] .box{background:var(--cta);border-color:var(--dark)}
-.checks button[aria-pressed=true] .box svg{opacity:1;transform:none}
-.checks button[aria-pressed=true] .ic{background:var(--cta);color:var(--dark)}
-.meter{display:flex;align-items:center;gap:1rem;font-family:var(--display);font-weight:800;color:var(--dark)}
-.meter .bar{flex:1;max-width:260px;height:10px;border-radius:99px;background:#D6E0DA;overflow:hidden}
-.meter .bar span{display:block;height:100%;width:0;background:var(--mid);border-radius:99px;transition:width .4s ease}
-.not{display:flex;gap:.9rem;align-items:center;color:var(--ink-soft);border:2px dashed #B9C8BF;border-radius:18px;padding:1rem 1.2rem}
-.not::before{content:"";width:28px;height:28px;flex:none;border-radius:50%;border:1.5px solid var(--ink-soft);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M6 6l6 6M12 6l-6 6' fill='none' stroke='%2355675E' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.checks .yn{display:flex;gap:.35rem}
+.checks .yn button{min-height:34px;padding:0 .7rem;border-radius:999px;border:1.5px solid #C9D5CE;background:#fff;color:var(--ink);font-family:var(--display);font-weight:700;font-size:.85rem;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.checks .yn button:hover{border-color:var(--dark)}
+.checks .yn button:focus-visible{outline:3px solid var(--dark);outline-offset:2px}
+.checks .yn .y[aria-pressed=true]{background:var(--cta);border-color:var(--dark);color:var(--dark)}
+.checks .yn .n[aria-pressed=true]{background:#E4E7E5;border-color:#8A948F;color:#4A524E}
+.checks .q.is-y{border-color:var(--dark);background:#F6FCF7}
+.checks .q.is-y .ic{background:var(--cta);color:var(--dark)}
+.checks .q.is-n{opacity:.7}
+.meter{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1rem;font-family:var(--display);font-weight:900;color:var(--dark)}
+.meter .pct{font-size:1.6rem;min-width:3.2ch;color:var(--mc,#8A948F);transition:color .3s ease}
+.meter .bar{flex:1;min-width:160px;max-width:320px;height:12px;border-radius:99px;background:#D6E0DA;overflow:hidden}
+.meter .bar span{display:block;height:100%;width:0;background:var(--mc,#8A948F);border-radius:99px;transition:width .4s ease,background .3s ease}
+.meter .verdict{flex-basis:100%;font-weight:800;font-size:1.1rem;color:var(--ink-soft)}
+.meter .verdict.v{color:var(--dark)}
+.meter .verdict.v4{color:var(--green)}
+@media(min-width:720px){.meter .verdict{flex-basis:auto}}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gotyou{margin-top:1.4rem;background:var(--dark);color:#fff;border-radius:24px;padding:1.6rem 1.4rem;animation:pop .45s ease-out both;max-width:640px}
+.gotyou[hidden],.notyou[hidden]{display:none}
+.notyou{margin-top:1.4rem;background:#fff;border:2px solid #B9C8BF;border-radius:24px;padding:1.4rem;max-width:640px;animation:pop .4s ease-out both}
+.notyou p{margin:0 0 .5rem;color:var(--ink-soft)}
+.notyou .ny-title{font-family:var(--display);font-weight:900;font-size:1.35rem;color:var(--dark)}
+.notyou .ny-small{margin:0;font-size:.9rem}
+.notyou .ny-link{display:inline-block;margin:.2rem 0 .8rem;font-family:var(--display);font-weight:800;color:var(--green);text-underline-offset:4px}
+.gotyou p{margin:0 0 .8rem;color:#C5CEC9}
+.gotyou .gy-title{display:flex;align-items:center;gap:.7rem;font-family:var(--display);font-weight:900;font-size:1.5rem;color:#fff}
+.gotyou .gy-title svg{width:38px;height:38px;flex:none;padding:6px;border-radius:50%;background:var(--cta)}
+.gy-form{display:flex;flex-wrap:wrap;gap:.7rem;margin:.4rem 0 .7rem}
+.gy-form input[type=email]{flex:1 1 220px;min-height:58px;border-radius:999px;border:2px solid #fff;padding:0 1.3rem;font:inherit;font-size:1.05rem;color:var(--dark)}
+.gy-form input[type=email]:focus{outline:3px solid var(--cta);outline-offset:2px}
+.gy-form .btn{box-shadow:none}
+.gotyou .gy-small{font-size:.9rem}
+.gotyou .gy-thanks{font-weight:800;color:var(--cta);font-size:1.1rem}
+.gotyou .gy-alt{margin:0;font-size:.95rem}
+.gotyou .gy-alt a{color:var(--cta);font-weight:700}
+.not{display:flex;gap:.9rem;align-items:center;width:fit-content;max-width:100%;color:var(--ink-soft);background:#fff;border:1.5px solid #DCE5DF;border-radius:999px;padding:.6rem 1.3rem .6rem .6rem;box-shadow:0 6px 20px rgba(29,34,32,.05);font-weight:500;font-size:1rem;line-height:1.4}
+.not u{font-weight:700;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.not::before{content:"";width:32px;height:32px;flex:none;border-radius:50%;background:#FBE9E7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M6 6l6 6M12 6l-6 6' fill='none' stroke='%23C0392B' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/20px no-repeat}
+@media(max-width:560px){.not{border-radius:20px;padding:.9rem 1rem}}
 
 /* FAQ */
 .faq .wrap{display:grid;gap:2.4rem;max-width:960px}
@@ -198,8 +225,9 @@ footer .credits a{color:inherit}
   .logo{font-size:.95rem;letter-spacing:.02em}
   .menu summary{font-size:0;gap:0;padding:0;width:40px;height:40px;justify-content:center}.menu summary svg{width:18px;height:18px}
   .lang{margin-left:0}.lang a{font-size:0;letter-spacing:0;padding:.3rem .45rem;gap:0;min-height:38px}
-  .checks button{grid-template-columns:44px 1fr 28px;gap:.8rem;padding:1rem}
   .checks .ic{width:44px;height:44px;border-radius:13px}
+  .checks .q{grid-template-columns:44px 1fr auto;gap:.6rem .7rem;padding:1rem}
+  .checks .yn button{padding:0 .6rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.hero h1 .hl{background-size:100% 100%}}
 </style>
@@ -211,7 +239,7 @@ footer .credits a{color:inherit}
   <div class="wrap">
     <a class="logo" href="/">MARTIN <span>EMDE</span></a>
     <div class="top-right">
-      <details class="menu"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</summary><nav class="menu-panel" aria-label="Menu"><a href="/about/">About me</a><a href="/test-your-nutrition/">Test your nutrition</a><a href="/articles/?v=2">Articles</a></nav></details>
+      <details class="menu"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</summary><nav class="menu-panel" aria-label="Menu"><a href="/about/">About me</a><a href="/test-your-nutrition/">Test your nutrition</a><a href="/articles/?v=2">Articles</a><a href="/country-health-atlas/">Country Health Atlas</a></nav></details>
       <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg>EN</a><a href="/da/" hreflang="da" lang="da"><svg class="flag" viewBox="0 0 37 28" aria-hidden="true"><rect width="37" height="28" fill="#C8102E"/><path d="M12 0V28M0 14H37" stroke="#fff" stroke-width="4"/></svg>DA</a><a href="/sv/" hreflang="sv" lang="sv"><svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><path d="M6 0V10M0 5H16" stroke="#FECC02" stroke-width="2"/></svg>SV</a></div>
     </div>
   </div>
@@ -253,10 +281,31 @@ footer .credits a{color:inherit}
 
 <section class="fit" id="is-this-you">
   <div class="wrap">
-    <div class="fit-head rv"><h2>Is this you?</h2><p>Tap the ones that fit you.</p></div>
-    <ul class="checks rv"><li><button type="button" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg></span><span>You train regularly, and you care about how your body feels.</span><span class="box"><svg viewBox="0 0 18 18"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button type="button" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="5" rx="1.5"/><path d="M6.5 7.5h11v12a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2z"/><path d="M9.5 14.5h5"/></svg></span><span>You try to eat well, and you take supplements.</span><span class="box"><svg viewBox="0 0 18 18"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button type="button" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M5.5 10v4" stroke-width="2.6"/></svg></span><span>But you often feel drained, and recovery takes longer than it used to.</span><span class="box"><svg viewBox="0 0 18 18"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button type="button" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 11l2 2 3.5-4"/></svg></span><span>You'd rather know than guess.</span><span class="box"><svg viewBox="0 0 18 18"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li></ul>
-    <div class="meter rv" aria-live="polite"><span class="count">0 of 4</span><span class="bar"><span></span></span></div>
-    <p class="not rv">This is not for you if you're looking for a quick fix.</p>
+    <div class="fit-head rv"><h2>Is this you?</h2><p>Answer yes or no.</p></div>
+    <ul class="checks rv"><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg></span><span class="qt">You train regularly, and you care about how your body feels.</span><span class="yn" role="group" aria-label="You train regularly, and you care about how your body feels."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="5" rx="1.5"/><path d="M6.5 7.5h11v12a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2z"/><path d="M9.5 14.5h5"/></svg></span><span class="qt">You try to eat well, and you take supplements.</span><span class="yn" role="group" aria-label="You try to eat well, and you take supplements."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M5.5 10v4" stroke-width="2.6"/></svg></span><span class="qt">But you often feel drained, and recovery takes longer than it used to.</span><span class="yn" role="group" aria-label="But you often feel drained, and recovery takes longer than it used to."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 11l2 2 3.5-4"/></svg></span><span class="qt">You'd rather know than guess.</span><span class="yn" role="group" aria-label="You'd rather know than guess."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li></ul>
+    <div class="meter rv" aria-live="polite"><span class="pct">0%</span><span class="bar"><span></span></span><span class="verdict">Answer all four.</span></div>
+    <div class="notyou" hidden>
+      <p class="ny-title">This isn't for you right now.</p>
+      <p>That's completely fine. You might still find something useful in my articles.</p>
+      <a class="ny-link" href="#articles">Read my articles &darr;</a>
+      <p class="ny-small">Clicked No by mistake? Just tap Yes instead.</p>
+    </div>
+    <div class="gotyou" id="this-is-you" hidden>
+      <p class="gy-title"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>100%. This is you.</p>
+      <p>Leave your email, and I'll write to you myself.</p>
+      <form class="gy-form" action="https://formsubmit.co/martinemde@protonmail.com" method="POST">
+        <label for="gy-email" class="sr">Your email</label>
+        <input id="gy-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+        <input type="hidden" name="_subject" value="OPTIMIZE: 4 of 4 on the website">
+        <input type="hidden" name="message" value="Answered yes to all four on 'Is this you?'">
+        <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn">Hear from me</button>
+      </form>
+      <p class="gy-small">I only use your email to reply to you. No newsletter.</p>
+      <p class="gy-thanks" hidden>Thanks. I'll write to you soon.</p>
+      <p class="gy-alt">Or send me the word OPTIMIZE. <a href="#message-me">See how &darr;</a></p>
+    </div>
+    <p class="not rv"><span>This is <u>not</u> for you if you're looking for a quick fix.</span></p>
   </div>
 </section>
 
@@ -317,9 +366,15 @@ footer .credits a{color:inherit}
 document.body.classList.remove('no-js');
 const els=document.querySelectorAll('.rv');
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
-const bs=[...document.querySelectorAll('.checks button')],cnt=document.querySelector('.meter .count'),bar=document.querySelector('.meter .bar span');
-const upd=()=>{const n=bs.filter(b=>b.getAttribute('aria-pressed')==='true').length;cnt.textContent=n+' of 4';bar.style.width=(n*25)+'%'};
-bs.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');upd()}));
+const qs=[...document.querySelectorAll('.checks .q')],pct=document.querySelector('.meter .pct'),bar=document.querySelector('.meter .bar span'),verdict=document.querySelector('.meter .verdict'),gy=document.querySelector('.gotyou'),ny=document.querySelector('.notyou'),meter=document.querySelector('.meter');
+const cols=['#8A948F','#C98A2B','#D9B43A','#8CCB5E','#2FA862'];
+const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p=y*25;pct.textContent=p+'%';bar.style.width=p+'%';meter.style.setProperty('--mc',cols[y]);const a=qs.filter(q=>q.classList.contains('is-y')||q.classList.contains('is-n')).length;
+const n=a-y,nudge=['Answer all four.','One yes. Is there one more?','Two yes. Keep going.','Three yes. One more to go.',''];
+verdict.textContent=n?'':nudge[y];verdict.className='verdict'+(y?' v':'');verdict.hidden=!!n||y===4;ny.hidden=!n;
+const show=!n&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
+const f=document.querySelector('.gy-form');f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/martinemde@protonmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(r=>{if(!r.ok)throw 0;f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-thanks').hidden=false}).catch(()=>{location.href='mailto:martinemde@protonmail.com?subject=OPTIMIZE&body='+encodeURIComponent('Hi Martin, I answered yes to all four. My email: '+f.email.value)})});
+qs.forEach(q=>q.querySelectorAll('.yn button').forEach(b=>b.addEventListener('click',()=>{const yes=b.classList.contains('y');q.classList.toggle('is-y',yes);q.classList.toggle('is-n',!yes);q.querySelector('.y').setAttribute('aria-pressed',yes);q.querySelector('.n').setAttribute('aria-pressed',!yes);upd()})));
 document.querySelectorAll('[data-copy]').forEach(a=>a.addEventListener('click',()=>{const n=document.querySelector('.cta-note');if(navigator.clipboard)navigator.clipboard.writeText('OPTIMIZE').then(()=>{n.textContent='OPTIMIZE is copied. Just paste it in the chat.'},()=>{})}));
 document.querySelectorAll('.menu-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
 document.addEventListener('click',e=>{const m=document.querySelector('.menu');if(m&&m.open&&!m.contains(e.target))m.removeAttribute('open')});
