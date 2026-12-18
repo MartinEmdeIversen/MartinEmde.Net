@@ -136,7 +136,11 @@ section{padding:6rem 0}
 @media(min-width:720px){.meter .verdict{flex-basis:auto}}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .gotyou{margin-top:1.4rem;background:var(--dark);color:#fff;border-radius:24px;padding:1.6rem 1.4rem;animation:pop .45s ease-out both;max-width:640px}
-.gotyou[hidden]{display:none}
+.gotyou[hidden],.notyou[hidden]{display:none}
+.notyou{margin-top:1.4rem;background:#fff;border:2px solid #B9C8BF;border-radius:24px;padding:1.4rem;max-width:640px;animation:pop .4s ease-out both}
+.notyou p{margin:0 0 .5rem;color:var(--ink-soft)}
+.notyou .ny-title{font-family:var(--display);font-weight:900;font-size:1.35rem;color:var(--dark)}
+.notyou .ny-small{margin:0;font-size:.9rem}
 .gotyou p{margin:0 0 .8rem;color:#C5CEC9}
 .gotyou .gy-title{display:flex;align-items:center;gap:.7rem;font-family:var(--display);font-weight:900;font-size:1.5rem;color:#fff}
 .gotyou .gy-title svg{width:38px;height:38px;flex:none;padding:6px;border-radius:50%;background:var(--cta)}
@@ -277,6 +281,11 @@ footer .credits a{color:inherit}
     <div class="fit-head rv"><h2>Is this you?</h2><p>Answer yes or no.</p></div>
     <ul class="checks rv"><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg></span><span class="qt">You train regularly, and you care about how your body feels.</span><span class="yn" role="group" aria-label="You train regularly, and you care about how your body feels."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="5" rx="1.5"/><path d="M6.5 7.5h11v12a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2z"/><path d="M9.5 14.5h5"/></svg></span><span class="qt">You try to eat well, and you take supplements.</span><span class="yn" role="group" aria-label="You try to eat well, and you take supplements."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M5.5 10v4" stroke-width="2.6"/></svg></span><span class="qt">But you often feel drained, and recovery takes longer than it used to.</span><span class="yn" role="group" aria-label="But you often feel drained, and recovery takes longer than it used to."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 11l2 2 3.5-4"/></svg></span><span class="qt">You'd rather know than guess.</span><span class="yn" role="group" aria-label="You'd rather know than guess."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li></ul>
     <div class="meter rv" aria-live="polite"><span class="pct">0%</span><span class="bar"><span></span></span><span class="verdict">Answer all four.</span></div>
+    <div class="notyou" hidden>
+      <p class="ny-title">This isn't for you right now.</p>
+      <p>That's completely fine. You don't need to spend more time here.</p>
+      <p class="ny-small">Clicked No by mistake? Just tap Yes instead.</p>
+    </div>
     <div class="gotyou" id="this-is-you" hidden>
       <p class="gy-title"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>100%. This is you.</p>
       <p>Leave your email, and I'll write to you myself.</p>
@@ -353,12 +362,12 @@ footer .credits a{color:inherit}
 document.body.classList.remove('no-js');
 const els=document.querySelectorAll('.rv');
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
-const qs=[...document.querySelectorAll('.checks .q')],pct=document.querySelector('.meter .pct'),bar=document.querySelector('.meter .bar span'),verdict=document.querySelector('.meter .verdict'),gy=document.querySelector('.gotyou'),meter=document.querySelector('.meter');
+const qs=[...document.querySelectorAll('.checks .q')],pct=document.querySelector('.meter .pct'),bar=document.querySelector('.meter .bar span'),verdict=document.querySelector('.meter .verdict'),gy=document.querySelector('.gotyou'),ny=document.querySelector('.notyou'),meter=document.querySelector('.meter');
 const cols=['#8A948F','#C98A2B','#D9B43A','#8CCB5E','#2FA862'];
 const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p=y*25;pct.textContent=p+'%';bar.style.width=p+'%';meter.style.setProperty('--mc',cols[y]);const a=qs.filter(q=>q.classList.contains('is-y')||q.classList.contains('is-n')).length;
-const txt=['This is not for you.','One yes. Read them again. Is there one more?','Still not you.','Close. But not quite you.',''];
-verdict.textContent=a<4?'Answer all four.':txt[y];verdict.className='verdict'+(a===4?' v v'+y:'');
-const show=a===4&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
+const n=a-y,nudge=['Answer all four.','One yes. Is there one more?','Two yes. Keep going.','Three yes. One more to go.',''];
+verdict.textContent=n?'':nudge[y];verdict.className='verdict'+(y?' v':'');verdict.hidden=!!n||y===4;ny.hidden=!n;
+const show=!n&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
 const f=document.querySelector('.gy-form');f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';
 fetch('https://formsubmit.co/ajax/martinemde@protonmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(r=>{if(!r.ok)throw 0;f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-thanks').hidden=false}).catch(()=>{location.href='mailto:martinemde@protonmail.com?subject=OPTIMIZE&body='+encodeURIComponent('Hi Martin, I answered yes to all four. My email: '+f.email.value)})});
 qs.forEach(q=>q.querySelectorAll('.yn button').forEach(b=>b.addEventListener('click',()=>{const yes=b.classList.contains('y');q.classList.toggle('is-y',yes);q.classList.toggle('is-n',!yes);q.querySelector('.y').setAttribute('aria-pressed',yes);q.querySelector('.n').setAttribute('aria-pressed',!yes);upd()})));
