@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/about/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/about/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/om-mig/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/om-mig/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/da/om-mig/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/about/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/om-mig/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/om-mig/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://martinemde.net/sv/om-mig/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/about/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/om-mig/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/om-mig/"/>
@@ -271,5 +271,25 @@
   <url>
     <loc>https://martinemde.net/test-your-nutrition/</loc>
     <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/test-your-nutrition/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/test-din-ernaering/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/testa-din-kost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/test-your-nutrition/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/da/test-din-ernaering/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/test-your-nutrition/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/test-din-ernaering/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/testa-din-kost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/test-your-nutrition/"/>
+  </url>
+  <url>
+    <loc>https://martinemde.net/sv/testa-din-kost/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinemde.net/test-your-nutrition/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://martinemde.net/da/test-din-ernaering/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://martinemde.net/sv/testa-din-kost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinemde.net/test-your-nutrition/"/>
   </url>
 </urlset>
