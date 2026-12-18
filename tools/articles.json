@@ -1,5 +1,5 @@
 {
-  "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short quick study). art = key in ART in the script, or omit for the topic's default icon. Topic colours here are the ONE site-wide colour map: build also writes /topics.css (classes .topic-pill.t-<key>); use it on every page. keyword = ONE grey second tag naming what the study MEASURED (e.g. Vitamin D, Gut bacteria), never an outcome/health claim. Max two tags: topic + keyword.",
+  "_readme": "Source for /articles/, /da/artikler/, /sv/artiklar/. Add a new entry at the top of 'items' (any order works, sorted by date), then run: python3 tools/build_articles.py. type = 'article' (big topic page) or 'study' (short quick study). art = key in ART in the script, or omit for the topic's default icon. Topic colours here are the ONE site-wide colour map: build also writes /topics.css (classes .topic-pill.t-<key>); use it on every page. keyword = ONE grey second tag naming what the study MEASURED (e.g. Vitamin D, Gut bacteria), never an outcome/health claim. Max two tags: topic + keyword. photo = optional real thumbnail {src,pos (object-position),credit,link}; free stock only (Unsplash/Pexels/Pixabay), no children, no faces in focus, no logos. Credits are listed in the page footer automatically. Without photo the SVG art is used.",
   "topics": {
     "recovery": {
       "en": "Recovery",
@@ -90,6 +90,12 @@
         "en": "47 Olympic athletes wore a wrist tracker: they slept as long as non-athletes, but were asleep for only 80.6% of their time in bed.",
         "da": "47 olympiske atleter bar en tracker på håndleddet: de sov lige så længe som ikke-atleter, men sov kun 80,6 % af tiden i sengen.",
         "sv": "47 olympiska idrottare bar en tracker på handleden: de sov lika länge som icke-idrottare, men sov bara 80,6 % av tiden i sängen."
+      },
+      "photo": {
+        "src": "/img/thumbs/sleep-lamp.jpg",
+        "pos": "50% 60%",
+        "credit": "Jp Valery",
+        "link": "https://unsplash.com/photos/table-lamp-turned-on-near-bed-DE9MM2voqKc"
       }
     },
     {
@@ -116,6 +122,12 @@
         "en": "40 elite female endurance athletes in Scandinavia, 7 days of food and training measured: 63% had too little energy left.",
         "da": "40 kvindelige eliteatleter i udholdenhedssport i Skandinavien, 7 dages mad og træning målt: 63 % havde for lidt energi tilbage.",
         "sv": "40 kvinnliga elitidrottare i uthållighetsidrott i Skandinavien, 7 dagars mat och träning mätt: 63 % hade för lite energi kvar."
+      },
+      "photo": {
+        "src": "/img/thumbs/fuel-oats.jpg",
+        "pos": "60% 50%",
+        "credit": "Yente Van Eynde",
+        "link": "https://unsplash.com/photos/oh-5xHAtJg8"
       }
     },
     {
@@ -142,6 +154,12 @@
         "en": "Three studies tested omega-3 in athletes' blood. 1 in 106 elite athletes was in the target zone. What they found, and what they can't tell you.",
         "da": "Tre studier målte omega-3 i atleters blod. 1 ud af 106 eliteatleter lå i målzonen. Hvad de fandt, og hvad de ikke kan fortælle dig.",
         "sv": "Tre studier mätte omega-3 i idrottares blod. 1 av 106 elitidrottare låg i målzonen. Vad de visade, och vad de inte kan berätta."
+      },
+      "photo": {
+        "src": "/img/thumbs/omega3-salmon.jpg",
+        "pos": "50% 45%",
+        "credit": "Ruyan Ayten",
+        "link": "https://unsplash.com/photos/fish-dish-on-plate-gUFI8SxNvxo"
       }
     },
     {
@@ -168,6 +186,12 @@
         "en": "263 college athletes, one urine sample before practice: 66% were under-hydrated before they even started.",
         "da": "263 college-atleter, én urinprøve før træning: 66 % manglede væske, før de overhovedet var startet.",
         "sv": "263 collegeidrottare, ett urinprov före träning: 66 % hade för lite vätska innan de ens börjat."
+      },
+      "photo": {
+        "src": "/img/thumbs/hydration-water.jpg",
+        "pos": "45% 50%",
+        "credit": "Bluewater Sweden",
+        "link": "https://unsplash.com/photos/black-bottle-beside-clear-drinking-glass-on-brown-wooden-table-_TtCW8cfp4k"
       }
     },
     {
@@ -194,6 +218,12 @@
         "en": "23 studies, 2,313 athletes: 56% were below the vitamin D cut-off. Winter and indoor sports came out higher.",
         "da": "23 studier, 2.313 atleter: 56 % lå under grænsen for D-vitamin. Vinter og indendørs sport lå højere.",
         "sv": "23 studier, 2 313 idrottare: 56 % låg under gränsen för D-vitamin. Vinter och inomhusidrott låg högre."
+      },
+      "photo": {
+        "src": "/img/thumbs/vitamins-sun-field.jpg",
+        "pos": "50% 50%",
+        "credit": "Marmi Sica",
+        "link": "https://unsplash.com/photos/grassy-field-with-trees-and-soccer-goal-ZJNzfSCFvtg"
       }
     },
     {
@@ -220,6 +250,12 @@
         "en": "40 professional rugby players. A more varied mix of gut bacteria. What one study on athletes found.",
         "da": "40 professionelle rugbyspillere. En mere varieret blanding af tarmbakterier. Hvad ét studie på atleter fandt.",
         "sv": "40 professionella rugbyspelare. En mer varierad blandning av tarmbakterier. Vad en studie på idrottare hittade."
+      },
+      "photo": {
+        "src": "/img/thumbs/gut-food-variety.jpg",
+        "pos": "50% 50%",
+        "credit": "Monaz Hastam",
+        "link": "https://unsplash.com/photos/a-variety-of-healthy-breakfast-bowls-and-dishes-qk6EjQHVLkY"
       }
     },
     {
@@ -246,6 +282,12 @@
         "en": "One match. Legs back in 3 to 5 days. The blood needed 6+. What one study on athletes found.",
         "da": "Én kamp. Benene tilbage efter 3 til 5 dage. Blodet skulle bruge 6+. Hvad ét studie på atleter fandt.",
         "sv": "En match. Benen tillbaka efter 3 till 5 dagar. Blodet behövde 6+. Vad en studie på idrottare hittade."
+      },
+      "photo": {
+        "src": "/img/thumbs/recovery-foam-roller.jpg",
+        "pos": "50% 50%",
+        "credit": "Nathan Dumlao",
+        "link": "https://unsplash.com/photos/person-in-black-pants-and-black-shoes-FnuyDLSf5l8"
       }
     },
     {
@@ -272,6 +314,12 @@
         "en": "Five studies on athletes and sleep. What happened when they slept more, and less.",
         "da": "Fem studier om atleter og søvn. Hvad skete der, når de sov mere, og mindre.",
         "sv": "Fem studier om idrottare och sömn. Vad hände när de sov mer, och mindre."
+      },
+      "photo": {
+        "src": "/img/thumbs/sleep-bed.jpg",
+        "pos": "50% 50%",
+        "credit": "Quin Stevenson",
+        "link": "https://unsplash.com/photos/3oyeaivM_fE"
       }
     }
   ]

@@ -66,6 +66,11 @@ def fdate(iso, lang):
 def art(it, cls, lang=None):
     t = TOPICS[it["topic"]]
     badge = f'<span class="qs">{L[lang]["study"]}</span>' if lang and it["type"] == "study" else ""
+    ph = it.get("photo")
+    if ph:
+        lazy = ' loading="lazy"' if cls == "thumb" else ""
+        return (f'<div class="{cls} has-photo" style="background:{t["bg"]}"><img src="{ph["src"]}" alt="" width="1200" height="800"'
+                f' style="object-position:{ph.get("pos", "50% 50%")}"{lazy} decoding="async">{badge}</div>')
     key = it.get("art") or DEFAULT_ART.get(it["topic"], "people")
     return f'<div class="{cls}" style="background:{t["bg"]}" ><svg viewBox="0 0 200 120" aria-hidden="true">{ART[key]}</svg>{badge}</div>'
 
@@ -75,6 +80,17 @@ def meta(it, lang, dark=False):
     kw = f'<span class="kw-pill">{e(it["keyword"][lang])}</span>' if it.get("keyword") else ""
     return (f'<p class="meta"><span class="topic-pill t-{it["topic"]}">{e(t[lang])}</span>{kw}{kind}'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>')
+
+CREDIT_L = {"en": "Photos from Unsplash:", "da": "Fotos fra Unsplash:", "sv": "Foton från Unsplash:"}
+
+def credits(items, lang):
+    seen, out = set(), []
+    for it in items:
+        ph = it.get("photo")
+        if ph and ph["link"] not in seen:
+            seen.add(ph["link"])
+            out.append(f'<a href="{e(ph["link"])}" rel="noopener">{e(ph["credit"])}</a>')
+    return f'<p class="credits">{CREDIT_L[lang]} {", ".join(out)}</p>' if out else ""
 
 def build(lang):
     lab = L[lang]
@@ -93,6 +109,7 @@ def build(lang):
     for n, it in enumerate(feat):
         cls = "feat big" if n == 0 else "feat"
         label = f'<span class="flag-top">{lab["top"]}</span>' if n == 0 else ""
+        cls += " photo" if it.get("photo") else ""
         fb.append(f'''<a class="{cls}" href="{it["url"][lang]}" data-topic="{it["topic"]}">{art(it, "feat-art")}{label}
         <div class="feat-text">{meta(it, lang)}<h2>{e(it["title"][lang])}</h2>{f'<p class="sum">{e(it["sum"][lang])}</p>' if n == 0 else ""}</div></a>''')
 
@@ -127,7 +144,7 @@ def build(lang):
       "ALL_H": lab["all_h"], "ROWS": "\n".join(rows), "EMPTY": lab["empty"], "LATEST_H": lab["latest"], "LATEST": latest,
       "TOPICS_H": lab["topics"], "TOPICLIST": topic_list, "ASK_H": lab["ask_h"], "ASK_P": lab["ask_p"], "ASK_B": lab["ask_b"],
       "FINAL_H": lab["final_h"], "FINAL_P": lab["final_p"], "FINAL_B": lab["final_b"], "DISC": lab["disc"], "FOOT": lab["foot"],
-      "JSONLD": json.dumps(ld, ensure_ascii=False),
+      "JSONLD": json.dumps(ld, ensure_ascii=False), "CREDITS": credits(items, lang),
     }
     for k, v in rep.items():
         out = out.replace("{{" + k + "}}", v)
