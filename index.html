@@ -150,7 +150,11 @@ section{padding:6rem 0}
 .gy-form input[type=email]:focus{outline:3px solid var(--cta);outline-offset:2px}
 .gy-form .btn{box-shadow:none}
 .gotyou .gy-small{font-size:.9rem}
-.gotyou .gy-thanks{font-weight:800;color:var(--cta);font-size:1.1rem}
+.gotyou .gy-thanks{display:flex;align-items:center;gap:.8rem;margin:.4rem 0 1rem;padding:1rem 1.2rem;border-radius:18px;background:#FFD84D;color:var(--dark);font-family:var(--display);font-weight:900;font-size:1.2rem;line-height:1.3;animation:thx-bounce .9s cubic-bezier(.3,1.6,.5,1) both,thx-glow 1.4s ease-in-out .3s 4}
+.gotyou .gy-thanks[hidden]{display:none}
+.gotyou .gy-thanks::before{content:"";width:34px;height:34px;flex:none;border-radius:50%;background:var(--dark) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='%23FFD84D' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/22px no-repeat}
+@keyframes thx-bounce{0%{transform:scale(.6);opacity:0}45%{transform:scale(1.06);opacity:1}65%{transform:scale(.97)}82%{transform:scale(1.02)}100%{transform:none}}
+@keyframes thx-glow{0%,100%{box-shadow:0 0 0 0 rgba(255,216,77,0),0 0 0 rgba(255,216,77,0)}50%{box-shadow:0 0 0 6px rgba(255,216,77,.35),0 0 28px rgba(255,216,77,.75)}}
 .gotyou .gy-alt{margin:0;font-size:.95rem}
 .gotyou .gy-alt a{color:var(--cta);font-weight:700}
 .not{display:flex;gap:.9rem;align-items:center;width:fit-content;max-width:100%;color:var(--ink-soft);background:#fff;border:1.5px solid #DCE5DF;border-radius:999px;padding:.6rem 1.3rem .6rem .6rem;box-shadow:0 6px 20px rgba(29,34,32,.05);font-weight:500;font-size:1rem;line-height:1.4}
@@ -293,7 +297,7 @@ footer .credits a{color:inherit}
     <div class="gotyou" id="this-is-you" hidden>
       <p class="gy-title"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>100%. This is you.</p>
       <p>Leave your email, and I'll write to you myself.</p>
-      <form class="gy-form" action="https://formsubmit.co/martinemde@protonmail.com" method="POST">
+      <form class="gy-form" action="https://formsubmit.co/3484a3e631900c1b77ed35890496bcdc" method="POST">
         <label for="gy-email" class="sr">Your email</label>
         <input id="gy-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
         <input type="hidden" name="_subject" value="OPTIMIZE: 4 of 4 on the website">
@@ -375,7 +379,9 @@ const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p
 const n=a-y,nudge=['Answer all four.','One yes. Is there one more?','Two yes. Keep going.','Three yes. One more to go.',''];
 verdict.textContent=n?'':nudge[y];verdict.className='verdict'+(y?' v':'');verdict.hidden=!!n||y===4;ny.hidden=!n;
 const show=!n&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
-const f=document.querySelector('.gy-form');f.addEventListener('submit',()=>{const b=f.querySelector('button');setTimeout(()=>{b.disabled=true},0)});
+const f=document.querySelector('.gy-form');const fr=document.createElement('iframe');fr.name='fs-frame';fr.hidden=true;fr.title='';document.body.appendChild(fr);
+const thanks=()=>{f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-title+p').hidden=true;gy.querySelector('.gy-thanks').hidden=false};
+f.addEventListener('submit',()=>{f.target='fs-frame';f.querySelector('[name=_next]').value='https://martinemde.net/robots.txt';const b=f.querySelector('button');setTimeout(()=>{b.disabled=true},0);fr.onload=thanks;setTimeout(thanks,6000)});
 if(new URLSearchParams(location.search).has('sent')){qs.forEach(q=>{q.classList.add('is-y');q.querySelector('.y').setAttribute('aria-pressed','true')});upd();gy.hidden=false;gy.querySelector('.gy-title+p').hidden=true;f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-thanks').hidden=false;history.replaceState(null,'',location.pathname+'#this-is-you');setTimeout(()=>gy.scrollIntoView({block:'center'}),300)}
 qs.forEach(q=>q.querySelectorAll('.yn button').forEach(b=>b.addEventListener('click',()=>{const yes=b.classList.contains('y');q.classList.toggle('is-y',yes);q.classList.toggle('is-n',!yes);q.querySelector('.y').setAttribute('aria-pressed',yes);q.querySelector('.n').setAttribute('aria-pressed',!yes);upd()})));
 document.querySelectorAll('[data-copy]').forEach(a=>a.addEventListener('click',()=>{const n=document.querySelector('.cta-note');if(navigator.clipboard)navigator.clipboard.writeText('OPTIMIZE').then(()=>{n.textContent='OPTIMIZE is copied. Just paste it in the chat.'},()=>{})}));
