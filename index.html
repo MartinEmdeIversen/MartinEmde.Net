@@ -141,6 +141,7 @@ section{padding:6rem 0}
 .notyou p{margin:0 0 .5rem;color:var(--ink-soft)}
 .notyou .ny-title{font-family:var(--display);font-weight:900;font-size:1.35rem;color:var(--dark)}
 .notyou .ny-small{margin:0;font-size:.9rem}
+.notyou .ny-link{display:inline-block;margin:.2rem 0 .8rem;font-family:var(--display);font-weight:800;color:var(--green);text-underline-offset:4px}
 .gotyou p{margin:0 0 .8rem;color:#C5CEC9}
 .gotyou .gy-title{display:flex;align-items:center;gap:.7rem;font-family:var(--display);font-weight:900;font-size:1.5rem;color:#fff}
 .gotyou .gy-title svg{width:38px;height:38px;flex:none;padding:6px;border-radius:50%;background:var(--cta)}
@@ -283,7 +284,8 @@ footer .credits a{color:inherit}
     <div class="meter rv" aria-live="polite"><span class="pct">0%</span><span class="bar"><span></span></span><span class="verdict">Answer all four.</span></div>
     <div class="notyou" hidden>
       <p class="ny-title">This isn't for you right now.</p>
-      <p>That's completely fine. You don't need to spend more time here.</p>
+      <p>That's completely fine. You might still find something useful in my articles.</p>
+      <a class="ny-link" href="#articles">Read my articles &darr;</a>
       <p class="ny-small">Clicked No by mistake? Just tap Yes instead.</p>
     </div>
     <div class="gotyou" id="this-is-you" hidden>
