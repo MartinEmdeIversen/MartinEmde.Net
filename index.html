@@ -130,10 +130,24 @@ section{padding:6rem 0}
 .meter .pct{font-size:1.6rem;min-width:3.2ch;color:var(--mc,#8A948F);transition:color .3s ease}
 .meter .bar{flex:1;min-width:160px;max-width:320px;height:12px;border-radius:99px;background:#D6E0DA;overflow:hidden}
 .meter .bar span{display:block;height:100%;width:0;background:var(--mc,#8A948F);border-radius:99px;transition:width .4s ease,background .3s ease}
-.meter .done{display:inline-flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;animation:pop .4s ease-out both}
-.meter .done[hidden]{display:none}
-.meter .done svg{width:30px;height:30px;padding:5px;border-radius:50%;background:var(--cta);border:2px solid var(--dark)}
-.meter .done a{color:var(--green);text-underline-offset:4px}
+.meter .verdict{flex-basis:100%;font-weight:800;font-size:1.1rem;color:var(--ink-soft)}
+.meter .verdict.v{color:var(--dark)}
+.meter .verdict.v4{color:var(--green)}
+@media(min-width:720px){.meter .verdict{flex-basis:auto}}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gotyou{margin-top:1.4rem;background:var(--dark);color:#fff;border-radius:24px;padding:1.6rem 1.4rem;animation:pop .45s ease-out both;max-width:640px}
+.gotyou[hidden]{display:none}
+.gotyou p{margin:0 0 .8rem;color:#C5CEC9}
+.gotyou .gy-title{display:flex;align-items:center;gap:.7rem;font-family:var(--display);font-weight:900;font-size:1.5rem;color:#fff}
+.gotyou .gy-title svg{width:38px;height:38px;flex:none;padding:6px;border-radius:50%;background:var(--cta)}
+.gy-form{display:flex;flex-wrap:wrap;gap:.7rem;margin:.4rem 0 .7rem}
+.gy-form input[type=email]{flex:1 1 220px;min-height:58px;border-radius:999px;border:2px solid #fff;padding:0 1.3rem;font:inherit;font-size:1.05rem;color:var(--dark)}
+.gy-form input[type=email]:focus{outline:3px solid var(--cta);outline-offset:2px}
+.gy-form .btn{box-shadow:none}
+.gotyou .gy-small{font-size:.9rem}
+.gotyou .gy-thanks{font-weight:800;color:var(--cta);font-size:1.1rem}
+.gotyou .gy-alt{margin:0;font-size:.95rem}
+.gotyou .gy-alt a{color:var(--cta);font-weight:700}
 .not{display:flex;gap:1rem;align-items:center;color:var(--dark);background:#fff;border:2px solid var(--dark);border-left-width:8px;border-radius:18px;padding:1.1rem 1.3rem;font-family:var(--display);font-weight:800;font-size:1.15rem;line-height:1.35}
 .not::before{content:"";width:40px;height:40px;flex:none;border-radius:50%;background:var(--dark) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5.5 5.5l7 7M12.5 5.5l-7 7' fill='none' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/24px no-repeat}
 
@@ -262,7 +276,22 @@ footer .credits a{color:inherit}
   <div class="wrap">
     <div class="fit-head rv"><h2>Is this you?</h2><p>Answer yes or no.</p></div>
     <ul class="checks rv"><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg></span><span class="qt">You train regularly, and you care about how your body feels.</span><span class="yn" role="group" aria-label="You train regularly, and you care about how your body feels."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="5" rx="1.5"/><path d="M6.5 7.5h11v12a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2z"/><path d="M9.5 14.5h5"/></svg></span><span class="qt">You try to eat well, and you take supplements.</span><span class="yn" role="group" aria-label="You try to eat well, and you take supplements."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M5.5 10v4" stroke-width="2.6"/></svg></span><span class="qt">But you often feel drained, and recovery takes longer than it used to.</span><span class="yn" role="group" aria-label="But you often feel drained, and recovery takes longer than it used to."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li><li class="q"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 11l2 2 3.5-4"/></svg></span><span class="qt">You'd rather know than guess.</span><span class="yn" role="group" aria-label="You'd rather know than guess."><button type="button" class="y" aria-pressed="false">Yes</button><button type="button" class="n" aria-pressed="false">No</button></span></li></ul>
-    <div class="meter rv" aria-live="polite"><span class="pct">0%</span><span class="bar"><span></span></span><span class="done" hidden><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>This is you. <a href="#message-me">Send me OPTIMIZE &darr;</a></span></div>
+    <div class="meter rv" aria-live="polite"><span class="pct">0%</span><span class="bar"><span></span></span><span class="verdict">Answer all four.</span></div>
+    <div class="gotyou" id="this-is-you" hidden>
+      <p class="gy-title"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 9.5l2.5 2.5L13 6.5" fill="none" stroke="#1D2220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>100%. This is you.</p>
+      <p>Leave your email, and I'll write to you myself.</p>
+      <form class="gy-form" action="https://formsubmit.co/martinemde@protonmail.com" method="POST">
+        <label for="gy-email" class="sr">Your email</label>
+        <input id="gy-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+        <input type="hidden" name="_subject" value="OPTIMIZE: 4 of 4 on the website">
+        <input type="hidden" name="message" value="Answered yes to all four on 'Is this you?'">
+        <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn">Hear from me</button>
+      </form>
+      <p class="gy-small">I only use your email to reply to you. No newsletter.</p>
+      <p class="gy-thanks" hidden>Thanks. I'll write to you soon.</p>
+      <p class="gy-alt">Or send me the word OPTIMIZE. <a href="#message-me">See how &darr;</a></p>
+    </div>
     <p class="not rv"><span>This is <u>not</u> for you if you're looking for a quick fix.</span></p>
   </div>
 </section>
@@ -324,9 +353,14 @@ footer .credits a{color:inherit}
 document.body.classList.remove('no-js');
 const els=document.querySelectorAll('.rv');
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
-const qs=[...document.querySelectorAll('.checks .q')],pct=document.querySelector('.meter .pct'),bar=document.querySelector('.meter .bar span'),done=document.querySelector('.meter .done'),meter=document.querySelector('.meter');
+const qs=[...document.querySelectorAll('.checks .q')],pct=document.querySelector('.meter .pct'),bar=document.querySelector('.meter .bar span'),verdict=document.querySelector('.meter .verdict'),gy=document.querySelector('.gotyou'),meter=document.querySelector('.meter');
 const cols=['#8A948F','#C98A2B','#D9B43A','#8CCB5E','#2FA862'];
-const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p=y*25;pct.textContent=p+'%';bar.style.width=p+'%';meter.style.setProperty('--mc',cols[y]);done.hidden=y<4};
+const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p=y*25;pct.textContent=p+'%';bar.style.width=p+'%';meter.style.setProperty('--mc',cols[y]);const a=qs.filter(q=>q.classList.contains('is-y')||q.classList.contains('is-n')).length;
+const txt=['This is not for you.','This is not for you.','Still not you.','Close. But not quite you.',''];
+verdict.textContent=a<4?'Answer all four.':txt[y];verdict.className='verdict'+(a===4?' v v'+y:'');
+const show=a===4&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
+const f=document.querySelector('.gy-form');f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/martinemde@protonmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(r=>{if(!r.ok)throw 0;f.hidden=true;gy.querySelector('.gy-small').hidden=true;gy.querySelector('.gy-thanks').hidden=false}).catch(()=>{location.href='mailto:martinemde@protonmail.com?subject=OPTIMIZE&body='+encodeURIComponent('Hi Martin, I answered yes to all four. My email: '+f.email.value)})});
 qs.forEach(q=>q.querySelectorAll('.yn button').forEach(b=>b.addEventListener('click',()=>{const yes=b.classList.contains('y');q.classList.toggle('is-y',yes);q.classList.toggle('is-n',!yes);q.querySelector('.y').setAttribute('aria-pressed',yes);q.querySelector('.n').setAttribute('aria-pressed',!yes);upd()})));
 document.querySelectorAll('[data-copy]').forEach(a=>a.addEventListener('click',()=>{const n=document.querySelector('.cta-note');if(navigator.clipboard)navigator.clipboard.writeText('OPTIMIZE').then(()=>{n.textContent='OPTIMIZE is copied. Just paste it in the chat.'},()=>{})}));
 document.querySelectorAll('.menu-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
