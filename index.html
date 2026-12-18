@@ -356,7 +356,7 @@ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.fo
 const qs=[...document.querySelectorAll('.checks .q')],pct=document.querySelector('.meter .pct'),bar=document.querySelector('.meter .bar span'),verdict=document.querySelector('.meter .verdict'),gy=document.querySelector('.gotyou'),meter=document.querySelector('.meter');
 const cols=['#8A948F','#C98A2B','#D9B43A','#8CCB5E','#2FA862'];
 const upd=()=>{const y=qs.filter(q=>q.classList.contains('is-y')).length;const p=y*25;pct.textContent=p+'%';bar.style.width=p+'%';meter.style.setProperty('--mc',cols[y]);const a=qs.filter(q=>q.classList.contains('is-y')||q.classList.contains('is-n')).length;
-const txt=['This is not for you.','This is not for you.','Still not you.','Close. But not quite you.',''];
+const txt=['This is not for you.','One yes. Read them again. Is there one more?','Still not you.','Close. But not quite you.',''];
 verdict.textContent=a<4?'Answer all four.':txt[y];verdict.className='verdict'+(a===4?' v v'+y:'');
 const show=a===4&&y===4;if(show&&gy.hidden){gy.hidden=false;gy.scrollIntoView({behavior:'smooth',block:'nearest'})}else if(!show)gy.hidden=true};
 const f=document.querySelector('.gy-form');f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';
